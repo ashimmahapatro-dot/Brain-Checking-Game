@@ -27,6 +27,7 @@ export default defineConfig([
     '.next/**',
     'out/**',
     'out-e2e-hooks/**',
+    'out-pages/**',
     'node_modules/**',
     'next-env.d.ts',
     '.sw-build/**',
