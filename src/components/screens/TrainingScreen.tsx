@@ -2,6 +2,7 @@
 // Daily workout (mode "workout") and focused practice (mode "practice").
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
+import { effectPrefsOf, type EffectPrefs } from '@/domain/feedback';
 import type { ScoredAnswer } from '@/domain/scoring';
 import { localDate, newSessionId } from '@/domain/session';
 import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type AnswerRecord, type CategoryId, type PrefsRecord, type Puzzle, type SessionRecord } from '@/domain/types';
@@ -20,7 +21,7 @@ type View =
   | { v: 'loading' }
   | { v: 'error'; message: string }
   | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null }
-  | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number }
+  | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs }
   | { v: 'results'; session: SessionRecord; score: number | null; answers: AnswerRecord[]; scored: ScoredAnswer[] };
 
 const DEFAULT_PREFS: PrefsRecord = { key: 'prefs', theme: 'system', workoutMinutes: 15, reducedMotion: false };
@@ -50,7 +51,9 @@ async function runView(r: Repository, s: SessionRecord, resumed: boolean): Promi
   const puzzles = await puzzlesFor(s.itemIds, cats);
   const fixed = resumed ? await resumePosition(r, s) : s;
   if (fixed.status === 'complete') return resultsView(r, fixed, puzzles);
-  return { v: 'running', session: fixed, puzzles, resumedAt: resumed ? Date.now() : undefined };
+  const osReducedMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const effects = effectPrefsOf(await r.get('prefs', 'prefs'), osReducedMotion);
+  return { v: 'running', session: fixed, puzzles, resumedAt: resumed ? Date.now() : undefined, effects };
 }
 
 async function startWorkoutFlow(r: Repository, minutes: 10 | 15 | 20): Promise<SessionRecord> {
@@ -232,6 +235,7 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
           puzzles={view.puzzles}
           resumedAt={view.resumedAt}
           timed={timed}
+          effects={view.effects}
           onComplete={(s) => void showResults(s, view.puzzles)}
         />
       )}

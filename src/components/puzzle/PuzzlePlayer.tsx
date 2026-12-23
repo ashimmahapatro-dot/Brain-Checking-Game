@@ -3,8 +3,10 @@
 // feedback. A single-submit guard locks the choice on the first submit, skip
 // or timeout, so double taps and a late timer cannot record a second answer.
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import type { EffectPrefs } from '@/domain/feedback';
 import { isFreeEntry, judge, timeLimitMs } from '@/domain/session';
 import { LEVEL_NAMES, type AnswerOutcome, type Level, type Puzzle } from '@/domain/types';
+import { playFeedback } from '@/lib/feedbackFx';
 import { hasStudy, optionVisual, promptOf, Stimulus, Study } from './Stimulus';
 
 export interface Feedback {
@@ -14,6 +16,10 @@ export interface Feedback {
   /** Adaptive decision text, when one was made. */
   reason?: string;
   moved?: 'up' | 'down';
+  /** Correct answers in a row, this one included. */
+  run?: number;
+  /** 5 or 10 in a row, or a session finished with every answer correct. */
+  milestone?: boolean;
 }
 
 interface Props {
@@ -22,6 +28,8 @@ interface Props {
   resumed?: boolean;
   showFeedback: boolean;
   header?: ReactNode;
+  /** Tones, vibration and animations for the answer; absent = none (the assessment). */
+  effects?: EffectPrefs;
   /** Persists the answer. Rejects when saving failed. */
   onSubmit(outcome: AnswerOutcome, responseMs: number): Promise<Feedback>;
   onNext(): void;
@@ -36,7 +44,7 @@ const fmt = (ms: number) => {
 
 const OUTCOME_TEXT: Record<AnswerOutcome, string> = { correct: 'Correct', wrong: 'Not quite', skip: 'Skipped', timeout: "Time's up" };
 
-export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, onSubmit, onNext }: Props) {
+export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, effects, onSubmit, onNext }: Props) {
   const [phase, setPhase] = useState<Phase>(hasStudy(puzzle) ? 'study' : 'answer');
   const [selected, setSelected] = useState<string | null>(null);
   const [text, setText] = useState('');
@@ -59,11 +67,13 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, onS
       if (showFeedback) {
         setFeedback(fb);
         setPhase('feedback');
+        // Once per answer: the single-submit guard means save() runs once per puzzle.
+        if (effects) playFeedback(fb.outcome, fb.run ?? 0, effects);
       } else onNext();
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Could not save your answer.');
     }
-  }, [onSubmit, onNext, showFeedback]);
+  }, [onSubmit, onNext, showFeedback, effects]);
 
   const submit = useCallback(
     (kind: 'answer' | 'skip' | 'timeout', response?: string) => {

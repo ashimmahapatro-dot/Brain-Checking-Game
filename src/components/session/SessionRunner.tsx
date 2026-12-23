@@ -4,6 +4,7 @@
 // shown again with a fresh timer and flagged "resumed").
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { HALF } from '@/domain/assessment';
+import { isMilestone, runAfter, type EffectPrefs } from '@/domain/feedback';
 import type { AnswerOutcome, Puzzle, SessionRecord } from '@/domain/types';
 import type { Repository } from '@/persistence/repository';
 import { saveAnswer, type PuzzleLookup } from '@/lib/flow';
@@ -16,13 +17,17 @@ interface Props {
   /** True when this page load resumed a session already in progress. */
   resumedAt?: number;
   timed: boolean;
+  /** Answer effects; leave out for the assessment. */
+  effects?: EffectPrefs;
   onComplete(session: SessionRecord): void;
 }
 
-export function SessionRunner({ repo, session: initial, puzzles, resumedAt, timed, onComplete }: Props) {
+export function SessionRunner({ repo, session: initial, puzzles, resumedAt, timed, effects, onComplete }: Props) {
   const [session, setSession] = useState(initial);
   const [pausedAtHalf, setPausedAtHalf] = useState(false);
   const latest = useRef(initial);
+  // Correct answers in a row in this page visit; a reload starts again at 0.
+  const runRef = useRef(0);
   const lookup: PuzzleLookup = useMemo(() => (id) => puzzles.get(id), [puzzles]);
   const isAssessment = session.kind === 'assessment';
   const puzzle = puzzles.get(session.itemIds[session.position] ?? '');
@@ -33,6 +38,7 @@ export function SessionRunner({ repo, session: initial, puzzles, resumedAt, time
       const p = puzzles.get(s.itemIds[s.position]!)!;
       const res = await saveAnswer(repo, s, p, outcome, ms, Date.now(), lookup);
       latest.current = res.session;
+      const run = (runRef.current = runAfter(runRef.current, outcome));
       const d = res.decision;
       return {
         outcome,
@@ -40,6 +46,8 @@ export function SessionRunner({ repo, session: initial, puzzles, resumedAt, time
         level: d?.next.level ?? p.difficulty,
         reason: d && d.ruleId !== 'insufficient' ? d.reason : undefined,
         moved: d && d.decision !== 'stay' ? d.decision : undefined,
+        run,
+        milestone: isMilestone(run, res.session.status === 'complete', s.itemIds.length),
       };
     },
     [repo, puzzles, lookup],
@@ -85,6 +93,7 @@ export function SessionRunner({ repo, session: initial, puzzles, resumedAt, time
         resumed={resumedAt !== undefined && session.position === initial.position}
         showFeedback={!isAssessment}
         header={header}
+        effects={isAssessment ? undefined : effects}
         onSubmit={onSubmit}
         onNext={onNext}
       />
