@@ -2,7 +2,7 @@
 //   out-e2e-hooks/  test build with migration hooks (NEXT_PUBLIC_TEST_HOOKS=1)
 //   out-pages/Brain-Checking-Game/  GitHub Pages build (BASE_PATH sub-path)
 //   out/            normal production build
-// Both folders are generated build output; nothing else is touched.
+// All three folders are generated build output; nothing else is touched.
 import { execSync } from 'node:child_process';
 import { existsSync, mkdirSync, renameSync, rmSync } from 'node:fs';
 

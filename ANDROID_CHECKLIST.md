@@ -26,6 +26,8 @@ An installable PWA needs `https://` or `localhost`. Your PC's address on Wi-Fi (
 
 **Route B: GitHub Pages (set up 2026-12-23 at your request)**
 - On the phone, open Chrome at https://ashimmahapatro-dot.github.io/Brain-Checking-Game/ and wait for the first full load. Every push to `main` redeploys it (`.github/workflows/pages.yml`).
+- Progress does **not** carry over between routes: `localhost` and the Pages address are separate sites to the browser. To move it, use Settings → Download backup on the old one, then Settings → Import backup file on the new one.
+- The Pages address is shared by all of your GitHub project sites (same `github.io` origin), so their saved data and storage quota are shared too.
 
 ## 2. Install
 - [ ] Chrome offers "Install app" (menu ⋮ → Install app / Add to Home screen).

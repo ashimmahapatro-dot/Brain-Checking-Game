@@ -2,6 +2,8 @@
 # https://ashimmahapatro-dot.github.io/Brain-Checking-Game/
 # Runs on every push to main, or by hand from the Actions tab.
 # Free for public repositories (GitHub Actions + Pages); no secrets needed.
+# Nothing deploys unless the checks and the sub-path browser test pass, and the
+# folder deployed is the exact build that test ran against.
 name: Deploy to GitHub Pages
 
 on:
@@ -11,8 +13,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -30,18 +30,23 @@ jobs:
       - run: npm ci
       - name: Type check, lint and unit tests
         run: npx tsc --noEmit && npx eslint . && npx vitest run
-      - name: Build (served under /Brain-Checking-Game)
-        run: npm run build
-        env:
-          BASE_PATH: /Brain-Checking-Game
+      - name: Build the root, test-hooks and /Brain-Checking-Game outputs
+        run: npm run build:e2e
+      - name: Install Chromium for the browser test
+        run: npx playwright install --with-deps chromium
+      - name: Sub-path browser test (installable, offline, saving)
+        run: npx playwright test --project pages
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: out
+          path: out-pages/Brain-Checking-Game
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
