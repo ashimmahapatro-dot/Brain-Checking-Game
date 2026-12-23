@@ -59,7 +59,9 @@ export const V1_VALIDATORS: ValidatorMap = {
     r.key === 'prefs' &&
     ['system', 'dark', 'light'].includes(r.theme as string) &&
     [10, 15, 20].includes(r.workoutMinutes as number) &&
-    typeof r.reducedMotion === 'boolean',
+    typeof r.reducedMotion === 'boolean' &&
+    (r.sound === undefined || typeof r.sound === 'boolean') &&
+    (r.vibration === undefined || typeof r.vibration === 'boolean'),
   answers: (r) =>
     isObj(r) &&
     isStr(r.id) &&
@@ -83,7 +85,8 @@ export const V1_VALIDATORS: ValidatorMap = {
     isNum(r.startedAt) &&
     Array.isArray(r.itemIds) &&
     isNum(r.position) &&
-    Array.isArray(r.decisions),
+    Array.isArray(r.decisions) &&
+    (r.review === undefined || r.review === true),
   categoryStats: (r) =>
     isObj(r) && isCategory(r.category) && isNum(r.answered) && isNum(r.correct) && isNum(r.totalMs) && isNum(r.updatedAt),
   levels: (r) =>

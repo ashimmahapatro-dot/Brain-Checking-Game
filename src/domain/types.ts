@@ -97,6 +97,8 @@ export interface SessionRecord {
   /** Adaptive decision reasons recorded during the session. */
   /** `level` is the level after the decision (recorded from Phase 7 on; absent in older records). */
   decisions: { category: CategoryId; decision: 'up' | 'down' | 'stay'; ruleId: string; reason: string; at: number; level?: Level }[];
+  /** A "Review mistakes" practice session: its answers never change levels. */
+  review?: true;
 }
 
 export interface PrefsRecord {
@@ -104,6 +106,10 @@ export interface PrefsRecord {
   theme: 'system' | 'dark' | 'light';
   workoutMinutes: 10 | 15 | 20;
   reducedMotion: boolean;
+  /** Answer tones; missing means on. */
+  sound?: boolean;
+  /** Vibration on mistakes (Android); missing means on. */
+  vibration?: boolean;
   lastExportAt?: number;
 }
 
