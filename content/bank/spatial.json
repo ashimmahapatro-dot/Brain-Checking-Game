@@ -1,0 +1,3481 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "spatial",
+ "puzzles": [
+  {
+   "id": "spatial-any-rotation-L1-0",
+   "category": "spatial",
+   "subtype": "mental-rotation",
+   "difficulty": 1,
+   "question": "Which option is the same shape, only turned? (The others are mirror images.)",
+   "correctAnswer": "0,0;0,1;1,1;2,1",
+   "explanation": [
+    {
+     "text": "The shape turned 90° anticlockwise gives this option.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,2;1,0;1,1;1,2",
+       "ops": [
+        "ccw"
+       ]
+      },
+      "expected": "0,0;0,1;1,1;2,1"
+     }
+    },
+    {
+     "text": "The other options are mirror images: no amount of turning makes them match.",
+     "check": {
+      "kind": "rotation-match",
+      "input": {
+       "shape": "0,2;1,0;1,1;1,2",
+       "options": [
+        "0,1;1,1;2,0;2,1",
+        "0,0;1,0;1,1;1,2",
+        "0,0;0,1;1,0;2,0",
+        "0,0;0,1;1,1;2,1"
+       ]
+      },
+      "expected": "0,0;0,1;1,1;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Find a corner where the shape turns left or right; a mirror image turns the other way.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:mental-rotation:any",
+   "data": {
+    "kind": "mental-rotation",
+    "shape": "0,2;1,0;1,1;1,2"
+   },
+   "options": [
+    "0,1;1,1;2,0;2,1",
+    "0,0;1,0;1,1;1,2",
+    "0,0;0,1;1,0;2,0",
+    "0,0;0,1;1,1;2,1"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-any-rotation-L2-0",
+   "category": "spatial",
+   "subtype": "mental-rotation",
+   "difficulty": 2,
+   "question": "Which option is the same shape, only turned? (The others are mirror images.)",
+   "correctAnswer": "0,2;0,3;1,0;1,1;1,2",
+   "explanation": [
+    {
+     "text": "The shape turned 90° clockwise gives this option.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;1,0;1,1;2,1;3,1",
+       "ops": [
+        "cw"
+       ]
+      },
+      "expected": "0,2;0,3;1,0;1,1;1,2"
+     }
+    },
+    {
+     "text": "The other options are mirror images: no amount of turning makes them match.",
+     "check": {
+      "kind": "rotation-match",
+      "input": {
+       "shape": "0,0;1,0;1,1;2,1;3,1",
+       "options": [
+        "0,0;0,1;1,1;1,2;1,3",
+        "0,1;1,0;1,1;2,0;3,0",
+        "0,2;0,3;1,0;1,1;1,2",
+        "0,1;1,1;2,0;2,1;3,0"
+       ]
+      },
+      "expected": "0,2;0,3;1,0;1,1;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Find a corner where the shape turns left or right; a mirror image turns the other way.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:mental-rotation:any",
+   "data": {
+    "kind": "mental-rotation",
+    "shape": "0,0;1,0;1,1;2,1;3,1"
+   },
+   "options": [
+    "0,0;0,1;1,1;1,2;1,3",
+    "0,1;1,0;1,1;2,0;3,0",
+    "0,2;0,3;1,0;1,1;1,2",
+    "0,1;1,1;2,0;2,1;3,0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-any-rotation-L3-0",
+   "category": "spatial",
+   "subtype": "mental-rotation",
+   "difficulty": 3,
+   "question": "Which option is the same shape, only turned? (The others are mirror images.)",
+   "correctAnswer": "0,1;1,0;1,1;1,2;2,0",
+   "explanation": [
+    {
+     "text": "The shape turned 90° anticlockwise gives this option.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;1,1;1,2;2,1",
+       "ops": [
+        "ccw"
+       ]
+      },
+      "expected": "0,1;1,0;1,1;1,2;2,0"
+     }
+    },
+    {
+     "text": "The other options are mirror images: no amount of turning makes them match.",
+     "check": {
+      "kind": "rotation-match",
+      "input": {
+       "shape": "0,0;0,1;1,1;1,2;2,1",
+       "options": [
+        "0,1;1,0;1,1;1,2;2,0",
+        "0,1;1,0;1,1;1,2;2,2",
+        "0,1;0,2;1,0;1,1;2,1",
+        "0,0;1,0;1,1;1,2;2,1"
+       ]
+      },
+      "expected": "0,1;1,0;1,1;1,2;2,0"
+     }
+    }
+   ],
+   "solvingMethod": "Find a corner where the shape turns left or right; a mirror image turns the other way.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:mental-rotation:any",
+   "data": {
+    "kind": "mental-rotation",
+    "shape": "0,0;0,1;1,1;1,2;2,1"
+   },
+   "options": [
+    "0,1;1,0;1,1;1,2;2,0",
+    "0,1;1,0;1,1;1,2;2,2",
+    "0,1;0,2;1,0;1,1;2,1",
+    "0,0;1,0;1,1;1,2;2,1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-any-rotation-L4-0",
+   "category": "spatial",
+   "subtype": "mental-rotation",
+   "difficulty": 4,
+   "question": "Which option is the same shape, only turned? (The others are mirror images.)",
+   "correctAnswer": "0,0;1,0;2,0;2,1;3,0;3,1",
+   "explanation": [
+    {
+     "text": "The shape turned 90° anticlockwise gives this option.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;0,2;0,3;1,0;1,1",
+       "ops": [
+        "ccw"
+       ]
+      },
+      "expected": "0,0;1,0;2,0;2,1;3,0;3,1"
+     }
+    },
+    {
+     "text": "The other options are mirror images: no amount of turning makes them match.",
+     "check": {
+      "kind": "rotation-match",
+      "input": {
+       "shape": "0,0;0,1;0,2;0,3;1,0;1,1",
+       "options": [
+        "0,0;1,0;2,0;2,1;3,0;3,1",
+        "0,0;0,1;1,0;1,1;2,0;3,0",
+        "0,0;0,1;0,2;0,3;1,2;1,3",
+        "0,1;1,1;2,0;2,1;3,0;3,1"
+       ]
+      },
+      "expected": "0,0;1,0;2,0;2,1;3,0;3,1"
+     }
+    }
+   ],
+   "solvingMethod": "Find a corner where the shape turns left or right; a mirror image turns the other way.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:mental-rotation:any",
+   "data": {
+    "kind": "mental-rotation",
+    "shape": "0,0;0,1;0,2;0,3;1,0;1,1"
+   },
+   "options": [
+    "0,0;1,0;2,0;2,1;3,0;3,1",
+    "0,0;0,1;1,0;1,1;2,0;3,0",
+    "0,0;0,1;0,2;0,3;1,2;1,3",
+    "0,1;1,1;2,0;2,1;3,0;3,1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-any-rotation-L5-0",
+   "category": "spatial",
+   "subtype": "mental-rotation",
+   "difficulty": 5,
+   "question": "Which option is the same shape, only turned? (The others are mirror images.)",
+   "correctAnswer": "0,0;0,2;1,0;1,1;1,2;1,3;2,3",
+   "explanation": [
+    {
+     "text": "The shape turned 90° clockwise gives this option.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;0,2;1,0;1,1;2,1;3,0;3,1",
+       "ops": [
+        "cw"
+       ]
+      },
+      "expected": "0,0;0,2;1,0;1,1;1,2;1,3;2,3"
+     }
+    },
+    {
+     "text": "The other options are mirror images: no amount of turning makes them match.",
+     "check": {
+      "kind": "rotation-match",
+      "input": {
+       "shape": "0,1;0,2;1,0;1,1;2,1;3,0;3,1",
+       "options": [
+        "0,1;0,3;1,0;1,1;1,2;1,3;2,0",
+        "0,3;1,0;1,1;1,2;1,3;2,0;2,2",
+        "0,0;0,1;1,1;1,2;2,1;3,1;3,2",
+        "0,0;0,2;1,0;1,1;1,2;1,3;2,3"
+       ]
+      },
+      "expected": "0,0;0,2;1,0;1,1;1,2;1,3;2,3"
+     }
+    }
+   ],
+   "solvingMethod": "Find a corner where the shape turns left or right; a mirror image turns the other way.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:mental-rotation:any",
+   "data": {
+    "kind": "mental-rotation",
+    "shape": "0,1;0,2;1,0;1,1;2,1;3,0;3,1"
+   },
+   "options": [
+    "0,1;0,3;1,0;1,1;1,2;1,3;2,0",
+    "0,3;1,0;1,1;1,2;1,3;2,0;2,2",
+    "0,0;0,1;1,1;1,2;2,1;3,1;3,2",
+    "0,0;0,2;1,0;1,1;1,2;1,3;2,3"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-compass-eighth-L3-0",
+   "category": "spatial",
+   "subtype": "compass",
+   "difficulty": 3,
+   "question": "You are facing north-west. You turn 45° to the left, then turn right, then turn right, then turn 45° to the left. Which way are you facing now?",
+   "correctAnswer": "north-east",
+   "explanation": [
+    {
+     "text": "Add up the turns: -45° +90° +90° -45°, measured clockwise from north-west.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(-45) + (90) + (90) + (-45)"
+      },
+      "expected": 90
+     }
+    },
+    {
+     "text": "So you end up facing north-east.",
+     "check": {
+      "kind": "compass",
+      "input": {
+       "start": "north-west",
+       "turns": [
+        "left45",
+        "right",
+        "right",
+        "left45"
+       ]
+      },
+      "expected": "north-east"
+     }
+    }
+   ],
+   "solvingMethod": "Count each right turn as +90° and each left turn as −90°, then add them up.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:compass:eighth",
+   "data": {
+    "kind": "compass",
+    "start": "north-west",
+    "turns": [
+     "left45",
+     "right",
+     "right",
+     "left45"
+    ]
+   },
+   "options": [
+    "north-east",
+    "west",
+    "south",
+    "east"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-compass-eighth-L4-0",
+   "category": "spatial",
+   "subtype": "compass",
+   "difficulty": 4,
+   "question": "You are facing north-east. You turn 45° to the left, then turn 45° to the left, then turn 45° to the right, then turn around, then turn left. Which way are you facing now?",
+   "correctAnswer": "east",
+   "explanation": [
+    {
+     "text": "Add up the turns: -45° -45° +45° +180° -90°, measured clockwise from north-east.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(-45) + (-45) + (45) + (180) + (-90)"
+      },
+      "expected": 45
+     }
+    },
+    {
+     "text": "So you end up facing east.",
+     "check": {
+      "kind": "compass",
+      "input": {
+       "start": "north-east",
+       "turns": [
+        "left45",
+        "left45",
+        "right45",
+        "about",
+        "left"
+       ]
+      },
+      "expected": "east"
+     }
+    }
+   ],
+   "solvingMethod": "Count each right turn as +90° and each left turn as −90°, then add them up.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:compass:eighth",
+   "data": {
+    "kind": "compass",
+    "start": "north-east",
+    "turns": [
+     "left45",
+     "left45",
+     "right45",
+     "about",
+     "left"
+    ]
+   },
+   "options": [
+    "north",
+    "south-east",
+    "north-east",
+    "east"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-compass-eighth-L5-0",
+   "category": "spatial",
+   "subtype": "compass",
+   "difficulty": 5,
+   "question": "You are facing south-west. You turn 45° to the right, then turn left, then turn right, then turn 45° to the left, then turn around, then turn right. Which way are you facing now?",
+   "correctAnswer": "south-east",
+   "explanation": [
+    {
+     "text": "Add up the turns: +45° -90° +90° -45° +180° +90°, measured clockwise from south-west.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(45) + (-90) + (90) + (-45) + (180) + (90)"
+      },
+      "expected": 270
+     }
+    },
+    {
+     "text": "So you end up facing south-east.",
+     "check": {
+      "kind": "compass",
+      "input": {
+       "start": "south-west",
+       "turns": [
+        "right45",
+        "left",
+        "right",
+        "left45",
+        "about",
+        "right"
+       ]
+      },
+      "expected": "south-east"
+     }
+    }
+   ],
+   "solvingMethod": "Count each right turn as +90° and each left turn as −90°, then add them up.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:compass:eighth",
+   "data": {
+    "kind": "compass",
+    "start": "south-west",
+    "turns": [
+     "right45",
+     "left",
+     "right",
+     "left45",
+     "about",
+     "right"
+    ]
+   },
+   "options": [
+    "south",
+    "south-west",
+    "north-east",
+    "south-east"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-compass-quarter-L1-0",
+   "category": "spatial",
+   "subtype": "compass",
+   "difficulty": 1,
+   "question": "You are facing east. You turn right, then turn left. Which way are you facing now?",
+   "correctAnswer": "east",
+   "explanation": [
+    {
+     "text": "Add up the turns: +90° -90°, measured clockwise from east.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(90) + (-90)"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "So you end up facing east.",
+     "check": {
+      "kind": "compass",
+      "input": {
+       "start": "east",
+       "turns": [
+        "right",
+        "left"
+       ]
+      },
+      "expected": "east"
+     }
+    }
+   ],
+   "solvingMethod": "Count each right turn as +90° and each left turn as −90°, then add them up.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:compass:quarter",
+   "data": {
+    "kind": "compass",
+    "start": "east",
+    "turns": [
+     "right",
+     "left"
+    ]
+   },
+   "options": [
+    "north",
+    "south",
+    "west",
+    "east"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-compass-quarter-L2-0",
+   "category": "spatial",
+   "subtype": "compass",
+   "difficulty": 2,
+   "question": "You are facing east. You turn right, then turn right, then turn around. Which way are you facing now?",
+   "correctAnswer": "east",
+   "explanation": [
+    {
+     "text": "Add up the turns: +90° +90° +180°, measured clockwise from east.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(90) + (90) + (180)"
+      },
+      "expected": 360
+     }
+    },
+    {
+     "text": "So you end up facing east.",
+     "check": {
+      "kind": "compass",
+      "input": {
+       "start": "east",
+       "turns": [
+        "right",
+        "right",
+        "about"
+       ]
+      },
+      "expected": "east"
+     }
+    }
+   ],
+   "solvingMethod": "Count each right turn as +90° and each left turn as −90°, then add them up.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:compass:quarter",
+   "data": {
+    "kind": "compass",
+    "start": "east",
+    "turns": [
+     "right",
+     "right",
+     "about"
+    ]
+   },
+   "options": [
+    "east",
+    "south",
+    "west",
+    "north"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-compass-quarter-L3-0",
+   "category": "spatial",
+   "subtype": "compass",
+   "difficulty": 3,
+   "question": "You are facing west. You turn right, then turn right, then turn right, then turn left. Which way are you facing now?",
+   "correctAnswer": "east",
+   "explanation": [
+    {
+     "text": "Add up the turns: +90° +90° +90° -90°, measured clockwise from west.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(90) + (90) + (90) + (-90)"
+      },
+      "expected": 180
+     }
+    },
+    {
+     "text": "So you end up facing east.",
+     "check": {
+      "kind": "compass",
+      "input": {
+       "start": "west",
+       "turns": [
+        "right",
+        "right",
+        "right",
+        "left"
+       ]
+      },
+      "expected": "east"
+     }
+    }
+   ],
+   "solvingMethod": "Count each right turn as +90° and each left turn as −90°, then add them up.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:compass:quarter",
+   "data": {
+    "kind": "compass",
+    "start": "west",
+    "turns": [
+     "right",
+     "right",
+     "right",
+     "left"
+    ]
+   },
+   "options": [
+    "west",
+    "south",
+    "east",
+    "north"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-cube-net-invalid-L3-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 3,
+   "question": "Three of these nets fold into a closed cube. Which one does NOT?",
+   "correctAnswer": "0,2;1,0;1,1;1,2;1,3;1,4",
+   "explanation": [
+    {
+     "text": "In this net, two squares land on the same face when it is folded, leaving one face open.",
+     "check": {
+      "kind": "net-folds",
+      "input": {
+       "net": "0,2;1,0;1,1;1,2;1,3;1,4"
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "Only this option has that property.",
+     "check": {
+      "kind": "net-select",
+      "input": {
+       "options": [
+        "0,2;1,0;1,1;1,2;1,3;1,4",
+        "0,0;0,1;1,1;1,2;2,2;2,3",
+        "0,1;0,2;1,1;2,0;2,1;3,1",
+        "0,0;0,1;1,1;2,1;3,1;3,2"
+       ],
+       "wantValid": false
+      },
+      "expected": "0,2;1,0;1,1;1,2;1,3;1,4"
+     }
+    }
+   ],
+   "solvingMethod": "Pick a base square and fold the neighbours up one at a time; watch for two squares meeting on one face.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:invalid",
+   "data": {
+    "kind": "cube-net",
+    "query": "invalid"
+   },
+   "options": [
+    "0,2;1,0;1,1;1,2;1,3;1,4",
+    "0,0;0,1;1,1;1,2;2,2;2,3",
+    "0,1;0,2;1,1;2,0;2,1;3,1",
+    "0,0;0,1;1,1;2,1;3,1;3,2"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-cube-net-invalid-L4-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 4,
+   "question": "Three of these nets fold into a closed cube. Which one does NOT?",
+   "correctAnswer": "0,1;1,0;1,1;2,0;2,1;2,2",
+   "explanation": [
+    {
+     "text": "In this net, two squares land on the same face when it is folded, leaving one face open.",
+     "check": {
+      "kind": "net-folds",
+      "input": {
+       "net": "0,1;1,0;1,1;2,0;2,1;2,2"
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "Only this option has that property.",
+     "check": {
+      "kind": "net-select",
+      "input": {
+       "options": [
+        "0,1;1,0;1,1;2,0;2,1;2,2",
+        "0,1;1,0;1,1;1,2;1,3;2,1",
+        "0,1;1,0;1,1;2,1;2,2;3,1",
+        "0,0;0,1;1,1;2,1;2,2;3,1"
+       ],
+       "wantValid": false
+      },
+      "expected": "0,1;1,0;1,1;2,0;2,1;2,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick a base square and fold the neighbours up one at a time; watch for two squares meeting on one face.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:invalid",
+   "data": {
+    "kind": "cube-net",
+    "query": "invalid"
+   },
+   "options": [
+    "0,1;1,0;1,1;2,0;2,1;2,2",
+    "0,1;1,0;1,1;1,2;1,3;2,1",
+    "0,1;1,0;1,1;2,1;2,2;3,1",
+    "0,0;0,1;1,1;2,1;2,2;3,1"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "spatial-cube-net-invalid-L5-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 5,
+   "question": "Three of these nets fold into a closed cube. Which one does NOT?",
+   "correctAnswer": "0,0;0,1;0,2;1,0;1,1;1,2",
+   "explanation": [
+    {
+     "text": "In this net, two squares land on the same face when it is folded, leaving one face open.",
+     "check": {
+      "kind": "net-folds",
+      "input": {
+       "net": "0,0;0,1;0,2;1,0;1,1;1,2"
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "Only this option has that property.",
+     "check": {
+      "kind": "net-select",
+      "input": {
+       "options": [
+        "0,0;0,1;0,2;1,0;1,1;1,2",
+        "0,2;1,1;1,2;2,0;2,1;3,0",
+        "0,1;1,1;2,1;2,2;3,0;3,1",
+        "0,1;1,1;2,0;2,1;3,1;3,2"
+       ],
+       "wantValid": false
+      },
+      "expected": "0,0;0,1;0,2;1,0;1,1;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick a base square and fold the neighbours up one at a time; watch for two squares meeting on one face.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:invalid",
+   "data": {
+    "kind": "cube-net",
+    "query": "invalid"
+   },
+   "options": [
+    "0,0;0,1;0,2;1,0;1,1;1,2",
+    "0,2;1,1;1,2;2,0;2,1;3,0",
+    "0,1;1,1;2,1;2,2;3,0;3,1",
+    "0,1;1,1;2,0;2,1;3,1;3,2"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "spatial-cube-net-opposite-L4-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 4,
+   "question": "This net is folded into a cube. Which letter ends up opposite A?",
+   "correctAnswer": "F",
+   "explanation": [
+    {
+     "text": "A and F are in a straight line with one square between them, so they become opposite faces.",
+     "check": {
+      "kind": "cube-opposite",
+      "input": {
+       "net": "0,1;1,0;1,1;1,2;2,1;3,1",
+       "labels": [
+        "B",
+        "F",
+        "E",
+        "A",
+        "C",
+        "D"
+       ],
+       "label": "A"
+      },
+      "expected": "F"
+     }
+    }
+   ],
+   "solvingMethod": "Squares in a straight line with one square between them end up opposite each other.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:opposite",
+   "data": {
+    "kind": "cube-net",
+    "query": "opposite",
+    "net": "0,1;1,0;1,1;1,2;2,1;3,1",
+    "labels": [
+     "B",
+     "F",
+     "E",
+     "A",
+     "C",
+     "D"
+    ],
+    "label": "A"
+   },
+   "options": [
+    "D",
+    "C",
+    "F",
+    "E"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "spatial-cube-net-opposite-L5-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 5,
+   "question": "This net is folded into a cube. Which letter ends up opposite C?",
+   "correctAnswer": "D",
+   "explanation": [
+    {
+     "text": "Fold the net around C: the four squares that touch it become its sides, and D is the face left over.",
+     "check": {
+      "kind": "cube-opposite",
+      "input": {
+       "net": "0,0;0,1;1,1;1,2;2,1;3,1",
+       "labels": [
+        "D",
+        "A",
+        "B",
+        "C",
+        "F",
+        "E"
+       ],
+       "label": "C"
+      },
+      "expected": "D"
+     }
+    }
+   ],
+   "solvingMethod": "Squares in a straight line with one square between them end up opposite each other.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:opposite",
+   "data": {
+    "kind": "cube-net",
+    "query": "opposite",
+    "net": "0,0;0,1;1,1;1,2;2,1;3,1",
+    "labels": [
+     "D",
+     "A",
+     "B",
+     "C",
+     "F",
+     "E"
+    ],
+    "label": "C"
+   },
+   "options": [
+    "F",
+    "B",
+    "D",
+    "A"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "spatial-cube-net-valid-L3-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 3,
+   "question": "Which of these nets folds into a closed cube?",
+   "correctAnswer": "0,1;1,0;1,1;2,1;3,1;3,2",
+   "explanation": [
+    {
+     "text": "Fold each net in your mind: in the others, two squares land on the same face.",
+     "check": {
+      "kind": "net-folds",
+      "input": {
+       "net": "0,1;1,0;1,1;2,1;3,1;3,2"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "Only this option has that property.",
+     "check": {
+      "kind": "net-select",
+      "input": {
+       "options": [
+        "0,1;1,0;1,1;2,1;3,1;3,2",
+        "0,1;0,2;1,0;1,1;2,0;2,1",
+        "0,0;0,1;0,2;0,3;1,2;1,3",
+        "0,1;1,0;1,1;2,0;2,1;3,0"
+       ],
+       "wantValid": true
+      },
+      "expected": "0,1;1,0;1,1;2,1;3,1;3,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick a base square and fold the neighbours up one at a time; watch for two squares meeting on one face.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:valid",
+   "data": {
+    "kind": "cube-net",
+    "query": "valid"
+   },
+   "options": [
+    "0,1;1,0;1,1;2,1;3,1;3,2",
+    "0,1;0,2;1,0;1,1;2,0;2,1",
+    "0,0;0,1;0,2;0,3;1,2;1,3",
+    "0,1;1,0;1,1;2,0;2,1;3,0"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-cube-net-valid-L4-0",
+   "category": "spatial",
+   "subtype": "cube-net",
+   "difficulty": 4,
+   "question": "Which of these nets folds into a closed cube?",
+   "correctAnswer": "0,0;0,1;1,1;2,1;3,1;3,2",
+   "explanation": [
+    {
+     "text": "Fold each net in your mind: in the others, two squares land on the same face.",
+     "check": {
+      "kind": "net-folds",
+      "input": {
+       "net": "0,0;0,1;1,1;2,1;3,1;3,2"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "Only this option has that property.",
+     "check": {
+      "kind": "net-select",
+      "input": {
+       "options": [
+        "0,0;1,0;1,1;2,0;2,1;2,2",
+        "0,0;0,1;0,2;0,3;1,0;1,1",
+        "0,0;0,1;1,1;2,1;3,1;3,2",
+        "0,0;0,1;0,2;1,1;1,2;2,1"
+       ],
+       "wantValid": true
+      },
+      "expected": "0,0;0,1;1,1;2,1;3,1;3,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick a base square and fold the neighbours up one at a time; watch for two squares meeting on one face.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:cube-net:valid",
+   "data": {
+    "kind": "cube-net",
+    "query": "valid"
+   },
+   "options": [
+    "0,0;1,0;1,1;2,0;2,1;2,2",
+    "0,0;0,1;0,2;0,3;1,0;1,1",
+    "0,0;0,1;1,1;2,1;3,1;3,2",
+    "0,0;0,1;0,2;1,1;1,2;2,1"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "spatial-flip-then-cw-L4-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 4,
+   "question": "Which option shows the shape flipped left to right (mirror image), then turned 90° clockwise?",
+   "correctAnswer": "0,0;0,1;1,0;2,0;2,1;3,0",
+   "explanation": [
+    {
+     "text": "After being flipped left to right (mirror image), the shape looks like this.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;0,3;1,0;1,1;1,2;1,3",
+       "ops": [
+        "flip-h"
+       ]
+      },
+      "expected": "0,0;0,2;1,0;1,1;1,2;1,3"
+     }
+    },
+    {
+     "text": "Track one distinctive corner of the shape through the moves: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;0,3;1,0;1,1;1,2;1,3",
+       "ops": [
+        "flip-h",
+        "cw"
+       ]
+      },
+      "expected": "0,0;0,1;1,0;2,0;2,1;3,0"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-h+cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;0,3;1,0;1,1;1,2;1,3",
+    "ops": [
+     "flip-h",
+     "cw"
+    ]
+   },
+   "options": [
+    "0,0;0,1;1,1;2,0;2,1;3,1",
+    "0,0;0,2;1,0;1,1;1,2;1,3",
+    "0,0;0,1;1,0;2,0;2,1;3,0",
+    "0,0;0,1;0,2;0,3;1,1;1,3"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-flip-then-cw-L5-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 5,
+   "question": "Which option shows the shape flipped left to right (mirror image), then turned 90° clockwise?",
+   "correctAnswer": "0,0;0,1;0,2;1,0;1,1;1,2;2,2",
+   "explanation": [
+    {
+     "text": "After being flipped left to right (mirror image), the shape looks like this.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;0,2;1,1;1,2;2,1;2,2",
+       "ops": [
+        "flip-h"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,0;1,1;2,0;2,1"
+     }
+    },
+    {
+     "text": "Track one distinctive corner of the shape through the moves: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;0,2;1,1;1,2;2,1;2,2",
+       "ops": [
+        "flip-h",
+        "cw"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,0;1,1;1,2;2,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-h+cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;0,1;0,2;1,1;1,2;2,1;2,2",
+    "ops": [
+     "flip-h",
+     "cw"
+    ]
+   },
+   "options": [
+    "0,2;1,0;1,1;1,2;2,0;2,1;2,2",
+    "0,0;1,0;1,1;1,2;2,0;2,1;2,2",
+    "0,0;0,1;0,2;1,0;1,1;1,2;2,2",
+    "0,1;0,2;1,1;1,2;2,0;2,1;2,2"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-flip-v-then-cw-L4-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 4,
+   "question": "Which option shows the shape flipped upside down (mirror image), then turned 90° clockwise?",
+   "correctAnswer": "0,0;0,1;0,2;1,2;1,3;2,2",
+   "explanation": [
+    {
+     "text": "After being flipped upside down (mirror image), the shape looks like this.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;1,0;2,0;2,1;2,2;3,1",
+       "ops": [
+        "flip-v"
+       ]
+      },
+      "expected": "0,1;1,0;1,1;1,2;2,0;3,0"
+     }
+    },
+    {
+     "text": "Track one distinctive corner of the shape through the moves: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;1,0;2,0;2,1;2,2;3,1",
+       "ops": [
+        "flip-v",
+        "cw"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,2;1,3;2,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-v+cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;1,0;2,0;2,1;2,2;3,1",
+    "ops": [
+     "flip-v",
+     "cw"
+    ]
+   },
+   "options": [
+    "0,2;1,2;1,3;2,0;2,1;2,2",
+    "0,1;1,0;1,1;1,2;2,2;3,2",
+    "0,0;1,0;2,0;2,1;2,2;3,1",
+    "0,0;0,1;0,2;1,2;1,3;2,2"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-flip-v-then-cw-L5-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 5,
+   "question": "Which option shows the shape flipped upside down (mirror image), then turned 90° clockwise?",
+   "correctAnswer": "0,2;1,2;2,0;2,1;2,2;3,2;3,3",
+   "explanation": [
+    {
+     "text": "After being flipped upside down (mirror image), the shape looks like this.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,2;1,2;2,0;2,1;2,2;2,3;3,3",
+       "ops": [
+        "flip-v"
+       ]
+      },
+      "expected": "0,3;1,0;1,1;1,2;1,3;2,2;3,2"
+     }
+    },
+    {
+     "text": "Track one distinctive corner of the shape through the moves: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,2;1,2;2,0;2,1;2,2;2,3;3,3",
+       "ops": [
+        "flip-v",
+        "cw"
+       ]
+      },
+      "expected": "0,2;1,2;2,0;2,1;2,2;3,2;3,3"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-v+cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,2;1,2;2,0;2,1;2,2;2,3;3,3",
+    "ops": [
+     "flip-v",
+     "cw"
+    ]
+   },
+   "options": [
+    "0,0;1,0;1,1;1,2;1,3;2,1;3,1",
+    "0,2;1,2;2,0;2,1;2,2;3,2;3,3",
+    "0,1;1,1;2,1;2,2;2,3;3,0;3,1",
+    "0,1;1,1;2,0;2,1;2,2;2,3;3,0"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-fold-1-L1-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 1,
+   "question": "A square sheet of paper is folded: the bottom half is folded up onto the top half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "0,3;3,3",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 2 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "B"
+       ],
+       "punches": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      "expected": "0,3;3,3"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:1",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "B"
+    ],
+    "punches": [
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "options": [
+    "3,0;3,3",
+    "0,0;3,0",
+    "0,3;3,3",
+    "0,3"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-fold-1-L2-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 2,
+   "question": "A square sheet of paper is folded: the left half is folded over onto the right half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "0,0;0,3",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 2 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "L"
+       ],
+       "punches": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      "expected": "0,0;0,3"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:1",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "L"
+    ],
+    "punches": [
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "options": [
+    "0,3",
+    "0,0;3,0",
+    "3,0;3,3",
+    "0,0;0,3"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-fold-2-cross-2holes-L5-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 5,
+   "question": "A square sheet of paper is folded: the bottom half is folded up onto the top half; then the left half is folded over onto the right half. Holes are punched through the marked squares. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "0,0;0,3;1,0;1,3;2,0;2,3;3,0;3,3",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 8 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "B",
+        "L"
+       ],
+       "punches": [
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         3
+        ]
+       ]
+      },
+      "expected": "0,0;0,3;1,0;1,3;2,0;2,3;3,0;3,3"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:2-cross-multi",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "B",
+     "L"
+    ],
+    "punches": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "options": [
+    "0,0;0,3;1,0;1,3",
+    "0,0;0,3;1,0;1,3;2,0;2,3;3,0;3,3",
+    "0,3;1,3",
+    "0,0;0,1;0,2;0,3;3,0;3,1;3,2;3,3"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "spatial-fold-2-cross-L3-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 3,
+   "question": "A square sheet of paper is folded: the right half is folded over onto the left half; then the bottom half is folded up onto the top half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "0,1;0,2;3,1;3,2",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 4 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "R",
+        "B"
+       ],
+       "punches": [
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      "expected": "0,1;0,2;3,1;3,2"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:2-cross",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "R",
+     "B"
+    ],
+    "punches": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "options": [
+    "0,1;0,2;3,1;3,2",
+    "1,0;1,3;2,0;2,3",
+    "0,1",
+    "0,1;3,1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-fold-2-cross-L4-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 4,
+   "question": "A square sheet of paper is folded: the top half is folded down onto the bottom half; then the left half is folded over onto the right half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "0,1;0,2;3,1;3,2",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 4 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "T",
+        "L"
+       ],
+       "punches": [
+        [
+         3,
+         2
+        ]
+       ]
+      },
+      "expected": "0,1;0,2;3,1;3,2"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:2-cross",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "T",
+     "L"
+    ],
+    "punches": [
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   "options": [
+    "3,1;3,2",
+    "1,0;1,3;2,0;2,3",
+    "0,1;0,2;3,1;3,2",
+    "3,2"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "spatial-fold-2-cross-L5-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 5,
+   "question": "A square sheet of paper is folded: the top half is folded down onto the bottom half; then the left half is folded over onto the right half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "1,0;1,3;2,0;2,3",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 4 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "T",
+        "L"
+       ],
+       "punches": [
+        [
+         2,
+         3
+        ]
+       ]
+      },
+      "expected": "1,0;1,3;2,0;2,3"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:2-cross",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "T",
+     "L"
+    ],
+    "punches": [
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "options": [
+    "1,0;1,3;2,0;2,3",
+    "2,3",
+    "0,1;0,2;3,1;3,2",
+    "2,0;2,3"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "spatial-fold-2-same-L3-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 3,
+   "question": "A square sheet of paper is folded: the bottom half is folded up onto the top half; then the bottom half is folded up onto the top half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "0,2;1,2;2,2;3,2",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 4 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "B",
+        "B"
+       ],
+       "punches": [
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      "expected": "0,2;1,2;2,2;3,2"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:2-same",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "B",
+     "B"
+    ],
+    "punches": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   "options": [
+    "0,2;3,2",
+    "2,0;2,1;2,2;2,3",
+    "0,2;1,2;2,2;3,2",
+    "0,2"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-fold-2-same-L4-0",
+   "category": "spatial",
+   "subtype": "paper-fold",
+   "difficulty": 4,
+   "question": "A square sheet of paper is folded: the right half is folded over onto the left half; then the right half is folded over onto the left half. A hole is punched through the marked square. Which picture shows the sheet when it is unfolded?",
+   "correctAnswer": "1,0;1,1;1,2;1,3",
+   "explanation": [
+    {
+     "text": "Unfold one step at a time: each unfold mirrors every hole across that fold line, giving 4 holes.",
+     "check": {
+      "kind": "unfold",
+      "input": {
+       "n": 4,
+       "folds": [
+        "R",
+        "R"
+       ],
+       "punches": [
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      "expected": "1,0;1,1;1,2;1,3"
+     }
+    }
+   ],
+   "solvingMethod": "Undo the folds in reverse order; each one doubles the holes as a mirror image.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:paper-fold:2-same",
+   "data": {
+    "kind": "paper-fold",
+    "n": 4,
+    "folds": [
+     "R",
+     "R"
+    ],
+    "punches": [
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   "options": [
+    "1,0",
+    "0,1;1,1;2,1;3,1",
+    "1,0;1,1;1,2;1,3",
+    "1,0;1,3"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "spatial-grid-walk-absolute-L1-0",
+   "category": "spatial",
+   "subtype": "grid-walk",
+   "difficulty": 1,
+   "question": "On a 6×6 grid (columns A–F from left to right, rows 1–6 from top to bottom) a counter starts on E5. It moves 3 squares up, 1 square down, 3 squares down. Which square is it on now?",
+   "correctAnswer": "E6",
+   "explanation": [
+    {
+     "text": "Follow each move from E5: the counter finishes on E6.",
+     "check": {
+      "kind": "grid-walk",
+      "input": {
+       "start": "E5",
+       "moves": [
+        {
+         "dir": "up",
+         "n": 3
+        },
+        {
+         "dir": "down",
+         "n": 1
+        },
+        {
+         "dir": "down",
+         "n": 3
+        }
+       ],
+       "relative": false
+      },
+      "expected": "E6"
+     }
+    }
+   ],
+   "solvingMethod": "Add up the horizontal and vertical moves separately.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:grid-walk:absolute",
+   "data": {
+    "kind": "grid-walk",
+    "size": 6,
+    "start": "E5",
+    "moves": [
+     {
+      "dir": "up",
+      "n": 3
+     },
+     {
+      "dir": "down",
+      "n": 1
+     },
+     {
+      "dir": "down",
+      "n": 3
+     }
+    ],
+    "relative": false
+   },
+   "options": [
+    "D5",
+    "E6",
+    "D6",
+    "E5"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-grid-walk-absolute-L2-0",
+   "category": "spatial",
+   "subtype": "grid-walk",
+   "difficulty": 2,
+   "question": "On a 6×6 grid (columns A–F from left to right, rows 1–6 from top to bottom) a counter starts on E4. It moves 1 square left, 2 squares left, 3 squares right, 3 squares left. Which square is it on now?",
+   "correctAnswer": "B4",
+   "explanation": [
+    {
+     "text": "Follow each move from E4: the counter finishes on B4.",
+     "check": {
+      "kind": "grid-walk",
+      "input": {
+       "start": "E4",
+       "moves": [
+        {
+         "dir": "left",
+         "n": 1
+        },
+        {
+         "dir": "left",
+         "n": 2
+        },
+        {
+         "dir": "right",
+         "n": 3
+        },
+        {
+         "dir": "left",
+         "n": 3
+        }
+       ],
+       "relative": false
+      },
+      "expected": "B4"
+     }
+    }
+   ],
+   "solvingMethod": "Add up the horizontal and vertical moves separately.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:grid-walk:absolute",
+   "data": {
+    "kind": "grid-walk",
+    "size": 6,
+    "start": "E4",
+    "moves": [
+     {
+      "dir": "left",
+      "n": 1
+     },
+     {
+      "dir": "left",
+      "n": 2
+     },
+     {
+      "dir": "right",
+      "n": 3
+     },
+     {
+      "dir": "left",
+      "n": 3
+     }
+    ],
+    "relative": false
+   },
+   "options": [
+    "B4",
+    "A4",
+    "C5",
+    "B5"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-grid-walk-absolute-L3-0",
+   "category": "spatial",
+   "subtype": "grid-walk",
+   "difficulty": 3,
+   "question": "On a 6×6 grid (columns A–F from left to right, rows 1–6 from top to bottom) a counter starts on C4. It moves 2 squares left, 1 square down, 1 square up, 1 square up, 3 squares right. Which square is it on now?",
+   "correctAnswer": "D3",
+   "explanation": [
+    {
+     "text": "Follow each move from C4: the counter finishes on D3.",
+     "check": {
+      "kind": "grid-walk",
+      "input": {
+       "start": "C4",
+       "moves": [
+        {
+         "dir": "left",
+         "n": 2
+        },
+        {
+         "dir": "down",
+         "n": 1
+        },
+        {
+         "dir": "up",
+         "n": 1
+        },
+        {
+         "dir": "up",
+         "n": 1
+        },
+        {
+         "dir": "right",
+         "n": 3
+        }
+       ],
+       "relative": false
+      },
+      "expected": "D3"
+     }
+    }
+   ],
+   "solvingMethod": "Add up the horizontal and vertical moves separately.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:grid-walk:absolute",
+   "data": {
+    "kind": "grid-walk",
+    "size": 6,
+    "start": "C4",
+    "moves": [
+     {
+      "dir": "left",
+      "n": 2
+     },
+     {
+      "dir": "down",
+      "n": 1
+     },
+     {
+      "dir": "up",
+      "n": 1
+     },
+     {
+      "dir": "up",
+      "n": 1
+     },
+     {
+      "dir": "right",
+      "n": 3
+     }
+    ],
+    "relative": false
+   },
+   "options": [
+    "D3",
+    "D2",
+    "E4",
+    "C2"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-grid-walk-relative-L3-0",
+   "category": "spatial",
+   "subtype": "grid-walk",
+   "difficulty": 3,
+   "question": "On a 6×6 grid (columns A–F from left to right, rows 1–6 from top to bottom) you stand on D3 facing up the page (towards row 1). You walk 1 square forward, turn left, walk 2 squares forward, turn left, walk 3 squares forward. Which square are you on?",
+   "correctAnswer": "B5",
+   "explanation": [
+    {
+     "text": "Follow each move from D3: the counter finishes on B5.",
+     "check": {
+      "kind": "grid-walk",
+      "input": {
+       "start": "D3",
+       "moves": [
+        {
+         "forward": 1
+        },
+        {
+         "turn": "left"
+        },
+        {
+         "forward": 2
+        },
+        {
+         "turn": "left"
+        },
+        {
+         "forward": 3
+        }
+       ],
+       "relative": true
+      },
+      "expected": "B5"
+     }
+    }
+   ],
+   "solvingMethod": "Keep track of which way you face after each turn before moving.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:grid-walk:relative",
+   "data": {
+    "kind": "grid-walk",
+    "size": 6,
+    "start": "D3",
+    "moves": [
+     {
+      "forward": 1
+     },
+     {
+      "turn": "left"
+     },
+     {
+      "forward": 2
+     },
+     {
+      "turn": "left"
+     },
+     {
+      "forward": 3
+     }
+    ],
+    "relative": true
+   },
+   "options": [
+    "B5",
+    "A4",
+    "D3",
+    "C5"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-grid-walk-relative-L4-0",
+   "category": "spatial",
+   "subtype": "grid-walk",
+   "difficulty": 4,
+   "question": "On a 6×6 grid (columns A–F from left to right, rows 1–6 from top to bottom) you stand on C5 facing up the page (towards row 1). You walk 3 squares forward, turn right, walk 1 square forward, turn right, walk 2 squares forward, turn right. Which square are you on?",
+   "correctAnswer": "D4",
+   "explanation": [
+    {
+     "text": "Follow each move from C5: the counter finishes on D4.",
+     "check": {
+      "kind": "grid-walk",
+      "input": {
+       "start": "C5",
+       "moves": [
+        {
+         "forward": 3
+        },
+        {
+         "turn": "right"
+        },
+        {
+         "forward": 1
+        },
+        {
+         "turn": "right"
+        },
+        {
+         "forward": 2
+        },
+        {
+         "turn": "right"
+        }
+       ],
+       "relative": true
+      },
+      "expected": "D4"
+     }
+    }
+   ],
+   "solvingMethod": "Keep track of which way you face after each turn before moving.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:grid-walk:relative",
+   "data": {
+    "kind": "grid-walk",
+    "size": 6,
+    "start": "C5",
+    "moves": [
+     {
+      "forward": 3
+     },
+     {
+      "turn": "right"
+     },
+     {
+      "forward": 1
+     },
+     {
+      "turn": "right"
+     },
+     {
+      "forward": 2
+     },
+     {
+      "turn": "right"
+     }
+    ],
+    "relative": true
+   },
+   "options": [
+    "C3",
+    "E5",
+    "D4",
+    "D3"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-grid-walk-relative-L5-0",
+   "category": "spatial",
+   "subtype": "grid-walk",
+   "difficulty": 5,
+   "question": "On a 6×6 grid (columns A–F from left to right, rows 1–6 from top to bottom) you stand on D4 facing up the page (towards row 1). You walk 1 square forward, turn left, walk 1 square forward, turn left, walk 2 squares forward, turn left, walk 2 squares forward. Which square are you on?",
+   "correctAnswer": "E5",
+   "explanation": [
+    {
+     "text": "Follow each move from D4: the counter finishes on E5.",
+     "check": {
+      "kind": "grid-walk",
+      "input": {
+       "start": "D4",
+       "moves": [
+        {
+         "forward": 1
+        },
+        {
+         "turn": "left"
+        },
+        {
+         "forward": 1
+        },
+        {
+         "turn": "left"
+        },
+        {
+         "forward": 2
+        },
+        {
+         "turn": "left"
+        },
+        {
+         "forward": 2
+        }
+       ],
+       "relative": true
+      },
+      "expected": "E5"
+     }
+    }
+   ],
+   "solvingMethod": "Keep track of which way you face after each turn before moving.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:grid-walk:relative",
+   "data": {
+    "kind": "grid-walk",
+    "size": 6,
+    "start": "D4",
+    "moves": [
+     {
+      "forward": 1
+     },
+     {
+      "turn": "left"
+     },
+     {
+      "forward": 1
+     },
+     {
+      "turn": "left"
+     },
+     {
+      "forward": 2
+     },
+     {
+      "turn": "left"
+     },
+     {
+      "forward": 2
+     }
+    ],
+    "relative": true
+   },
+   "options": [
+    "F5",
+    "D5",
+    "D4",
+    "E5"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-mirror-h-L1-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 1,
+   "question": "Which option shows the shape flipped left to right (mirror image)?",
+   "correctAnswer": "0,0;1,0;1,1;1,2",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,2;1,0;1,1;1,2",
+       "ops": [
+        "flip-h"
+       ]
+      },
+      "expected": "0,0;1,0;1,1;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-h",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,2;1,0;1,1;1,2",
+    "ops": [
+     "flip-h"
+    ]
+   },
+   "options": [
+    "0,0;0,1;1,1;2,1",
+    "0,0;1,0;1,1;1,2",
+    "0,1;1,1;2,0;2,1",
+    "0,0;0,1;0,2;1,2"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-mirror-h-L2-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 2,
+   "question": "Which option shows the shape flipped left to right (mirror image)?",
+   "correctAnswer": "0,1;1,1;1,2;2,0;2,1",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;1,0;1,1;2,1;2,2",
+       "ops": [
+        "flip-h"
+       ]
+      },
+      "expected": "0,1;1,1;1,2;2,0;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-h",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;1,0;1,1;2,1;2,2",
+    "ops": [
+     "flip-h"
+    ]
+   },
+   "options": [
+    "0,1;0,2;1,0;1,1;2,1",
+    "0,1;1,0;1,1;2,1;2,2",
+    "0,1;1,1;1,2;2,0;2,1",
+    "0,1;1,0;1,1;1,2;2,0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-mirror-h-L3-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 3,
+   "question": "Which option shows the shape flipped left to right (mirror image)?",
+   "correctAnswer": "0,0;0,1;0,2;1,0;1,1",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;0,2;1,1;1,2",
+       "ops": [
+        "flip-h"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,0;1,1"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-h",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;0,1;0,2;1,1;1,2",
+    "ops": [
+     "flip-h"
+    ]
+   },
+   "options": [
+    "0,1;0,2;1,0;1,1;1,2",
+    "0,0;1,0;1,1;2,0;2,1",
+    "0,0;0,1;1,0;1,1;2,0",
+    "0,0;0,1;0,2;1,0;1,1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-mirror-v-L2-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 2,
+   "question": "Which option shows the shape flipped upside down (mirror image)?",
+   "correctAnswer": "0,3;1,0;1,1;1,2;1,3",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;0,2;0,3;1,3",
+       "ops": [
+        "flip-v"
+       ]
+      },
+      "expected": "0,3;1,0;1,1;1,2;1,3"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-v",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;0,1;0,2;0,3;1,3",
+    "ops": [
+     "flip-v"
+    ]
+   },
+   "options": [
+    "0,0;0,1;0,2;0,3;1,3",
+    "0,0;1,0;2,0;3,0;3,1",
+    "0,0;0,1;1,0;2,0;3,0",
+    "0,3;1,0;1,1;1,2;1,3"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-mirror-v-L3-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 3,
+   "question": "Which option shows the shape flipped upside down (mirror image)?",
+   "correctAnswer": "0,1;0,2;1,0;1,1;2,1",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;1,0;1,1;2,1;2,2",
+       "ops": [
+        "flip-v"
+       ]
+      },
+      "expected": "0,1;0,2;1,0;1,1;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-v",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;1,0;1,1;2,1;2,2",
+    "ops": [
+     "flip-v"
+    ]
+   },
+   "options": [
+    "0,1;1,0;1,1;2,1;2,2",
+    "0,1;0,2;1,0;1,1;2,1",
+    "0,0;1,0;1,1;1,2;2,1",
+    "0,2;1,0;1,1;1,2;2,1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-mirror-v-L4-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 4,
+   "question": "Which option shows the shape flipped upside down (mirror image)?",
+   "correctAnswer": "0,0;0,1;0,2;0,3;1,2;1,3",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,2;0,3;1,0;1,1;1,2;1,3",
+       "ops": [
+        "flip-v"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;0,3;1,2;1,3"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:flip-v",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,2;0,3;1,0;1,1;1,2;1,3",
+    "ops": [
+     "flip-v"
+    ]
+   },
+   "options": [
+    "0,0;1,0;2,0;2,1;3,0;3,1",
+    "0,0;0,1;0,2;0,3;1,2;1,3",
+    "0,2;0,3;1,0;1,1;1,2;1,3",
+    "0,0;0,1;1,0;1,1;1,2;1,3"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-piece-fit-L1-0",
+   "category": "spatial",
+   "subtype": "piece-fit",
+   "difficulty": 1,
+   "question": "Which piece fills the gap in the board exactly? Pieces may be turned but not flipped over.",
+   "correctAnswer": "0,0;0,1;0,2;1,2",
+   "explanation": [
+    {
+     "text": "Turning this piece makes it match the gap square for square.",
+     "check": {
+      "kind": "piece-fits",
+      "input": {
+       "hole": "1,1;1,2;1,3;2,3",
+       "piece": "0,0;0,1;0,2;1,2"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "No other piece matches the gap in any orientation.",
+     "check": {
+      "kind": "piece-select",
+      "input": {
+       "hole": "1,1;1,2;1,3;2,3",
+       "options": [
+        "0,0;0,1;1,1;1,2",
+        "0,0;1,0;2,0;2,1",
+        "0,0;0,1;0,2;1,2",
+        "0,1;1,0;1,1;2,0"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Count the squares in each row of the gap, then look for a piece with the same profile in some turn.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:piece-fit:turn-only",
+   "data": {
+    "kind": "piece-fit",
+    "board": 4,
+    "hole": "1,1;1,2;1,3;2,3"
+   },
+   "options": [
+    "0,0;0,1;1,1;1,2",
+    "0,0;1,0;2,0;2,1",
+    "0,0;0,1;0,2;1,2",
+    "0,1;1,0;1,1;2,0"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-piece-fit-L2-0",
+   "category": "spatial",
+   "subtype": "piece-fit",
+   "difficulty": 2,
+   "question": "Which piece fills the gap in the board exactly? Pieces may be turned but not flipped over.",
+   "correctAnswer": "0,1;1,0;1,1;2,0;2,1",
+   "explanation": [
+    {
+     "text": "Turning this piece makes it match the gap square for square.",
+     "check": {
+      "kind": "piece-fits",
+      "input": {
+       "hole": "0,2;0,3;1,2;1,3;2,2",
+       "piece": "0,1;1,0;1,1;2,0;2,1"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "No other piece matches the gap in any orientation.",
+     "check": {
+      "kind": "piece-select",
+      "input": {
+       "hole": "0,2;0,3;1,2;1,3;2,2",
+       "options": [
+        "0,0;0,1;1,0;1,1;2,1",
+        "0,0;0,1;0,2;1,0;1,2",
+        "0,0;0,1;0,2;1,0;1,1",
+        "0,1;1,0;1,1;2,0;2,1"
+       ]
+      },
+      "expected": "0,1;1,0;1,1;2,0;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Count the squares in each row of the gap, then look for a piece with the same profile in some turn.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:piece-fit:turn-only",
+   "data": {
+    "kind": "piece-fit",
+    "board": 4,
+    "hole": "0,2;0,3;1,2;1,3;2,2"
+   },
+   "options": [
+    "0,0;0,1;1,0;1,1;2,1",
+    "0,0;0,1;0,2;1,0;1,2",
+    "0,0;0,1;0,2;1,0;1,1",
+    "0,1;1,0;1,1;2,0;2,1"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-piece-fit-L3-0",
+   "category": "spatial",
+   "subtype": "piece-fit",
+   "difficulty": 3,
+   "question": "Which piece fills the gap in the board exactly? Pieces may be turned but not flipped over.",
+   "correctAnswer": "0,0;1,0;2,0;2,1;3,0",
+   "explanation": [
+    {
+     "text": "Turning this piece makes it match the gap square for square.",
+     "check": {
+      "kind": "piece-fits",
+      "input": {
+       "hole": "0,0;0,1;0,2;0,3;1,1",
+       "piece": "0,0;1,0;2,0;2,1;3,0"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "No other piece matches the gap in any orientation.",
+     "check": {
+      "kind": "piece-select",
+      "input": {
+       "hole": "0,0;0,1;0,2;0,3;1,1",
+       "options": [
+        "0,0;1,0;2,0;2,1;3,0",
+        "0,0;0,1;0,2;1,0;1,1",
+        "0,0;0,1;1,1;2,1;3,1",
+        "0,0;0,1;0,2;0,3;1,2"
+       ]
+      },
+      "expected": "0,0;1,0;2,0;2,1;3,0"
+     }
+    }
+   ],
+   "solvingMethod": "Count the squares in each row of the gap, then look for a piece with the same profile in some turn.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:piece-fit:turn-only",
+   "data": {
+    "kind": "piece-fit",
+    "board": 5,
+    "hole": "0,0;0,1;0,2;0,3;1,1"
+   },
+   "options": [
+    "0,0;1,0;2,0;2,1;3,0",
+    "0,0;0,1;0,2;1,0;1,1",
+    "0,0;0,1;1,1;2,1;3,1",
+    "0,0;0,1;0,2;0,3;1,2"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-piece-fit-L4-0",
+   "category": "spatial",
+   "subtype": "piece-fit",
+   "difficulty": 4,
+   "question": "Which piece fills the gap in the board exactly? Pieces may be turned but not flipped over.",
+   "correctAnswer": "0,1;0,2;1,0;1,1;1,2;2,1",
+   "explanation": [
+    {
+     "text": "Turning this piece makes it match the gap square for square.",
+     "check": {
+      "kind": "piece-fits",
+      "input": {
+       "hole": "0,3;1,2;1,3;1,4;2,2;2,3",
+       "piece": "0,1;0,2;1,0;1,1;1,2;2,1"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "No other piece matches the gap in any orientation.",
+     "check": {
+      "kind": "piece-select",
+      "input": {
+       "hole": "0,3;1,2;1,3;1,4;2,2;2,3",
+       "options": [
+        "0,1;0,2;1,0;1,1;1,2;2,1",
+        "0,1;0,2;1,0;1,1;2,0;2,1",
+        "0,1;0,2;1,1;1,2;2,0;2,1",
+        "0,0;0,1;1,0;1,1;2,0;2,1"
+       ]
+      },
+      "expected": "0,1;0,2;1,0;1,1;1,2;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Count the squares in each row of the gap, then look for a piece with the same profile in some turn.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:piece-fit:turn-only",
+   "data": {
+    "kind": "piece-fit",
+    "board": 5,
+    "hole": "0,3;1,2;1,3;1,4;2,2;2,3"
+   },
+   "options": [
+    "0,1;0,2;1,0;1,1;1,2;2,1",
+    "0,1;0,2;1,0;1,1;2,0;2,1",
+    "0,1;0,2;1,1;1,2;2,0;2,1",
+    "0,0;0,1;1,0;1,1;2,0;2,1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-piece-fit-L5-0",
+   "category": "spatial",
+   "subtype": "piece-fit",
+   "difficulty": 5,
+   "question": "Which piece fills the gap in the board exactly? Pieces may be turned but not flipped over.",
+   "correctAnswer": "0,1;0,2;0,3;1,0;1,1;1,2;1,3",
+   "explanation": [
+    {
+     "text": "Turning this piece makes it match the gap square for square.",
+     "check": {
+      "kind": "piece-fits",
+      "input": {
+       "hole": "1,1;1,2;1,3;1,4;2,1;2,2;2,3",
+       "piece": "0,1;0,2;0,3;1,0;1,1;1,2;1,3"
+      },
+      "expected": true
+     }
+    },
+    {
+     "text": "No other piece matches the gap in any orientation.",
+     "check": {
+      "kind": "piece-select",
+      "input": {
+       "hole": "1,1;1,2;1,3;1,4;2,1;2,2;2,3",
+       "options": [
+        "0,1;1,0;1,1;2,0;2,1;3,0;3,1",
+        "0,1;0,2;0,3;1,0;1,1;1,2;1,3",
+        "0,0;0,1;0,2;0,3;1,1;1,2;1,3",
+        "0,0;0,1;0,2;1,0;1,1;1,2;1,3"
+       ]
+      },
+      "expected": "0,1;0,2;0,3;1,0;1,1;1,2;1,3"
+     }
+    }
+   ],
+   "solvingMethod": "Count the squares in each row of the gap, then look for a piece with the same profile in some turn.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:piece-fit:turn-only",
+   "data": {
+    "kind": "piece-fit",
+    "board": 5,
+    "hole": "1,1;1,2;1,3;1,4;2,1;2,2;2,3"
+   },
+   "options": [
+    "0,1;1,0;1,1;2,0;2,1;3,0;3,1",
+    "0,1;0,2;0,3;1,0;1,1;1,2;1,3",
+    "0,0;0,1;0,2;0,3;1,1;1,2;1,3",
+    "0,0;0,1;0,2;1,0;1,1;1,2;1,3"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-relative-direction-2-L1-0",
+   "category": "spatial",
+   "subtype": "relative-direction",
+   "difficulty": 1,
+   "question": "The market is 2 km south of the bakery. The school is 1 km north of the market. In which direction is the school from the bakery?",
+   "correctAnswer": "south",
+   "explanation": [
+    {
+     "text": "The east–west distances cancel out.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(0) + (0)"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "Add the north–south distances: 1 km south in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(-2) + (1)"
+      },
+      "expected": -1
+     }
+    },
+    {
+     "text": "So the school is south of the bakery.",
+     "check": {
+      "kind": "relative-direction",
+      "input": {
+       "legs": [
+        {
+         "dir": "south",
+         "km": 2
+        },
+        {
+         "dir": "north",
+         "km": 1
+        }
+       ]
+      },
+      "expected": "south"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the places on a grid, or add up the east–west and north–south distances separately.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:relative-direction:2",
+   "data": {
+    "kind": "relative-direction",
+    "places": [
+     "bakery",
+     "market",
+     "school"
+    ],
+    "legs": [
+     {
+      "dir": "south",
+      "km": 2
+     },
+     {
+      "dir": "north",
+      "km": 1
+     }
+    ]
+   },
+   "options": [
+    "north-west",
+    "south-east",
+    "south",
+    "west"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-relative-direction-2-L2-0",
+   "category": "spatial",
+   "subtype": "relative-direction",
+   "difficulty": 2,
+   "question": "The stadium is 1 km east of the bakery. The market is 1 km east of the stadium. In which direction is the market from the bakery?",
+   "correctAnswer": "east",
+   "explanation": [
+    {
+     "text": "Add the east–west distances: 2 km east in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(1) + (1)"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The north–south distances cancel out.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(0) + (0)"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "So the market is east of the bakery.",
+     "check": {
+      "kind": "relative-direction",
+      "input": {
+       "legs": [
+        {
+         "dir": "east",
+         "km": 1
+        },
+        {
+         "dir": "east",
+         "km": 1
+        }
+       ]
+      },
+      "expected": "east"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the places on a grid, or add up the east–west and north–south distances separately.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:relative-direction:2",
+   "data": {
+    "kind": "relative-direction",
+    "places": [
+     "bakery",
+     "stadium",
+     "market"
+    ],
+    "legs": [
+     {
+      "dir": "east",
+      "km": 1
+     },
+     {
+      "dir": "east",
+      "km": 1
+     }
+    ]
+   },
+   "options": [
+    "east",
+    "south-west",
+    "south-east",
+    "west"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-relative-direction-2-L3-0",
+   "category": "spatial",
+   "subtype": "relative-direction",
+   "difficulty": 3,
+   "question": "The harbour is 2 km north of the market. The clinic is 2 km east of the harbour. In which direction is the clinic from the market?",
+   "correctAnswer": "north-east",
+   "explanation": [
+    {
+     "text": "Add the east–west distances: 2 km east in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(0) + (2)"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "Add the north–south distances: 2 km north in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(2) + (0)"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the clinic is north-east of the market.",
+     "check": {
+      "kind": "relative-direction",
+      "input": {
+       "legs": [
+        {
+         "dir": "north",
+         "km": 2
+        },
+        {
+         "dir": "east",
+         "km": 2
+        }
+       ]
+      },
+      "expected": "north-east"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the places on a grid, or add up the east–west and north–south distances separately.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:relative-direction:2",
+   "data": {
+    "kind": "relative-direction",
+    "places": [
+     "market",
+     "harbour",
+     "clinic"
+    ],
+    "legs": [
+     {
+      "dir": "north",
+      "km": 2
+     },
+     {
+      "dir": "east",
+      "km": 2
+     }
+    ]
+   },
+   "options": [
+    "east",
+    "north-east",
+    "south-west",
+    "south"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-relative-direction-3-L3-0",
+   "category": "spatial",
+   "subtype": "relative-direction",
+   "difficulty": 3,
+   "question": "The clinic is 3 km east of the bakery. The library is 2 km north of the clinic. The museum is 3 km west of the library. In which direction is the museum from the bakery?",
+   "correctAnswer": "north",
+   "explanation": [
+    {
+     "text": "The east–west distances cancel out.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(3) + (0) + (-3)"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "Add the north–south distances: 2 km north in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(0) + (2) + (0)"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the museum is north of the bakery.",
+     "check": {
+      "kind": "relative-direction",
+      "input": {
+       "legs": [
+        {
+         "dir": "east",
+         "km": 3
+        },
+        {
+         "dir": "north",
+         "km": 2
+        },
+        {
+         "dir": "west",
+         "km": 3
+        }
+       ]
+      },
+      "expected": "north"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the places on a grid, or add up the east–west and north–south distances separately.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:relative-direction:3",
+   "data": {
+    "kind": "relative-direction",
+    "places": [
+     "bakery",
+     "clinic",
+     "library",
+     "museum"
+    ],
+    "legs": [
+     {
+      "dir": "east",
+      "km": 3
+     },
+     {
+      "dir": "north",
+      "km": 2
+     },
+     {
+      "dir": "west",
+      "km": 3
+     }
+    ]
+   },
+   "options": [
+    "south-west",
+    "north",
+    "north-west",
+    "north-east"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-relative-direction-3-L4-0",
+   "category": "spatial",
+   "subtype": "relative-direction",
+   "difficulty": 4,
+   "question": "The bakery is 4 km west of the library. The clinic is 4 km west of the bakery. The museum is 4 km west of the clinic. In which direction is the museum from the library?",
+   "correctAnswer": "west",
+   "explanation": [
+    {
+     "text": "Add the east–west distances: 12 km west in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(-4) + (-4) + (-4)"
+      },
+      "expected": -12
+     }
+    },
+    {
+     "text": "The north–south distances cancel out.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(0) + (0) + (0)"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "So the museum is west of the library.",
+     "check": {
+      "kind": "relative-direction",
+      "input": {
+       "legs": [
+        {
+         "dir": "west",
+         "km": 4
+        },
+        {
+         "dir": "west",
+         "km": 4
+        },
+        {
+         "dir": "west",
+         "km": 4
+        }
+       ]
+      },
+      "expected": "west"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the places on a grid, or add up the east–west and north–south distances separately.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:relative-direction:3",
+   "data": {
+    "kind": "relative-direction",
+    "places": [
+     "library",
+     "bakery",
+     "clinic",
+     "museum"
+    ],
+    "legs": [
+     {
+      "dir": "west",
+      "km": 4
+     },
+     {
+      "dir": "west",
+      "km": 4
+     },
+     {
+      "dir": "west",
+      "km": 4
+     }
+    ]
+   },
+   "options": [
+    "west",
+    "north-west",
+    "south",
+    "north-east"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-relative-direction-3-L5-0",
+   "category": "spatial",
+   "subtype": "relative-direction",
+   "difficulty": 5,
+   "question": "The clinic is 1 km east of the park. The stadium is 4 km west of the clinic. The bakery is 3 km west of the stadium. In which direction is the bakery from the park?",
+   "correctAnswer": "west",
+   "explanation": [
+    {
+     "text": "Add the east–west distances: 6 km west in total.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(1) + (-4) + (-3)"
+      },
+      "expected": -6
+     }
+    },
+    {
+     "text": "The north–south distances cancel out.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(0) + (0) + (0)"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "So the bakery is west of the park.",
+     "check": {
+      "kind": "relative-direction",
+      "input": {
+       "legs": [
+        {
+         "dir": "east",
+         "km": 1
+        },
+        {
+         "dir": "west",
+         "km": 4
+        },
+        {
+         "dir": "west",
+         "km": 3
+        }
+       ]
+      },
+      "expected": "west"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the places on a grid, or add up the east–west and north–south distances separately.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "spatial:relative-direction:3",
+   "data": {
+    "kind": "relative-direction",
+    "places": [
+     "park",
+     "clinic",
+     "stadium",
+     "bakery"
+    ],
+    "legs": [
+     {
+      "dir": "east",
+      "km": 1
+     },
+     {
+      "dir": "west",
+      "km": 4
+     },
+     {
+      "dir": "west",
+      "km": 3
+     }
+    ]
+   },
+   "options": [
+    "west",
+    "north",
+    "north-west",
+    "south"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "spatial-rotate-ccw-L2-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 2,
+   "question": "Which option shows the shape turned 90° anticlockwise?",
+   "correctAnswer": "0,0;0,1;0,2;1,1;1,2",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;1,0;1,1;2,0;2,1",
+       "ops": [
+        "ccw"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,1;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:ccw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;1,0;1,1;2,0;2,1",
+    "ops": [
+     "ccw"
+    ]
+   },
+   "options": [
+    "0,0;0,1;1,0;1,1;2,0",
+    "0,0;0,1;0,2;1,1;1,2",
+    "0,1;0,2;1,0;1,1;1,2",
+    "0,0;1,0;1,1;2,0;2,1"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-rotate-ccw-L3-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 3,
+   "question": "Which option shows the shape turned 90° anticlockwise?",
+   "correctAnswer": "0,1;1,0;1,1;2,1;2,2",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;1,0;1,1;1,2;2,0",
+       "ops": [
+        "ccw"
+       ]
+      },
+      "expected": "0,1;1,0;1,1;2,1;2,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:ccw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;1,0;1,1;1,2;2,0",
+    "ops": [
+     "ccw"
+    ]
+   },
+   "options": [
+    "0,1;1,1;1,2;2,0;2,1",
+    "0,2;1,0;1,1;1,2;2,1",
+    "0,1;1,0;1,1;2,1;2,2",
+    "0,1;0,2;1,0;1,1;2,1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-rotate-ccw-L4-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 4,
+   "question": "Which option shows the shape turned 90° anticlockwise?",
+   "correctAnswer": "0,0;0,1;1,1;1,2;2,1;2,2",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,2;1,0;1,1;1,2;2,0;2,1",
+       "ops": [
+        "ccw"
+       ]
+      },
+      "expected": "0,0;0,1;1,1;1,2;2,1;2,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:ccw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,2;1,0;1,1;1,2;2,0;2,1",
+    "ops": [
+     "ccw"
+    ]
+   },
+   "options": [
+    "0,1;0,2;1,0;1,1;1,2;2,0",
+    "0,0;0,1;1,0;1,1;2,1;2,2",
+    "0,0;0,1;1,1;1,2;2,1;2,2",
+    "0,1;0,2;1,0;1,1;2,0;2,1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "spatial-rotate-cw-L1-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 1,
+   "question": "Which option shows the shape turned 90° clockwise?",
+   "correctAnswer": "0,2;1,0;1,1;1,2",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;1,1;2,1",
+       "ops": [
+        "cw"
+       ]
+      },
+      "expected": "0,2;1,0;1,1;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;0,1;1,1;2,1",
+    "ops": [
+     "cw"
+    ]
+   },
+   "options": [
+    "0,0;1,0;2,0;2,1",
+    "0,0;0,1;1,0;2,0",
+    "0,0;0,1;1,1;2,1",
+    "0,2;1,0;1,1;1,2"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "spatial-rotate-cw-L2-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 2,
+   "question": "Which option shows the shape turned 90° clockwise?",
+   "correctAnswer": "0,0;0,1;0,2;1,0;1,1",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;1,0;1,1;2,0;2,1",
+       "ops": [
+        "cw"
+       ]
+      },
+      "expected": "0,0;0,1;0,2;1,0;1,1"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;1,0;1,1;2,0;2,1",
+    "ops": [
+     "cw"
+    ]
+   },
+   "options": [
+    "0,0;0,1;1,0;1,1;2,0",
+    "0,0;0,1;0,2;1,0;1,1",
+    "0,0;0,1;0,2;1,1;1,2",
+    "0,0;1,0;1,1;2,0;2,1"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-rotate-cw-L3-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 3,
+   "question": "Which option shows the shape turned 90° clockwise?",
+   "correctAnswer": "0,0;0,1;1,0;1,1;1,2",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;1,0;1,1;2,0;2,1",
+       "ops": [
+        "cw"
+       ]
+      },
+      "expected": "0,0;0,1;1,0;1,1;1,2"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:cw",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;1,0;1,1;2,0;2,1",
+    "ops": [
+     "cw"
+    ]
+   },
+   "options": [
+    "0,0;0,1;1,0;1,1;1,2",
+    "0,0;0,1;0,2;1,1;1,2",
+    "0,1;0,2;1,0;1,1;1,2",
+    "0,0;1,0;1,1;2,0;2,1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-rotate-half-L2-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 2,
+   "question": "Which option shows the shape turned 180°?",
+   "correctAnswer": "0,0;1,0;1,1;1,2;2,1",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;1,0;1,1;1,2;2,2",
+       "ops": [
+        "half"
+       ]
+      },
+      "expected": "0,0;1,0;1,1;1,2;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:half",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;1,0;1,1;1,2;2,2",
+    "ops": [
+     "half"
+    ]
+   },
+   "options": [
+    "0,0;1,0;1,1;1,2;2,1",
+    "0,1;1,1;1,2;2,0;2,1",
+    "0,0;0,1;1,1;1,2;2,1",
+    "0,1;1,0;1,1;1,2;2,0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "spatial-rotate-half-L3-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 3,
+   "question": "Which option shows the shape turned 180°?",
+   "correctAnswer": "0,0;1,0;1,1;1,2;1,3",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,0;0,1;0,2;0,3;1,3",
+       "ops": [
+        "half"
+       ]
+      },
+      "expected": "0,0;1,0;1,1;1,2;1,3"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:half",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,0;0,1;0,2;0,3;1,3",
+    "ops": [
+     "half"
+    ]
+   },
+   "options": [
+    "0,0;1,0;1,1;1,2;1,3",
+    "0,0;1,0;2,0;3,0;3,1",
+    "0,0;0,1;0,2;0,3;1,0",
+    "0,3;1,0;1,1;1,2;1,3"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "spatial-rotate-half-L4-0",
+   "category": "spatial",
+   "subtype": "shape-transform",
+   "difficulty": 4,
+   "question": "Which option shows the shape turned 180°?",
+   "correctAnswer": "0,1;0,2;1,0;1,1;2,0;2,1",
+   "explanation": [
+    {
+     "text": "Track one distinctive corner of the shape through the move: only one option matches.",
+     "check": {
+      "kind": "shape-transform",
+      "input": {
+       "cells": "0,1;0,2;1,1;1,2;2,0;2,1",
+       "ops": [
+        "half"
+       ]
+      },
+      "expected": "0,1;0,2;1,0;1,1;2,0;2,1"
+     }
+    }
+   ],
+   "solvingMethod": "Pick one distinctive end of the shape and follow where it goes.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "spatial:shape-transform:half",
+   "data": {
+    "kind": "shape-transform",
+    "shape": "0,1;0,2;1,1;1,2;2,0;2,1",
+    "ops": [
+     "half"
+    ]
+   },
+   "options": [
+    "0,1;0,2;1,0;1,1;2,0;2,1",
+    "0,1;0,2;1,0;1,1;1,2;2,0",
+    "0,0;1,0;1,1;1,2;2,1;2,2",
+    "0,0;0,1;1,0;1,1;1,2;2,2"
+   ],
+   "timeLimit": 90
+  }
+ ]
+}

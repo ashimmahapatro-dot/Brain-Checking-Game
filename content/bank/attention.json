@@ -1,0 +1,9450 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "attention",
+ "puzzles": [
+  {
+   "id": "attention-compare-first-diff-L1-0",
+   "category": "attention",
+   "subtype": "compare-strings",
+   "difficulty": 1,
+   "question": "At which position (counting from 1) do these two strings first differ? EEKHJJAC and EEKGJJAC",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "compare",
+        "a": "EEKHJJAC",
+        "b": "EEKGJJAC"
+       },
+       "options": [
+        "6",
+        "4",
+        "5",
+        "3"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Move along both strings together, one character at a time.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "attention:compare:first-diff",
+   "data": {
+    "kind": "compare",
+    "a": "EEKHJJAC",
+    "b": "EEKGJJAC"
+   },
+   "options": [
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "timeLimit": 30
+  },
+  {
+   "id": "attention-compare-first-diff-L2-0",
+   "category": "attention",
+   "subtype": "compare-strings",
+   "difficulty": 2,
+   "question": "At which position (counting from 1) do these two strings first differ? 9245JD7F45 and 9245JD7E45",
+   "correctAnswer": "8",
+   "explanation": [
+    {
+     "text": "So the answer is 8.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "compare",
+        "a": "9245JD7F45",
+        "b": "9245JD7E45"
+       },
+       "options": [
+        "10",
+        "7",
+        "9",
+        "8"
+       ]
+      },
+      "expected": "8"
+     }
+    }
+   ],
+   "solvingMethod": "Move along both strings together, one character at a time.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:compare:first-diff",
+   "data": {
+    "kind": "compare",
+    "a": "9245JD7F45",
+    "b": "9245JD7E45"
+   },
+   "options": [
+    "10",
+    "7",
+    "9",
+    "8"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-compare-first-diff-L3-0",
+   "category": "attention",
+   "subtype": "compare-strings",
+   "difficulty": 3,
+   "question": "At which position (counting from 1) do these two strings first differ? 9QP9R6Q86OO8 and 9QP9R6Q8QOO8",
+   "correctAnswer": "9",
+   "explanation": [
+    {
+     "text": "So the answer is 9.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "compare",
+        "a": "9QP9R6Q86OO8",
+        "b": "9QP9R6Q8QOO8"
+       },
+       "options": [
+        "11",
+        "10",
+        "8",
+        "9"
+       ]
+      },
+      "expected": "9"
+     }
+    }
+   ],
+   "solvingMethod": "Move along both strings together, one character at a time.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:compare:first-diff",
+   "data": {
+    "kind": "compare",
+    "a": "9QP9R6Q86OO8",
+    "b": "9QP9R6Q8QOO8"
+   },
+   "options": [
+    "11",
+    "10",
+    "8",
+    "9"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-compare-first-diff-L4-0",
+   "category": "attention",
+   "subtype": "compare-strings",
+   "difficulty": 4,
+   "question": "At which position (counting from 1) do these two strings first differ? KMHKKKWHWKHlWH and KMHVKlWHWKHlWH",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "compare",
+        "a": "KMHKKKWHWKHlWH",
+        "b": "KMHVKlWHWKHlWH"
+       },
+       "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Move along both strings together, one character at a time.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:compare:first-diff",
+   "data": {
+    "kind": "compare",
+    "a": "KMHKKKWHWKHlWH",
+    "b": "KMHVKlWHWKHlWH"
+   },
+   "options": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-compare-first-diff-L5-0",
+   "category": "attention",
+   "subtype": "compare-strings",
+   "difficulty": 5,
+   "question": "At which position (counting from 1) do these two strings first differ? QODS0GDQB8QBSBCC and QODS0GDQB8Q5S5CC",
+   "correctAnswer": "12",
+   "explanation": [
+    {
+     "text": "So the answer is 12.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "compare",
+        "a": "QODS0GDQB8QBSBCC",
+        "b": "QODS0GDQB8Q5S5CC"
+       },
+       "options": [
+        "11",
+        "12",
+        "10",
+        "13"
+       ]
+      },
+      "expected": "12"
+     }
+    }
+   ],
+   "solvingMethod": "Move along both strings together, one character at a time.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:compare:first-diff",
+   "data": {
+    "kind": "compare",
+    "a": "QODS0GDQB8QBSBCC",
+    "b": "QODS0GDQB8Q5S5CC"
+   },
+   "options": [
+    "11",
+    "12",
+    "10",
+    "13"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-count-conjunction-L3-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 3,
+   "question": "How many blue circles are in the grid?",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "So the answer is 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "square:green",
+          "square:green",
+          "triangle:green",
+          "triangle:green",
+          "circle:red"
+         ],
+         [
+          "triangle:green",
+          "square:blue",
+          "circle:red",
+          "triangle:blue",
+          "triangle:red"
+         ],
+         [
+          "triangle:green",
+          "square:blue",
+          "triangle:green",
+          "square:green",
+          "triangle:green"
+         ],
+         [
+          "square:red",
+          "triangle:red",
+          "square:green",
+          "circle:green",
+          "circle:blue"
+         ],
+         [
+          "square:blue",
+          "square:blue",
+          "square:red",
+          "square:green",
+          "triangle:blue"
+         ]
+        ],
+        "q": {
+         "q": "conjunction",
+         "target": "circle:blue"
+        }
+       },
+       "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Look for both features at once; ignore shapes that match only the colour or only the shape.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:count:conjunction",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "square:green",
+      "square:green",
+      "triangle:green",
+      "triangle:green",
+      "circle:red"
+     ],
+     [
+      "triangle:green",
+      "square:blue",
+      "circle:red",
+      "triangle:blue",
+      "triangle:red"
+     ],
+     [
+      "triangle:green",
+      "square:blue",
+      "triangle:green",
+      "square:green",
+      "triangle:green"
+     ],
+     [
+      "square:red",
+      "triangle:red",
+      "square:green",
+      "circle:green",
+      "circle:blue"
+     ],
+     [
+      "square:blue",
+      "square:blue",
+      "square:red",
+      "square:green",
+      "triangle:blue"
+     ]
+    ],
+    "q": {
+     "q": "conjunction",
+     "target": "circle:blue"
+    }
+   },
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-count-conjunction-L4-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 4,
+   "question": "How many yellow circles are in the grid?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "circle:yellow",
+          "square:yellow",
+          "square:green",
+          "square:red",
+          "triangle:yellow",
+          "square:red"
+         ],
+         [
+          "circle:yellow",
+          "square:green",
+          "triangle:blue",
+          "square:red",
+          "circle:blue",
+          "circle:green"
+         ],
+         [
+          "triangle:yellow",
+          "circle:blue",
+          "square:yellow",
+          "triangle:blue",
+          "square:green",
+          "triangle:red"
+         ],
+         [
+          "triangle:blue",
+          "circle:green",
+          "square:blue",
+          "triangle:green",
+          "square:green",
+          "square:green"
+         ],
+         [
+          "triangle:blue",
+          "square:yellow",
+          "circle:red",
+          "square:yellow",
+          "triangle:blue",
+          "square:red"
+         ],
+         [
+          "triangle:green",
+          "circle:yellow",
+          "circle:green",
+          "triangle:green",
+          "square:red",
+          "circle:green"
+         ]
+        ],
+        "q": {
+         "q": "conjunction",
+         "target": "circle:yellow"
+        }
+       },
+       "options": [
+        "6",
+        "1",
+        "3",
+        "0"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Look for both features at once; ignore shapes that match only the colour or only the shape.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:count:conjunction",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "circle:yellow",
+      "square:yellow",
+      "square:green",
+      "square:red",
+      "triangle:yellow",
+      "square:red"
+     ],
+     [
+      "circle:yellow",
+      "square:green",
+      "triangle:blue",
+      "square:red",
+      "circle:blue",
+      "circle:green"
+     ],
+     [
+      "triangle:yellow",
+      "circle:blue",
+      "square:yellow",
+      "triangle:blue",
+      "square:green",
+      "triangle:red"
+     ],
+     [
+      "triangle:blue",
+      "circle:green",
+      "square:blue",
+      "triangle:green",
+      "square:green",
+      "square:green"
+     ],
+     [
+      "triangle:blue",
+      "square:yellow",
+      "circle:red",
+      "square:yellow",
+      "triangle:blue",
+      "square:red"
+     ],
+     [
+      "triangle:green",
+      "circle:yellow",
+      "circle:green",
+      "triangle:green",
+      "square:red",
+      "circle:green"
+     ]
+    ],
+    "q": {
+     "q": "conjunction",
+     "target": "circle:yellow"
+    }
+   },
+   "options": [
+    "6",
+    "1",
+    "3",
+    "0"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-count-conjunction-L5-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 5,
+   "question": "How many red circles are in the grid?",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "So the answer is 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "square:green",
+          "triangle:red",
+          "circle:blue",
+          "triangle:blue",
+          "square:blue",
+          "triangle:red",
+          "triangle:red"
+         ],
+         [
+          "triangle:red",
+          "square:blue",
+          "circle:yellow",
+          "square:blue",
+          "circle:yellow",
+          "square:green",
+          "square:green"
+         ],
+         [
+          "circle:green",
+          "circle:red",
+          "triangle:blue",
+          "circle:yellow",
+          "triangle:blue",
+          "triangle:red",
+          "triangle:green"
+         ],
+         [
+          "square:yellow",
+          "circle:blue",
+          "circle:green",
+          "circle:blue",
+          "circle:green",
+          "triangle:yellow",
+          "circle:red"
+         ],
+         [
+          "circle:yellow",
+          "triangle:green",
+          "triangle:red",
+          "square:red",
+          "square:green",
+          "triangle:red",
+          "triangle:yellow"
+         ],
+         [
+          "circle:blue",
+          "circle:green",
+          "triangle:green",
+          "circle:green",
+          "circle:yellow",
+          "circle:green",
+          "circle:blue"
+         ],
+         [
+          "square:blue",
+          "square:yellow",
+          "circle:yellow",
+          "triangle:yellow",
+          "circle:green",
+          "circle:green",
+          "square:blue"
+         ]
+        ],
+        "q": {
+         "q": "conjunction",
+         "target": "circle:red"
+        }
+       },
+       "options": [
+        "5",
+        "3",
+        "2",
+        "1"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "Look for both features at once; ignore shapes that match only the colour or only the shape.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:count:conjunction",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "square:green",
+      "triangle:red",
+      "circle:blue",
+      "triangle:blue",
+      "square:blue",
+      "triangle:red",
+      "triangle:red"
+     ],
+     [
+      "triangle:red",
+      "square:blue",
+      "circle:yellow",
+      "square:blue",
+      "circle:yellow",
+      "square:green",
+      "square:green"
+     ],
+     [
+      "circle:green",
+      "circle:red",
+      "triangle:blue",
+      "circle:yellow",
+      "triangle:blue",
+      "triangle:red",
+      "triangle:green"
+     ],
+     [
+      "square:yellow",
+      "circle:blue",
+      "circle:green",
+      "circle:blue",
+      "circle:green",
+      "triangle:yellow",
+      "circle:red"
+     ],
+     [
+      "circle:yellow",
+      "triangle:green",
+      "triangle:red",
+      "square:red",
+      "square:green",
+      "triangle:red",
+      "triangle:yellow"
+     ],
+     [
+      "circle:blue",
+      "circle:green",
+      "triangle:green",
+      "circle:green",
+      "circle:yellow",
+      "circle:green",
+      "circle:blue"
+     ],
+     [
+      "square:blue",
+      "square:yellow",
+      "circle:yellow",
+      "triangle:yellow",
+      "circle:green",
+      "circle:green",
+      "square:blue"
+     ]
+    ],
+    "q": {
+     "q": "conjunction",
+     "target": "circle:red"
+    }
+   },
+   "options": [
+    "5",
+    "3",
+    "2",
+    "1"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-count-not-L2-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 2,
+   "question": "How many symbols are NOT ●?",
+   "correctAnswer": "21",
+   "explanation": [
+    {
+     "text": "So the answer is 21.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "▲",
+          "▲",
+          "●",
+          "★",
+          "▲"
+         ],
+         [
+          "■",
+          "■",
+          "★",
+          "◆",
+          "★"
+         ],
+         [
+          "●",
+          "▲",
+          "▲",
+          "▲",
+          "■"
+         ],
+         [
+          "★",
+          "■",
+          "◆",
+          "●",
+          "■"
+         ],
+         [
+          "◆",
+          "▲",
+          "◆",
+          "●",
+          "■"
+         ]
+        ],
+        "q": {
+         "q": "not",
+         "target": "●"
+        }
+       },
+       "options": [
+        "24",
+        "21",
+        "19",
+        "22"
+       ]
+      },
+      "expected": "21"
+     }
+    }
+   ],
+   "solvingMethod": "Count the target and subtract from the total, or count the others directly.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:count:not",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "▲",
+      "▲",
+      "●",
+      "★",
+      "▲"
+     ],
+     [
+      "■",
+      "■",
+      "★",
+      "◆",
+      "★"
+     ],
+     [
+      "●",
+      "▲",
+      "▲",
+      "▲",
+      "■"
+     ],
+     [
+      "★",
+      "■",
+      "◆",
+      "●",
+      "■"
+     ],
+     [
+      "◆",
+      "▲",
+      "◆",
+      "●",
+      "■"
+     ]
+    ],
+    "q": {
+     "q": "not",
+     "target": "●"
+    }
+   },
+   "options": [
+    "24",
+    "21",
+    "19",
+    "22"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-count-not-L3-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 3,
+   "question": "How many symbols are NOT ◓?",
+   "correctAnswer": "16",
+   "explanation": [
+    {
+     "text": "So the answer is 16.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "◓",
+          "●",
+          "◒",
+          "◐",
+          "●"
+         ],
+         [
+          "◑",
+          "◑",
+          "◑",
+          "◐",
+          "◓"
+         ],
+         [
+          "●",
+          "◓",
+          "◓",
+          "◒",
+          "◐"
+         ],
+         [
+          "◐",
+          "◓",
+          "◒",
+          "◓",
+          "◓"
+         ],
+         [
+          "◐",
+          "◓",
+          "◑",
+          "●",
+          "◓"
+         ]
+        ],
+        "q": {
+         "q": "not",
+         "target": "◓"
+        }
+       },
+       "options": [
+        "14",
+        "18",
+        "13",
+        "16"
+       ]
+      },
+      "expected": "16"
+     }
+    }
+   ],
+   "solvingMethod": "Count the target and subtract from the total, or count the others directly.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:count:not",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "◓",
+      "●",
+      "◒",
+      "◐",
+      "●"
+     ],
+     [
+      "◑",
+      "◑",
+      "◑",
+      "◐",
+      "◓"
+     ],
+     [
+      "●",
+      "◓",
+      "◓",
+      "◒",
+      "◐"
+     ],
+     [
+      "◐",
+      "◓",
+      "◒",
+      "◓",
+      "◓"
+     ],
+     [
+      "◐",
+      "◓",
+      "◑",
+      "●",
+      "◓"
+     ]
+    ],
+    "q": {
+     "q": "not",
+     "target": "◓"
+    }
+   },
+   "options": [
+    "14",
+    "18",
+    "13",
+    "16"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-count-not-L4-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 4,
+   "question": "How many symbols are NOT b?",
+   "correctAnswer": "28",
+   "explanation": [
+    {
+     "text": "So the answer is 28.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "b",
+          "b",
+          "d",
+          "b",
+          "q",
+          "p"
+         ],
+         [
+          "p",
+          "o",
+          "p",
+          "q",
+          "d",
+          "b"
+         ],
+         [
+          "q",
+          "o",
+          "p",
+          "b",
+          "q",
+          "p"
+         ],
+         [
+          "q",
+          "b",
+          "o",
+          "o",
+          "d",
+          "d"
+         ],
+         [
+          "b",
+          "p",
+          "q",
+          "p",
+          "d",
+          "d"
+         ],
+         [
+          "p",
+          "d",
+          "q",
+          "p",
+          "b",
+          "o"
+         ]
+        ],
+        "q": {
+         "q": "not",
+         "target": "b"
+        }
+       },
+       "options": [
+        "30",
+        "29",
+        "28",
+        "31"
+       ]
+      },
+      "expected": "28"
+     }
+    }
+   ],
+   "solvingMethod": "Count the target and subtract from the total, or count the others directly.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:count:not",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "b",
+      "b",
+      "d",
+      "b",
+      "q",
+      "p"
+     ],
+     [
+      "p",
+      "o",
+      "p",
+      "q",
+      "d",
+      "b"
+     ],
+     [
+      "q",
+      "o",
+      "p",
+      "b",
+      "q",
+      "p"
+     ],
+     [
+      "q",
+      "b",
+      "o",
+      "o",
+      "d",
+      "d"
+     ],
+     [
+      "b",
+      "p",
+      "q",
+      "p",
+      "d",
+      "d"
+     ],
+     [
+      "p",
+      "d",
+      "q",
+      "p",
+      "b",
+      "o"
+     ]
+    ],
+    "q": {
+     "q": "not",
+     "target": "b"
+    }
+   },
+   "options": [
+    "30",
+    "29",
+    "28",
+    "31"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-count-pair-L2-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 2,
+   "question": "How many ● and ◆ are there altogether?",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "So the answer is 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "★",
+          "▲",
+          "★",
+          "◆",
+          "▲"
+         ],
+         [
+          "◆",
+          "●",
+          "▲",
+          "▲",
+          "■"
+         ],
+         [
+          "■",
+          "▲",
+          "★",
+          "■",
+          "◆"
+         ],
+         [
+          "▲",
+          "■",
+          "★",
+          "■",
+          "★"
+         ],
+         [
+          "■",
+          "▲",
+          "★",
+          "★",
+          "◆"
+         ]
+        ],
+        "q": {
+         "q": "pair",
+         "targets": [
+          "●",
+          "◆"
+         ]
+        }
+       },
+       "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Count both symbols in one pass, row by row.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:count:pair",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "★",
+      "▲",
+      "★",
+      "◆",
+      "▲"
+     ],
+     [
+      "◆",
+      "●",
+      "▲",
+      "▲",
+      "■"
+     ],
+     [
+      "■",
+      "▲",
+      "★",
+      "■",
+      "◆"
+     ],
+     [
+      "▲",
+      "■",
+      "★",
+      "■",
+      "★"
+     ],
+     [
+      "■",
+      "▲",
+      "★",
+      "★",
+      "◆"
+     ]
+    ],
+    "q": {
+     "q": "pair",
+     "targets": [
+      "●",
+      "◆"
+     ]
+    }
+   },
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-count-pair-L3-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 3,
+   "question": "How many ◑ and ● are there altogether?",
+   "correctAnswer": "9",
+   "explanation": [
+    {
+     "text": "So the answer is 9.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "●",
+          "◓",
+          "◑",
+          "◐",
+          "◓"
+         ],
+         [
+          "◓",
+          "◐",
+          "◒",
+          "◐",
+          "◒"
+         ],
+         [
+          "◓",
+          "◒",
+          "●",
+          "◓",
+          "◑"
+         ],
+         [
+          "◓",
+          "◓",
+          "◑",
+          "◒",
+          "◐"
+         ],
+         [
+          "◓",
+          "◑",
+          "●",
+          "◑",
+          "●"
+         ]
+        ],
+        "q": {
+         "q": "pair",
+         "targets": [
+          "◑",
+          "●"
+         ]
+        }
+       },
+       "options": [
+        "7",
+        "10",
+        "9",
+        "6"
+       ]
+      },
+      "expected": "9"
+     }
+    }
+   ],
+   "solvingMethod": "Count both symbols in one pass, row by row.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:count:pair",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "●",
+      "◓",
+      "◑",
+      "◐",
+      "◓"
+     ],
+     [
+      "◓",
+      "◐",
+      "◒",
+      "◐",
+      "◒"
+     ],
+     [
+      "◓",
+      "◒",
+      "●",
+      "◓",
+      "◑"
+     ],
+     [
+      "◓",
+      "◓",
+      "◑",
+      "◒",
+      "◐"
+     ],
+     [
+      "◓",
+      "◑",
+      "●",
+      "◑",
+      "●"
+     ]
+    ],
+    "q": {
+     "q": "pair",
+     "targets": [
+      "◑",
+      "●"
+     ]
+    }
+   },
+   "options": [
+    "7",
+    "10",
+    "9",
+    "6"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-count-pair-L4-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 4,
+   "question": "How many d and o are there altogether?",
+   "correctAnswer": "13",
+   "explanation": [
+    {
+     "text": "So the answer is 13.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "d",
+          "o",
+          "p",
+          "b",
+          "p",
+          "q"
+         ],
+         [
+          "o",
+          "o",
+          "b",
+          "b",
+          "q",
+          "o"
+         ],
+         [
+          "d",
+          "d",
+          "q",
+          "b",
+          "p",
+          "d"
+         ],
+         [
+          "o",
+          "o",
+          "p",
+          "q",
+          "o",
+          "q"
+         ],
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "b",
+          "o"
+         ],
+         [
+          "b",
+          "d",
+          "q",
+          "q",
+          "b",
+          "p"
+         ]
+        ],
+        "q": {
+         "q": "pair",
+         "targets": [
+          "d",
+          "o"
+         ]
+        }
+       },
+       "options": [
+        "10",
+        "16",
+        "13",
+        "11"
+       ]
+      },
+      "expected": "13"
+     }
+    }
+   ],
+   "solvingMethod": "Count both symbols in one pass, row by row.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:count:pair",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "d",
+      "o",
+      "p",
+      "b",
+      "p",
+      "q"
+     ],
+     [
+      "o",
+      "o",
+      "b",
+      "b",
+      "q",
+      "o"
+     ],
+     [
+      "d",
+      "d",
+      "q",
+      "b",
+      "p",
+      "d"
+     ],
+     [
+      "o",
+      "o",
+      "p",
+      "q",
+      "o",
+      "q"
+     ],
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "o"
+     ],
+     [
+      "b",
+      "d",
+      "q",
+      "q",
+      "b",
+      "p"
+     ]
+    ],
+    "q": {
+     "q": "pair",
+     "targets": [
+      "d",
+      "o"
+     ]
+    }
+   },
+   "options": [
+    "10",
+    "16",
+    "13",
+    "11"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-count-row-max-L3-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 3,
+   "question": "Which row contains the most ◐?",
+   "correctAnswer": "row 3",
+   "explanation": [
+    {
+     "text": "Counts per row: 0, 1, 2, 1, 0."
+    },
+    {
+     "text": "So the answer is row 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "◓",
+          "◓",
+          "◒",
+          "◒",
+          "◑"
+         ],
+         [
+          "◓",
+          "◑",
+          "●",
+          "◐",
+          "●"
+         ],
+         [
+          "◐",
+          "◒",
+          "◒",
+          "◐",
+          "◒"
+         ],
+         [
+          "◓",
+          "◒",
+          "◒",
+          "●",
+          "◐"
+         ],
+         [
+          "●",
+          "◑",
+          "◒",
+          "●",
+          "●"
+         ]
+        ],
+        "q": {
+         "q": "row-max",
+         "target": "◐"
+        }
+       },
+       "options": [
+        "row 1",
+        "row 2",
+        "row 3",
+        "row 5"
+       ]
+      },
+      "expected": "row 3"
+     }
+    }
+   ],
+   "solvingMethod": "Count the target in each row separately, then compare.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:count:row-max",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "◓",
+      "◓",
+      "◒",
+      "◒",
+      "◑"
+     ],
+     [
+      "◓",
+      "◑",
+      "●",
+      "◐",
+      "●"
+     ],
+     [
+      "◐",
+      "◒",
+      "◒",
+      "◐",
+      "◒"
+     ],
+     [
+      "◓",
+      "◒",
+      "◒",
+      "●",
+      "◐"
+     ],
+     [
+      "●",
+      "◑",
+      "◒",
+      "●",
+      "●"
+     ]
+    ],
+    "q": {
+     "q": "row-max",
+     "target": "◐"
+    }
+   },
+   "options": [
+    "row 1",
+    "row 2",
+    "row 3",
+    "row 5"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-count-row-max-L4-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 4,
+   "question": "Which row contains the most o?",
+   "correctAnswer": "row 1",
+   "explanation": [
+    {
+     "text": "Counts per row: 3, 2, 0, 2, 0, 0."
+    },
+    {
+     "text": "So the answer is row 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "q",
+          "q",
+          "q",
+          "o",
+          "o",
+          "o"
+         ],
+         [
+          "q",
+          "o",
+          "p",
+          "d",
+          "o",
+          "b"
+         ],
+         [
+          "p",
+          "b",
+          "p",
+          "p",
+          "b",
+          "b"
+         ],
+         [
+          "p",
+          "o",
+          "q",
+          "d",
+          "o",
+          "b"
+         ],
+         [
+          "d",
+          "b",
+          "q",
+          "d",
+          "b",
+          "q"
+         ],
+         [
+          "d",
+          "p",
+          "b",
+          "d",
+          "d",
+          "d"
+         ]
+        ],
+        "q": {
+         "q": "row-max",
+         "target": "o"
+        }
+       },
+       "options": [
+        "row 6",
+        "row 1",
+        "row 3",
+        "row 2"
+       ]
+      },
+      "expected": "row 1"
+     }
+    }
+   ],
+   "solvingMethod": "Count the target in each row separately, then compare.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:count:row-max",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "q",
+      "q",
+      "q",
+      "o",
+      "o",
+      "o"
+     ],
+     [
+      "q",
+      "o",
+      "p",
+      "d",
+      "o",
+      "b"
+     ],
+     [
+      "p",
+      "b",
+      "p",
+      "p",
+      "b",
+      "b"
+     ],
+     [
+      "p",
+      "o",
+      "q",
+      "d",
+      "o",
+      "b"
+     ],
+     [
+      "d",
+      "b",
+      "q",
+      "d",
+      "b",
+      "q"
+     ],
+     [
+      "d",
+      "p",
+      "b",
+      "d",
+      "d",
+      "d"
+     ]
+    ],
+    "q": {
+     "q": "row-max",
+     "target": "o"
+    }
+   },
+   "options": [
+    "row 6",
+    "row 1",
+    "row 3",
+    "row 2"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-count-row-max-L5-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 5,
+   "question": "Which row contains the most 6?",
+   "correctAnswer": "row 5",
+   "explanation": [
+    {
+     "text": "Counts per row: 1, 2, 2, 2, 3, 0, 0."
+    },
+    {
+     "text": "So the answer is row 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "0",
+          "6",
+          "9",
+          "8",
+          "9",
+          "3",
+          "3"
+         ],
+         [
+          "0",
+          "0",
+          "6",
+          "6",
+          "0",
+          "8",
+          "3"
+         ],
+         [
+          "8",
+          "3",
+          "9",
+          "8",
+          "6",
+          "6",
+          "3"
+         ],
+         [
+          "0",
+          "8",
+          "0",
+          "6",
+          "9",
+          "6",
+          "9"
+         ],
+         [
+          "6",
+          "9",
+          "6",
+          "3",
+          "8",
+          "3",
+          "6"
+         ],
+         [
+          "9",
+          "3",
+          "0",
+          "3",
+          "8",
+          "8",
+          "9"
+         ],
+         [
+          "8",
+          "9",
+          "9",
+          "9",
+          "3",
+          "3",
+          "9"
+         ]
+        ],
+        "q": {
+         "q": "row-max",
+         "target": "6"
+        }
+       },
+       "options": [
+        "row 2",
+        "row 1",
+        "row 7",
+        "row 5"
+       ]
+      },
+      "expected": "row 5"
+     }
+    }
+   ],
+   "solvingMethod": "Count the target in each row separately, then compare.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:count:row-max",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "0",
+      "6",
+      "9",
+      "8",
+      "9",
+      "3",
+      "3"
+     ],
+     [
+      "0",
+      "0",
+      "6",
+      "6",
+      "0",
+      "8",
+      "3"
+     ],
+     [
+      "8",
+      "3",
+      "9",
+      "8",
+      "6",
+      "6",
+      "3"
+     ],
+     [
+      "0",
+      "8",
+      "0",
+      "6",
+      "9",
+      "6",
+      "9"
+     ],
+     [
+      "6",
+      "9",
+      "6",
+      "3",
+      "8",
+      "3",
+      "6"
+     ],
+     [
+      "9",
+      "3",
+      "0",
+      "3",
+      "8",
+      "8",
+      "9"
+     ],
+     [
+      "8",
+      "9",
+      "9",
+      "9",
+      "3",
+      "3",
+      "9"
+     ]
+    ],
+    "q": {
+     "q": "row-max",
+     "target": "6"
+    }
+   },
+   "options": [
+    "row 2",
+    "row 1",
+    "row 7",
+    "row 5"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-count-single-L1-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 1,
+   "question": "How many ★ are in the grid?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "■",
+          "●",
+          "★",
+          "●"
+         ],
+         [
+          "■",
+          "■",
+          "●",
+          "▲"
+         ],
+         [
+          "▲",
+          "■",
+          "■",
+          "●"
+         ],
+         [
+          "★",
+          "■",
+          "★",
+          "●"
+         ]
+        ],
+        "q": {
+         "q": "single",
+         "target": "★"
+        }
+       },
+       "options": [
+        "0",
+        "2",
+        "3",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Scan row by row and keep a tally.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "attention:count:single",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "■",
+      "●",
+      "★",
+      "●"
+     ],
+     [
+      "■",
+      "■",
+      "●",
+      "▲"
+     ],
+     [
+      "▲",
+      "■",
+      "■",
+      "●"
+     ],
+     [
+      "★",
+      "■",
+      "★",
+      "●"
+     ]
+    ],
+    "q": {
+     "q": "single",
+     "target": "★"
+    }
+   },
+   "options": [
+    "0",
+    "2",
+    "3",
+    "5"
+   ],
+   "timeLimit": 30
+  },
+  {
+   "id": "attention-count-single-L2-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 2,
+   "question": "How many ▲ are in the grid?",
+   "correctAnswer": "7",
+   "explanation": [
+    {
+     "text": "So the answer is 7.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "◆",
+          "■",
+          "▲",
+          "◆",
+          "▲"
+         ],
+         [
+          "▲",
+          "■",
+          "▲",
+          "★",
+          "◆"
+         ],
+         [
+          "▲",
+          "★",
+          "◆",
+          "■",
+          "★"
+         ],
+         [
+          "▲",
+          "■",
+          "★",
+          "●",
+          "●"
+         ],
+         [
+          "▲",
+          "●",
+          "●",
+          "★",
+          "★"
+         ]
+        ],
+        "q": {
+         "q": "single",
+         "target": "▲"
+        }
+       },
+       "options": [
+        "10",
+        "4",
+        "5",
+        "7"
+       ]
+      },
+      "expected": "7"
+     }
+    }
+   ],
+   "solvingMethod": "Scan row by row and keep a tally.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:count:single",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "◆",
+      "■",
+      "▲",
+      "◆",
+      "▲"
+     ],
+     [
+      "▲",
+      "■",
+      "▲",
+      "★",
+      "◆"
+     ],
+     [
+      "▲",
+      "★",
+      "◆",
+      "■",
+      "★"
+     ],
+     [
+      "▲",
+      "■",
+      "★",
+      "●",
+      "●"
+     ],
+     [
+      "▲",
+      "●",
+      "●",
+      "★",
+      "★"
+     ]
+    ],
+    "q": {
+     "q": "single",
+     "target": "▲"
+    }
+   },
+   "options": [
+    "10",
+    "4",
+    "5",
+    "7"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-count-single-L3-0",
+   "category": "attention",
+   "subtype": "symbol-count",
+   "difficulty": 3,
+   "question": "How many ◒ are in the grid?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "count",
+        "grid": [
+         [
+          "◒",
+          "◓",
+          "◓",
+          "◑",
+          "◓"
+         ],
+         [
+          "◑",
+          "◐",
+          "◓",
+          "◐",
+          "●"
+         ],
+         [
+          "◐",
+          "◑",
+          "◒",
+          "◒",
+          "◐"
+         ],
+         [
+          "●",
+          "◒",
+          "◐",
+          "◓",
+          "●"
+         ],
+         [
+          "◐",
+          "◑",
+          "●",
+          "◐",
+          "●"
+         ]
+        ],
+        "q": {
+         "q": "single",
+         "target": "◒"
+        }
+       },
+       "options": [
+        "4",
+        "1",
+        "3",
+        "5"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Scan row by row and keep a tally.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:count:single",
+   "data": {
+    "kind": "count",
+    "grid": [
+     [
+      "◒",
+      "◓",
+      "◓",
+      "◑",
+      "◓"
+     ],
+     [
+      "◑",
+      "◐",
+      "◓",
+      "◐",
+      "●"
+     ],
+     [
+      "◐",
+      "◑",
+      "◒",
+      "◒",
+      "◐"
+     ],
+     [
+      "●",
+      "◒",
+      "◐",
+      "◓",
+      "●"
+     ],
+     [
+      "◐",
+      "◑",
+      "●",
+      "◐",
+      "●"
+     ]
+    ],
+    "q": {
+     "q": "single",
+     "target": "◒"
+    }
+   },
+   "options": [
+    "4",
+    "1",
+    "3",
+    "5"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-diff-count-L2-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 2,
+   "question": "How many squares differ between the two grids?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "3 squares differ."
+    },
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "■",
+          "◆",
+          "●",
+          "▲",
+          "◆"
+         ],
+         [
+          "■",
+          "★",
+          "■",
+          "★",
+          "★"
+         ],
+         [
+          "●",
+          "★",
+          "■",
+          "◆",
+          "■"
+         ],
+         [
+          "★",
+          "★",
+          "★",
+          "●",
+          "★"
+         ],
+         [
+          "◆",
+          "★",
+          "★",
+          "◆",
+          "◆"
+         ]
+        ],
+        "b": [
+         [
+          "●",
+          "◆",
+          "●",
+          "▲",
+          "◆"
+         ],
+         [
+          "■",
+          "★",
+          "■",
+          "★",
+          "★"
+         ],
+         [
+          "●",
+          "★",
+          "★",
+          "◆",
+          "■"
+         ],
+         [
+          "★",
+          "★",
+          "★",
+          "●",
+          "★"
+         ],
+         [
+          "★",
+          "★",
+          "★",
+          "◆",
+          "◆"
+         ]
+        ],
+        "q": "count"
+       },
+       "options": [
+        "0",
+        "6",
+        "3",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Compare square by square and keep a tally.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:diff:count",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "■",
+      "◆",
+      "●",
+      "▲",
+      "◆"
+     ],
+     [
+      "■",
+      "★",
+      "■",
+      "★",
+      "★"
+     ],
+     [
+      "●",
+      "★",
+      "■",
+      "◆",
+      "■"
+     ],
+     [
+      "★",
+      "★",
+      "★",
+      "●",
+      "★"
+     ],
+     [
+      "◆",
+      "★",
+      "★",
+      "◆",
+      "◆"
+     ]
+    ],
+    "b": [
+     [
+      "●",
+      "◆",
+      "●",
+      "▲",
+      "◆"
+     ],
+     [
+      "■",
+      "★",
+      "■",
+      "★",
+      "★"
+     ],
+     [
+      "●",
+      "★",
+      "★",
+      "◆",
+      "■"
+     ],
+     [
+      "★",
+      "★",
+      "★",
+      "●",
+      "★"
+     ],
+     [
+      "★",
+      "★",
+      "★",
+      "◆",
+      "◆"
+     ]
+    ],
+    "q": "count"
+   },
+   "options": [
+    "0",
+    "6",
+    "3",
+    "5"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-diff-count-L3-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 3,
+   "question": "How many squares differ between the two grids?",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "1 square differs."
+    },
+    {
+     "text": "So the answer is 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "◑",
+          "◑",
+          "●",
+          "◑",
+          "◑"
+         ],
+         [
+          "◑",
+          "●",
+          "◓",
+          "◒",
+          "◒"
+         ],
+         [
+          "●",
+          "◐",
+          "◓",
+          "◒",
+          "◑"
+         ],
+         [
+          "◐",
+          "◐",
+          "◑",
+          "●",
+          "●"
+         ],
+         [
+          "◓",
+          "◒",
+          "●",
+          "◐",
+          "●"
+         ]
+        ],
+        "b": [
+         [
+          "◑",
+          "◑",
+          "●",
+          "◑",
+          "◑"
+         ],
+         [
+          "◓",
+          "●",
+          "◓",
+          "◒",
+          "◒"
+         ],
+         [
+          "●",
+          "◐",
+          "◓",
+          "◒",
+          "◑"
+         ],
+         [
+          "◐",
+          "◐",
+          "◑",
+          "●",
+          "●"
+         ],
+         [
+          "◓",
+          "◒",
+          "●",
+          "◐",
+          "●"
+         ]
+        ],
+        "q": "count"
+       },
+       "options": [
+        "2",
+        "0",
+        "1",
+        "3"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Compare square by square and keep a tally.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:diff:count",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "◑",
+      "◑",
+      "●",
+      "◑",
+      "◑"
+     ],
+     [
+      "◑",
+      "●",
+      "◓",
+      "◒",
+      "◒"
+     ],
+     [
+      "●",
+      "◐",
+      "◓",
+      "◒",
+      "◑"
+     ],
+     [
+      "◐",
+      "◐",
+      "◑",
+      "●",
+      "●"
+     ],
+     [
+      "◓",
+      "◒",
+      "●",
+      "◐",
+      "●"
+     ]
+    ],
+    "b": [
+     [
+      "◑",
+      "◑",
+      "●",
+      "◑",
+      "◑"
+     ],
+     [
+      "◓",
+      "●",
+      "◓",
+      "◒",
+      "◒"
+     ],
+     [
+      "●",
+      "◐",
+      "◓",
+      "◒",
+      "◑"
+     ],
+     [
+      "◐",
+      "◐",
+      "◑",
+      "●",
+      "●"
+     ],
+     [
+      "◓",
+      "◒",
+      "●",
+      "◐",
+      "●"
+     ]
+    ],
+    "q": "count"
+   },
+   "options": [
+    "2",
+    "0",
+    "1",
+    "3"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-diff-count-L4-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 4,
+   "question": "How many squares differ between the two grids?",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "2 squares differ."
+    },
+    {
+     "text": "So the answer is 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "b",
+          "b",
+          "q",
+          "o",
+          "d",
+          "p"
+         ],
+         [
+          "o",
+          "o",
+          "d",
+          "o",
+          "d",
+          "p"
+         ],
+         [
+          "q",
+          "b",
+          "d",
+          "o",
+          "q",
+          "b"
+         ],
+         [
+          "q",
+          "q",
+          "b",
+          "b",
+          "o",
+          "d"
+         ],
+         [
+          "d",
+          "p",
+          "p",
+          "b",
+          "b",
+          "p"
+         ],
+         [
+          "d",
+          "b",
+          "o",
+          "q",
+          "q",
+          "d"
+         ]
+        ],
+        "b": [
+         [
+          "b",
+          "o",
+          "q",
+          "o",
+          "d",
+          "p"
+         ],
+         [
+          "o",
+          "o",
+          "d",
+          "o",
+          "d",
+          "p"
+         ],
+         [
+          "p",
+          "b",
+          "d",
+          "o",
+          "q",
+          "b"
+         ],
+         [
+          "q",
+          "q",
+          "b",
+          "b",
+          "o",
+          "d"
+         ],
+         [
+          "d",
+          "p",
+          "p",
+          "b",
+          "b",
+          "p"
+         ],
+         [
+          "d",
+          "b",
+          "o",
+          "q",
+          "q",
+          "d"
+         ]
+        ],
+        "q": "count"
+       },
+       "options": [
+        "5",
+        "2",
+        "4",
+        "1"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "Compare square by square and keep a tally.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:diff:count",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "b",
+      "b",
+      "q",
+      "o",
+      "d",
+      "p"
+     ],
+     [
+      "o",
+      "o",
+      "d",
+      "o",
+      "d",
+      "p"
+     ],
+     [
+      "q",
+      "b",
+      "d",
+      "o",
+      "q",
+      "b"
+     ],
+     [
+      "q",
+      "q",
+      "b",
+      "b",
+      "o",
+      "d"
+     ],
+     [
+      "d",
+      "p",
+      "p",
+      "b",
+      "b",
+      "p"
+     ],
+     [
+      "d",
+      "b",
+      "o",
+      "q",
+      "q",
+      "d"
+     ]
+    ],
+    "b": [
+     [
+      "b",
+      "o",
+      "q",
+      "o",
+      "d",
+      "p"
+     ],
+     [
+      "o",
+      "o",
+      "d",
+      "o",
+      "d",
+      "p"
+     ],
+     [
+      "p",
+      "b",
+      "d",
+      "o",
+      "q",
+      "b"
+     ],
+     [
+      "q",
+      "q",
+      "b",
+      "b",
+      "o",
+      "d"
+     ],
+     [
+      "d",
+      "p",
+      "p",
+      "b",
+      "b",
+      "p"
+     ],
+     [
+      "d",
+      "b",
+      "o",
+      "q",
+      "q",
+      "d"
+     ]
+    ],
+    "q": "count"
+   },
+   "options": [
+    "5",
+    "2",
+    "4",
+    "1"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-diff-count-L5-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 5,
+   "question": "How many squares differ between the two grids?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "4 squares differ."
+    },
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "0",
+          "3",
+          "6",
+          "3",
+          "8",
+          "6",
+          "9"
+         ],
+         [
+          "3",
+          "8",
+          "3",
+          "9",
+          "9",
+          "6",
+          "9"
+         ],
+         [
+          "0",
+          "3",
+          "0",
+          "9",
+          "8",
+          "0",
+          "9"
+         ],
+         [
+          "0",
+          "0",
+          "9",
+          "6",
+          "8",
+          "9",
+          "3"
+         ],
+         [
+          "3",
+          "9",
+          "6",
+          "8",
+          "6",
+          "9",
+          "3"
+         ],
+         [
+          "3",
+          "3",
+          "6",
+          "0",
+          "0",
+          "3",
+          "8"
+         ],
+         [
+          "3",
+          "0",
+          "9",
+          "9",
+          "6",
+          "6",
+          "8"
+         ]
+        ],
+        "b": [
+         [
+          "8",
+          "3",
+          "6",
+          "3",
+          "8",
+          "6",
+          "9"
+         ],
+         [
+          "3",
+          "8",
+          "3",
+          "9",
+          "9",
+          "6",
+          "8"
+         ],
+         [
+          "0",
+          "3",
+          "0",
+          "9",
+          "8",
+          "0",
+          "9"
+         ],
+         [
+          "0",
+          "0",
+          "9",
+          "6",
+          "8",
+          "9",
+          "3"
+         ],
+         [
+          "3",
+          "9",
+          "6",
+          "8",
+          "6",
+          "9",
+          "3"
+         ],
+         [
+          "3",
+          "3",
+          "9",
+          "0",
+          "0",
+          "3",
+          "8"
+         ],
+         [
+          "3",
+          "0",
+          "9",
+          "0",
+          "6",
+          "6",
+          "8"
+         ]
+        ],
+        "q": "count"
+       },
+       "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Compare square by square and keep a tally.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:diff:count",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "0",
+      "3",
+      "6",
+      "3",
+      "8",
+      "6",
+      "9"
+     ],
+     [
+      "3",
+      "8",
+      "3",
+      "9",
+      "9",
+      "6",
+      "9"
+     ],
+     [
+      "0",
+      "3",
+      "0",
+      "9",
+      "8",
+      "0",
+      "9"
+     ],
+     [
+      "0",
+      "0",
+      "9",
+      "6",
+      "8",
+      "9",
+      "3"
+     ],
+     [
+      "3",
+      "9",
+      "6",
+      "8",
+      "6",
+      "9",
+      "3"
+     ],
+     [
+      "3",
+      "3",
+      "6",
+      "0",
+      "0",
+      "3",
+      "8"
+     ],
+     [
+      "3",
+      "0",
+      "9",
+      "9",
+      "6",
+      "6",
+      "8"
+     ]
+    ],
+    "b": [
+     [
+      "8",
+      "3",
+      "6",
+      "3",
+      "8",
+      "6",
+      "9"
+     ],
+     [
+      "3",
+      "8",
+      "3",
+      "9",
+      "9",
+      "6",
+      "8"
+     ],
+     [
+      "0",
+      "3",
+      "0",
+      "9",
+      "8",
+      "0",
+      "9"
+     ],
+     [
+      "0",
+      "0",
+      "9",
+      "6",
+      "8",
+      "9",
+      "3"
+     ],
+     [
+      "3",
+      "9",
+      "6",
+      "8",
+      "6",
+      "9",
+      "3"
+     ],
+     [
+      "3",
+      "3",
+      "9",
+      "0",
+      "0",
+      "3",
+      "8"
+     ],
+     [
+      "3",
+      "0",
+      "9",
+      "0",
+      "6",
+      "6",
+      "8"
+     ]
+    ],
+    "q": "count"
+   },
+   "options": [
+    "3",
+    "1",
+    "5",
+    "4"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-diff-locate-L1-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 1,
+   "question": "The two grids are identical except for one square. Where is the difference?",
+   "correctAnswer": "row 1, column 4",
+   "explanation": [
+    {
+     "text": "So the answer is row 1, column 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "★",
+          "▲",
+          "■",
+          "●"
+         ],
+         [
+          "★",
+          "■",
+          "▲",
+          "■"
+         ],
+         [
+          "▲",
+          "●",
+          "■",
+          "▲"
+         ],
+         [
+          "▲",
+          "■",
+          "▲",
+          "●"
+         ]
+        ],
+        "b": [
+         [
+          "★",
+          "▲",
+          "■",
+          "▲"
+         ],
+         [
+          "★",
+          "■",
+          "▲",
+          "■"
+         ],
+         [
+          "▲",
+          "●",
+          "■",
+          "▲"
+         ],
+         [
+          "▲",
+          "■",
+          "▲",
+          "●"
+         ]
+        ],
+        "q": "locate"
+       },
+       "options": [
+        "row 4, column 2",
+        "row 3, column 3",
+        "row 1, column 4",
+        "row 1, column 3"
+       ]
+      },
+      "expected": "row 1, column 4"
+     }
+    }
+   ],
+   "solvingMethod": "Scan both grids row by row, comparing one square at a time.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "attention:diff:locate",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "★",
+      "▲",
+      "■",
+      "●"
+     ],
+     [
+      "★",
+      "■",
+      "▲",
+      "■"
+     ],
+     [
+      "▲",
+      "●",
+      "■",
+      "▲"
+     ],
+     [
+      "▲",
+      "■",
+      "▲",
+      "●"
+     ]
+    ],
+    "b": [
+     [
+      "★",
+      "▲",
+      "■",
+      "▲"
+     ],
+     [
+      "★",
+      "■",
+      "▲",
+      "■"
+     ],
+     [
+      "▲",
+      "●",
+      "■",
+      "▲"
+     ],
+     [
+      "▲",
+      "■",
+      "▲",
+      "●"
+     ]
+    ],
+    "q": "locate"
+   },
+   "options": [
+    "row 4, column 2",
+    "row 3, column 3",
+    "row 1, column 4",
+    "row 1, column 3"
+   ],
+   "timeLimit": 30
+  },
+  {
+   "id": "attention-diff-locate-L2-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 2,
+   "question": "The two grids are identical except for one square. Where is the difference?",
+   "correctAnswer": "row 5, column 4",
+   "explanation": [
+    {
+     "text": "So the answer is row 5, column 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "■",
+          "●",
+          "▲",
+          "▲",
+          "●"
+         ],
+         [
+          "★",
+          "◆",
+          "▲",
+          "■",
+          "●"
+         ],
+         [
+          "■",
+          "★",
+          "★",
+          "★",
+          "●"
+         ],
+         [
+          "●",
+          "★",
+          "★",
+          "★",
+          "★"
+         ],
+         [
+          "●",
+          "▲",
+          "●",
+          "★",
+          "●"
+         ]
+        ],
+        "b": [
+         [
+          "■",
+          "●",
+          "▲",
+          "▲",
+          "●"
+         ],
+         [
+          "★",
+          "◆",
+          "▲",
+          "■",
+          "●"
+         ],
+         [
+          "■",
+          "★",
+          "★",
+          "★",
+          "●"
+         ],
+         [
+          "●",
+          "★",
+          "★",
+          "★",
+          "★"
+         ],
+         [
+          "●",
+          "▲",
+          "●",
+          "▲",
+          "●"
+         ]
+        ],
+        "q": "locate"
+       },
+       "options": [
+        "row 2, column 1",
+        "row 3, column 4",
+        "row 5, column 4",
+        "row 2, column 4"
+       ]
+      },
+      "expected": "row 5, column 4"
+     }
+    }
+   ],
+   "solvingMethod": "Scan both grids row by row, comparing one square at a time.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:diff:locate",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "■",
+      "●",
+      "▲",
+      "▲",
+      "●"
+     ],
+     [
+      "★",
+      "◆",
+      "▲",
+      "■",
+      "●"
+     ],
+     [
+      "■",
+      "★",
+      "★",
+      "★",
+      "●"
+     ],
+     [
+      "●",
+      "★",
+      "★",
+      "★",
+      "★"
+     ],
+     [
+      "●",
+      "▲",
+      "●",
+      "★",
+      "●"
+     ]
+    ],
+    "b": [
+     [
+      "■",
+      "●",
+      "▲",
+      "▲",
+      "●"
+     ],
+     [
+      "★",
+      "◆",
+      "▲",
+      "■",
+      "●"
+     ],
+     [
+      "■",
+      "★",
+      "★",
+      "★",
+      "●"
+     ],
+     [
+      "●",
+      "★",
+      "★",
+      "★",
+      "★"
+     ],
+     [
+      "●",
+      "▲",
+      "●",
+      "▲",
+      "●"
+     ]
+    ],
+    "q": "locate"
+   },
+   "options": [
+    "row 2, column 1",
+    "row 3, column 4",
+    "row 5, column 4",
+    "row 2, column 4"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-diff-locate-L3-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 3,
+   "question": "The two grids are identical except for one square. Where is the difference?",
+   "correctAnswer": "row 4, column 5",
+   "explanation": [
+    {
+     "text": "So the answer is row 4, column 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "◓",
+          "●",
+          "◒",
+          "◑",
+          "◓"
+         ],
+         [
+          "◑",
+          "◓",
+          "●",
+          "◒",
+          "◓"
+         ],
+         [
+          "◒",
+          "◐",
+          "◒",
+          "●",
+          "●"
+         ],
+         [
+          "◓",
+          "●",
+          "◐",
+          "◑",
+          "◑"
+         ],
+         [
+          "◐",
+          "◑",
+          "◓",
+          "◓",
+          "◐"
+         ]
+        ],
+        "b": [
+         [
+          "◓",
+          "●",
+          "◒",
+          "◑",
+          "◓"
+         ],
+         [
+          "◑",
+          "◓",
+          "●",
+          "◒",
+          "◓"
+         ],
+         [
+          "◒",
+          "◐",
+          "◒",
+          "●",
+          "●"
+         ],
+         [
+          "◓",
+          "●",
+          "◐",
+          "◑",
+          "◐"
+         ],
+         [
+          "◐",
+          "◑",
+          "◓",
+          "◓",
+          "◐"
+         ]
+        ],
+        "q": "locate"
+       },
+       "options": [
+        "row 2, column 3",
+        "row 4, column 2",
+        "row 4, column 5",
+        "row 3, column 5"
+       ]
+      },
+      "expected": "row 4, column 5"
+     }
+    }
+   ],
+   "solvingMethod": "Scan both grids row by row, comparing one square at a time.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:diff:locate",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "◓",
+      "●",
+      "◒",
+      "◑",
+      "◓"
+     ],
+     [
+      "◑",
+      "◓",
+      "●",
+      "◒",
+      "◓"
+     ],
+     [
+      "◒",
+      "◐",
+      "◒",
+      "●",
+      "●"
+     ],
+     [
+      "◓",
+      "●",
+      "◐",
+      "◑",
+      "◑"
+     ],
+     [
+      "◐",
+      "◑",
+      "◓",
+      "◓",
+      "◐"
+     ]
+    ],
+    "b": [
+     [
+      "◓",
+      "●",
+      "◒",
+      "◑",
+      "◓"
+     ],
+     [
+      "◑",
+      "◓",
+      "●",
+      "◒",
+      "◓"
+     ],
+     [
+      "◒",
+      "◐",
+      "◒",
+      "●",
+      "●"
+     ],
+     [
+      "◓",
+      "●",
+      "◐",
+      "◑",
+      "◐"
+     ],
+     [
+      "◐",
+      "◑",
+      "◓",
+      "◓",
+      "◐"
+     ]
+    ],
+    "q": "locate"
+   },
+   "options": [
+    "row 2, column 3",
+    "row 4, column 2",
+    "row 4, column 5",
+    "row 3, column 5"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-diff-locate-L4-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 4,
+   "question": "The two grids are identical except for one square. Where is the difference?",
+   "correctAnswer": "row 3, column 4",
+   "explanation": [
+    {
+     "text": "So the answer is row 3, column 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "d",
+          "b",
+          "d",
+          "q",
+          "o",
+          "o"
+         ],
+         [
+          "d",
+          "b",
+          "d",
+          "d",
+          "d",
+          "p"
+         ],
+         [
+          "p",
+          "d",
+          "p",
+          "b",
+          "o",
+          "o"
+         ],
+         [
+          "o",
+          "p",
+          "d",
+          "d",
+          "p",
+          "q"
+         ],
+         [
+          "d",
+          "p",
+          "d",
+          "p",
+          "p",
+          "b"
+         ],
+         [
+          "p",
+          "d",
+          "d",
+          "b",
+          "o",
+          "p"
+         ]
+        ],
+        "b": [
+         [
+          "d",
+          "b",
+          "d",
+          "q",
+          "o",
+          "o"
+         ],
+         [
+          "d",
+          "b",
+          "d",
+          "d",
+          "d",
+          "p"
+         ],
+         [
+          "p",
+          "d",
+          "p",
+          "d",
+          "o",
+          "o"
+         ],
+         [
+          "o",
+          "p",
+          "d",
+          "d",
+          "p",
+          "q"
+         ],
+         [
+          "d",
+          "p",
+          "d",
+          "p",
+          "p",
+          "b"
+         ],
+         [
+          "p",
+          "d",
+          "d",
+          "b",
+          "o",
+          "p"
+         ]
+        ],
+        "q": "locate"
+       },
+       "options": [
+        "row 5, column 6",
+        "row 3, column 2",
+        "row 3, column 4",
+        "row 1, column 5"
+       ]
+      },
+      "expected": "row 3, column 4"
+     }
+    }
+   ],
+   "solvingMethod": "Scan both grids row by row, comparing one square at a time.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:diff:locate",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "d",
+      "b",
+      "d",
+      "q",
+      "o",
+      "o"
+     ],
+     [
+      "d",
+      "b",
+      "d",
+      "d",
+      "d",
+      "p"
+     ],
+     [
+      "p",
+      "d",
+      "p",
+      "b",
+      "o",
+      "o"
+     ],
+     [
+      "o",
+      "p",
+      "d",
+      "d",
+      "p",
+      "q"
+     ],
+     [
+      "d",
+      "p",
+      "d",
+      "p",
+      "p",
+      "b"
+     ],
+     [
+      "p",
+      "d",
+      "d",
+      "b",
+      "o",
+      "p"
+     ]
+    ],
+    "b": [
+     [
+      "d",
+      "b",
+      "d",
+      "q",
+      "o",
+      "o"
+     ],
+     [
+      "d",
+      "b",
+      "d",
+      "d",
+      "d",
+      "p"
+     ],
+     [
+      "p",
+      "d",
+      "p",
+      "d",
+      "o",
+      "o"
+     ],
+     [
+      "o",
+      "p",
+      "d",
+      "d",
+      "p",
+      "q"
+     ],
+     [
+      "d",
+      "p",
+      "d",
+      "p",
+      "p",
+      "b"
+     ],
+     [
+      "p",
+      "d",
+      "d",
+      "b",
+      "o",
+      "p"
+     ]
+    ],
+    "q": "locate"
+   },
+   "options": [
+    "row 5, column 6",
+    "row 3, column 2",
+    "row 3, column 4",
+    "row 1, column 5"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-diff-mirror-count-L4-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 4,
+   "question": "The second grid should be the first grid flipped left to right. How many squares break that rule?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "3 squares differ."
+    },
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "p",
+          "o",
+          "o",
+          "b",
+          "q",
+          "q"
+         ],
+         [
+          "o",
+          "d",
+          "p",
+          "o",
+          "b",
+          "q"
+         ],
+         [
+          "b",
+          "q",
+          "q",
+          "p",
+          "q",
+          "p"
+         ],
+         [
+          "d",
+          "q",
+          "p",
+          "b",
+          "d",
+          "d"
+         ],
+         [
+          "d",
+          "b",
+          "b",
+          "o",
+          "d",
+          "o"
+         ],
+         [
+          "b",
+          "o",
+          "q",
+          "d",
+          "b",
+          "b"
+         ]
+        ],
+        "b": [
+         [
+          "q",
+          "q",
+          "b",
+          "o",
+          "o",
+          "p"
+         ],
+         [
+          "q",
+          "b",
+          "q",
+          "p",
+          "d",
+          "o"
+         ],
+         [
+          "p",
+          "q",
+          "p",
+          "q",
+          "q",
+          "b"
+         ],
+         [
+          "d",
+          "d",
+          "d",
+          "o",
+          "q",
+          "d"
+         ],
+         [
+          "o",
+          "d",
+          "o",
+          "b",
+          "b",
+          "d"
+         ],
+         [
+          "b",
+          "b",
+          "d",
+          "q",
+          "o",
+          "b"
+         ]
+        ],
+        "q": "mirror-count"
+       },
+       "options": [
+        "3",
+        "4",
+        "1",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Compare each square with the square in the mirrored position in the same row.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:diff:mirror-count",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "p",
+      "o",
+      "o",
+      "b",
+      "q",
+      "q"
+     ],
+     [
+      "o",
+      "d",
+      "p",
+      "o",
+      "b",
+      "q"
+     ],
+     [
+      "b",
+      "q",
+      "q",
+      "p",
+      "q",
+      "p"
+     ],
+     [
+      "d",
+      "q",
+      "p",
+      "b",
+      "d",
+      "d"
+     ],
+     [
+      "d",
+      "b",
+      "b",
+      "o",
+      "d",
+      "o"
+     ],
+     [
+      "b",
+      "o",
+      "q",
+      "d",
+      "b",
+      "b"
+     ]
+    ],
+    "b": [
+     [
+      "q",
+      "q",
+      "b",
+      "o",
+      "o",
+      "p"
+     ],
+     [
+      "q",
+      "b",
+      "q",
+      "p",
+      "d",
+      "o"
+     ],
+     [
+      "p",
+      "q",
+      "p",
+      "q",
+      "q",
+      "b"
+     ],
+     [
+      "d",
+      "d",
+      "d",
+      "o",
+      "q",
+      "d"
+     ],
+     [
+      "o",
+      "d",
+      "o",
+      "b",
+      "b",
+      "d"
+     ],
+     [
+      "b",
+      "b",
+      "d",
+      "q",
+      "o",
+      "b"
+     ]
+    ],
+    "q": "mirror-count"
+   },
+   "options": [
+    "3",
+    "4",
+    "1",
+    "5"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-diff-mirror-count-L5-0",
+   "category": "attention",
+   "subtype": "find-difference",
+   "difficulty": 5,
+   "question": "The second grid should be the first grid flipped left to right. How many squares break that rule?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "3 squares differ."
+    },
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "diff",
+        "a": [
+         [
+          "3",
+          "0",
+          "6",
+          "3",
+          "8",
+          "9",
+          "0"
+         ],
+         [
+          "8",
+          "6",
+          "6",
+          "9",
+          "6",
+          "0",
+          "8"
+         ],
+         [
+          "9",
+          "9",
+          "0",
+          "3",
+          "0",
+          "3",
+          "8"
+         ],
+         [
+          "3",
+          "8",
+          "8",
+          "8",
+          "3",
+          "6",
+          "9"
+         ],
+         [
+          "8",
+          "0",
+          "0",
+          "8",
+          "8",
+          "0",
+          "6"
+         ],
+         [
+          "6",
+          "3",
+          "0",
+          "9",
+          "6",
+          "0",
+          "8"
+         ],
+         [
+          "9",
+          "8",
+          "9",
+          "9",
+          "0",
+          "6",
+          "3"
+         ]
+        ],
+        "b": [
+         [
+          "0",
+          "9",
+          "8",
+          "3",
+          "6",
+          "0",
+          "3"
+         ],
+         [
+          "8",
+          "0",
+          "6",
+          "8",
+          "6",
+          "6",
+          "0"
+         ],
+         [
+          "8",
+          "3",
+          "0",
+          "3",
+          "0",
+          "0",
+          "9"
+         ],
+         [
+          "9",
+          "6",
+          "3",
+          "8",
+          "8",
+          "8",
+          "3"
+         ],
+         [
+          "6",
+          "0",
+          "8",
+          "8",
+          "0",
+          "0",
+          "8"
+         ],
+         [
+          "8",
+          "0",
+          "6",
+          "9",
+          "0",
+          "3",
+          "6"
+         ],
+         [
+          "3",
+          "6",
+          "0",
+          "9",
+          "9",
+          "8",
+          "9"
+         ]
+        ],
+        "q": "mirror-count"
+       },
+       "options": [
+        "1",
+        "3",
+        "4",
+        "0"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Compare each square with the square in the mirrored position in the same row.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:diff:mirror-count",
+   "data": {
+    "kind": "diff",
+    "a": [
+     [
+      "3",
+      "0",
+      "6",
+      "3",
+      "8",
+      "9",
+      "0"
+     ],
+     [
+      "8",
+      "6",
+      "6",
+      "9",
+      "6",
+      "0",
+      "8"
+     ],
+     [
+      "9",
+      "9",
+      "0",
+      "3",
+      "0",
+      "3",
+      "8"
+     ],
+     [
+      "3",
+      "8",
+      "8",
+      "8",
+      "3",
+      "6",
+      "9"
+     ],
+     [
+      "8",
+      "0",
+      "0",
+      "8",
+      "8",
+      "0",
+      "6"
+     ],
+     [
+      "6",
+      "3",
+      "0",
+      "9",
+      "6",
+      "0",
+      "8"
+     ],
+     [
+      "9",
+      "8",
+      "9",
+      "9",
+      "0",
+      "6",
+      "3"
+     ]
+    ],
+    "b": [
+     [
+      "0",
+      "9",
+      "8",
+      "3",
+      "6",
+      "0",
+      "3"
+     ],
+     [
+      "8",
+      "0",
+      "6",
+      "8",
+      "6",
+      "6",
+      "0"
+     ],
+     [
+      "8",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "9"
+     ],
+     [
+      "9",
+      "6",
+      "3",
+      "8",
+      "8",
+      "8",
+      "3"
+     ],
+     [
+      "6",
+      "0",
+      "8",
+      "8",
+      "0",
+      "0",
+      "8"
+     ],
+     [
+      "8",
+      "0",
+      "6",
+      "9",
+      "0",
+      "3",
+      "6"
+     ],
+     [
+      "3",
+      "6",
+      "0",
+      "9",
+      "9",
+      "8",
+      "9"
+     ]
+    ],
+    "q": "mirror-count"
+   },
+   "options": [
+    "1",
+    "3",
+    "4",
+    "0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-flanker-count-L3-0",
+   "category": "attention",
+   "subtype": "arrows",
+   "difficulty": 3,
+   "question": "How many arrows point up? →→←←→↓↑ / ↑↓→↓↓↓↑ / ↑→←←←↑↓",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "So the answer is 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "flanker",
+        "rows": [
+         "→→←←→↓↑",
+         "↑↓→↓↓↓↑",
+         "↑→←←←↑↓"
+        ],
+        "q": {
+         "q": "count",
+         "arrow": "↑"
+        }
+       },
+       "options": [
+        "5",
+        "7",
+        "2",
+        "8"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Count one direction only, row by row.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:flanker:count",
+   "data": {
+    "kind": "flanker",
+    "rows": [
+     "→→←←→↓↑",
+     "↑↓→↓↓↓↑",
+     "↑→←←←↑↓"
+    ],
+    "q": {
+     "q": "count",
+     "arrow": "↑"
+    }
+   },
+   "options": [
+    "5",
+    "7",
+    "2",
+    "8"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-flanker-count-L4-0",
+   "category": "attention",
+   "subtype": "arrows",
+   "difficulty": 4,
+   "question": "How many arrows point down? →↓↓→→→↓ / ↓↓→←↓←→ / ↓→↓↑↑←↑ / →↓↓↓↑↓↑",
+   "correctAnswer": "12",
+   "explanation": [
+    {
+     "text": "So the answer is 12.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "flanker",
+        "rows": [
+         "→↓↓→→→↓",
+         "↓↓→←↓←→",
+         "↓→↓↑↑←↑",
+         "→↓↓↓↑↓↑"
+        ],
+        "q": {
+         "q": "count",
+         "arrow": "↓"
+        }
+       },
+       "options": [
+        "12",
+        "14",
+        "11",
+        "13"
+       ]
+      },
+      "expected": "12"
+     }
+    }
+   ],
+   "solvingMethod": "Count one direction only, row by row.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:flanker:count",
+   "data": {
+    "kind": "flanker",
+    "rows": [
+     "→↓↓→→→↓",
+     "↓↓→←↓←→",
+     "↓→↓↑↑←↑",
+     "→↓↓↓↑↓↑"
+    ],
+    "q": {
+     "q": "count",
+     "arrow": "↓"
+    }
+   },
+   "options": [
+    "12",
+    "14",
+    "11",
+    "13"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-flanker-count-L5-0",
+   "category": "attention",
+   "subtype": "arrows",
+   "difficulty": 5,
+   "question": "How many arrows point up? ↓↓↑↑←↓↑ / ↑←↓↓←↓← / ←→↓←↓→↑ / ↑↑↑→↑↓↓ / ↓↑↑↑←→↑",
+   "correctAnswer": "13",
+   "explanation": [
+    {
+     "text": "So the answer is 13.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "flanker",
+        "rows": [
+         "↓↓↑↑←↓↑",
+         "↑←↓↓←↓←",
+         "←→↓←↓→↑",
+         "↑↑↑→↑↓↓",
+         "↓↑↑↑←→↑"
+        ],
+        "q": {
+         "q": "count",
+         "arrow": "↑"
+        }
+       },
+       "options": [
+        "13",
+        "15",
+        "12",
+        "10"
+       ]
+      },
+      "expected": "13"
+     }
+    }
+   ],
+   "solvingMethod": "Count one direction only, row by row.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:flanker:count",
+   "data": {
+    "kind": "flanker",
+    "rows": [
+     "↓↓↑↑←↓↑",
+     "↑←↓↓←↓←",
+     "←→↓←↓→↑",
+     "↑↑↑→↑↓↓",
+     "↓↑↑↑←→↑"
+    ],
+    "q": {
+     "q": "count",
+     "arrow": "↑"
+    }
+   },
+   "options": [
+    "13",
+    "15",
+    "12",
+    "10"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-flanker-middle-L1-0",
+   "category": "attention",
+   "subtype": "arrows",
+   "difficulty": 1,
+   "question": "Which way does the middle arrow point? ↓↓←↓↓",
+   "correctAnswer": "left",
+   "explanation": [
+    {
+     "text": "So the answer is left.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "flanker",
+        "rows": [
+         "↓↓←↓↓"
+        ],
+        "q": {
+         "q": "middle"
+        }
+       },
+       "options": [
+        "right",
+        "left",
+        "down",
+        "up"
+       ]
+      },
+      "expected": "left"
+     }
+    }
+   ],
+   "solvingMethod": "Fix your eyes on the centre and ignore the arrows around it.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "attention:flanker:middle",
+   "data": {
+    "kind": "flanker",
+    "rows": [
+     "↓↓←↓↓"
+    ],
+    "q": {
+     "q": "middle"
+    }
+   },
+   "options": [
+    "right",
+    "left",
+    "down",
+    "up"
+   ],
+   "timeLimit": 30
+  },
+  {
+   "id": "attention-flanker-middle-L2-0",
+   "category": "attention",
+   "subtype": "arrows",
+   "difficulty": 2,
+   "question": "Which way does the middle arrow point? →→→↓→→→",
+   "correctAnswer": "down",
+   "explanation": [
+    {
+     "text": "So the answer is down.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "flanker",
+        "rows": [
+         "→→→↓→→→"
+        ],
+        "q": {
+         "q": "middle"
+        }
+       },
+       "options": [
+        "left",
+        "right",
+        "up",
+        "down"
+       ]
+      },
+      "expected": "down"
+     }
+    }
+   ],
+   "solvingMethod": "Fix your eyes on the centre and ignore the arrows around it.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:flanker:middle",
+   "data": {
+    "kind": "flanker",
+    "rows": [
+     "→→→↓→→→"
+    ],
+    "q": {
+     "q": "middle"
+    }
+   },
+   "options": [
+    "left",
+    "right",
+    "up",
+    "down"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-flanker-middle-L3-0",
+   "category": "attention",
+   "subtype": "arrows",
+   "difficulty": 3,
+   "question": "Which way does the middle arrow point? ↓↓↓→↑↓↓",
+   "correctAnswer": "right",
+   "explanation": [
+    {
+     "text": "So the answer is right.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "flanker",
+        "rows": [
+         "↓↓↓→↑↓↓"
+        ],
+        "q": {
+         "q": "middle"
+        }
+       },
+       "options": [
+        "left",
+        "down",
+        "up",
+        "right"
+       ]
+      },
+      "expected": "right"
+     }
+    }
+   ],
+   "solvingMethod": "Fix your eyes on the centre and ignore the arrows around it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:flanker:middle",
+   "data": {
+    "kind": "flanker",
+    "rows": [
+     "↓↓↓→↑↓↓"
+    ],
+    "q": {
+     "q": "middle"
+    }
+   },
+   "options": [
+    "left",
+    "down",
+    "up",
+    "right"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-match-exact-L1-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 1,
+   "question": "Which option is exactly the same as GFKGB?",
+   "correctAnswer": "GFKGB",
+   "explanation": [
+    {
+     "text": "So the answer is GFKGB.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "GFKGB",
+        "mode": "exact"
+       },
+       "options": [
+        "GFKBG",
+        "GFKGA",
+        "GFKGB",
+        "CFKGB"
+       ]
+      },
+      "expected": "GFKGB"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "attention:match:exact",
+   "data": {
+    "kind": "match",
+    "target": "GFKGB",
+    "mode": "exact"
+   },
+   "options": [
+    "GFKBG",
+    "GFKGA",
+    "GFKGB",
+    "CFKGB"
+   ],
+   "timeLimit": 30
+  },
+  {
+   "id": "attention-match-exact-L2-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 2,
+   "question": "Which option is exactly the same as A2FBFH?",
+   "correctAnswer": "A2FBFH",
+   "explanation": [
+    {
+     "text": "So the answer is A2FBFH.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "A2FBFH",
+        "mode": "exact"
+       },
+       "options": [
+        "A2FBFH",
+        "A2F5FH",
+        "A2FBF7",
+        "E2FBFH"
+       ]
+      },
+      "expected": "A2FBFH"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:match:exact",
+   "data": {
+    "kind": "match",
+    "target": "A2FBFH",
+    "mode": "exact"
+   },
+   "options": [
+    "A2FBFH",
+    "A2F5FH",
+    "A2FBF7",
+    "E2FBFH"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-match-exact-L3-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 3,
+   "question": "Which option is exactly the same as RRQ6P0O?",
+   "correctAnswer": "RRQ6P0O",
+   "explanation": [
+    {
+     "text": "So the answer is RRQ6P0O.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "RRQ6P0O",
+        "mode": "exact"
+       },
+       "options": [
+        "RRQ6P0O",
+        "RRQ60PO",
+        "RRQ6P6O",
+        "RRQ600O"
+       ]
+      },
+      "expected": "RRQ6P0O"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:match:exact",
+   "data": {
+    "kind": "match",
+    "target": "RRQ6P0O",
+    "mode": "exact"
+   },
+   "options": [
+    "RRQ6P0O",
+    "RRQ60PO",
+    "RRQ6P6O",
+    "RRQ600O"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-match-exact-L4-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 4,
+   "question": "Which option is exactly the same as K1KWIHlK?",
+   "correctAnswer": "K1KWIHlK",
+   "explanation": [
+    {
+     "text": "So the answer is K1KWIHlK.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "K1KWIHlK",
+        "mode": "exact"
+       },
+       "options": [
+        "KMKWIHlK",
+        "K1KWIIlK",
+        "KK1WIHlK",
+        "K1WKIHlK",
+        "K1KWIHlK"
+       ]
+      },
+      "expected": "K1KWIHlK"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:match:exact",
+   "data": {
+    "kind": "match",
+    "target": "K1KWIHlK",
+    "mode": "exact"
+   },
+   "options": [
+    "KMKWIHlK",
+    "K1KWIIlK",
+    "KK1WIHlK",
+    "K1WKIHlK",
+    "K1KWIHlK"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-match-exact-L5-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 5,
+   "question": "Which option is exactly the same as DSOBBCBCC?",
+   "correctAnswer": "DSOBBCBCC",
+   "explanation": [
+    {
+     "text": "So the answer is DSOBBCBCC.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "DSOBBCBCC",
+        "mode": "exact"
+       },
+       "options": [
+        "DSOBBCBCS",
+        "DSOBBCBCC",
+        "DSOBCBBCC",
+        "DSGBBCBCC",
+        "DSO5BCBCC"
+       ]
+      },
+      "expected": "DSOBBCBCC"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:match:exact",
+   "data": {
+    "kind": "match",
+    "target": "DSOBBCBCC",
+    "mode": "exact"
+   },
+   "options": [
+    "DSOBBCBCS",
+    "DSOBBCBCC",
+    "DSOBCBBCC",
+    "DSGBBCBCC",
+    "DSO5BCBCC"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-match-reverse-L3-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 3,
+   "question": "Which option is 0BBQOP8 written backwards?",
+   "correctAnswer": "8POQBB0",
+   "explanation": [
+    {
+     "text": "So the answer is 8POQBB0.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "0BBQOP8",
+        "mode": "reverse"
+       },
+       "options": [
+        "8POBQB0",
+        "8POQOB0",
+        "8POQBB0",
+        "80OQBB0"
+       ]
+      },
+      "expected": "8POQBB0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:match:reverse",
+   "data": {
+    "kind": "match",
+    "target": "0BBQOP8",
+    "mode": "reverse"
+   },
+   "options": [
+    "8POBQB0",
+    "8POQOB0",
+    "8POQBB0",
+    "80OQBB0"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-match-reverse-L4-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 4,
+   "question": "Which option is HWIMlVWH written backwards?",
+   "correctAnswer": "HWVlMIWH",
+   "explanation": [
+    {
+     "text": "So the answer is HWVlMIWH.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "HWIMlVWH",
+        "mode": "reverse"
+       },
+       "options": [
+        "HWVlIMWH",
+        "HWIMlVWH",
+        "H1VlMIWH",
+        "HWVlMIWH",
+        "KWVlMIWH"
+       ]
+      },
+      "expected": "HWVlMIWH"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:match:reverse",
+   "data": {
+    "kind": "match",
+    "target": "HWIMlVWH",
+    "mode": "reverse"
+   },
+   "options": [
+    "HWVlIMWH",
+    "HWIMlVWH",
+    "H1VlMIWH",
+    "HWVlMIWH",
+    "KWVlMIWH"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-match-reverse-L5-0",
+   "category": "attention",
+   "subtype": "string-match",
+   "difficulty": 5,
+   "question": "Which option is QC5O5OODC written backwards?",
+   "correctAnswer": "CDOO5O5CQ",
+   "explanation": [
+    {
+     "text": "So the answer is CDOO5O5CQ.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "match",
+        "target": "QC5O5OODC",
+        "mode": "reverse"
+       },
+       "options": [
+        "QDOO5O5CQ",
+        "QC5O5OODC",
+        "CGOO5O5CQ",
+        "CDOO5G5CQ",
+        "CDOO5O5CQ"
+       ]
+      },
+      "expected": "CDOO5O5CQ"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one character at a time from the left; reject an option at its first mismatch.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:match:reverse",
+   "data": {
+    "kind": "match",
+    "target": "QC5O5OODC",
+    "mode": "reverse"
+   },
+   "options": [
+    "QDOO5O5CQ",
+    "QC5O5OODC",
+    "CGOO5O5CQ",
+    "CDOO5G5CQ",
+    "CDOO5O5CQ"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-row-between-L2-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 2,
+   "question": "There are exactly two ★ in this row. How many ● lie between them? ★ ◆ ◆ ▲ ◆ ■ ▲ ◆ ▲ ■ ■ ▲ ▲ ▲ ▲ ★",
+   "correctAnswer": "0",
+   "explanation": [
+    {
+     "text": "So the answer is 0.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "★",
+         "◆",
+         "◆",
+         "▲",
+         "◆",
+         "■",
+         "▲",
+         "◆",
+         "▲",
+         "■",
+         "■",
+         "▲",
+         "▲",
+         "▲",
+         "▲",
+         "★"
+        ],
+        "q": {
+         "q": "between",
+         "target": "●",
+         "bound": "★"
+        }
+       },
+       "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+       ]
+      },
+      "expected": "0"
+     }
+    }
+   ],
+   "solvingMethod": "Find both boundary symbols first, then count only inside them.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:row:between",
+   "data": {
+    "kind": "row",
+    "row": [
+     "★",
+     "◆",
+     "◆",
+     "▲",
+     "◆",
+     "■",
+     "▲",
+     "◆",
+     "▲",
+     "■",
+     "■",
+     "▲",
+     "▲",
+     "▲",
+     "▲",
+     "★"
+    ],
+    "q": {
+     "q": "between",
+     "target": "●",
+     "bound": "★"
+    }
+   },
+   "options": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-row-between-L3-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 3,
+   "question": "There are exactly two ◐ in this row. How many ◑ lie between them? ◒ ● ◓ ◐ ◓ ◒ ◓ ◒ ◒ ◓ ◑ ◓ ● ◑ ◐ ◓ ◒ ◑ ◒",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "So the answer is 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "◒",
+         "●",
+         "◓",
+         "◐",
+         "◓",
+         "◒",
+         "◓",
+         "◒",
+         "◒",
+         "◓",
+         "◑",
+         "◓",
+         "●",
+         "◑",
+         "◐",
+         "◓",
+         "◒",
+         "◑",
+         "◒"
+        ],
+        "q": {
+         "q": "between",
+         "target": "◑",
+         "bound": "◐"
+        }
+       },
+       "options": [
+        "5",
+        "3",
+        "1",
+        "2"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "Find both boundary symbols first, then count only inside them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:row:between",
+   "data": {
+    "kind": "row",
+    "row": [
+     "◒",
+     "●",
+     "◓",
+     "◐",
+     "◓",
+     "◒",
+     "◓",
+     "◒",
+     "◒",
+     "◓",
+     "◑",
+     "◓",
+     "●",
+     "◑",
+     "◐",
+     "◓",
+     "◒",
+     "◑",
+     "◒"
+    ],
+    "q": {
+     "q": "between",
+     "target": "◑",
+     "bound": "◐"
+    }
+   },
+   "options": [
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-row-between-L4-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 4,
+   "question": "There are exactly two b in this row. How many o lie between them? o b d q o q o o q d o o o p d d d q d b q o",
+   "correctAnswer": "6",
+   "explanation": [
+    {
+     "text": "So the answer is 6.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "o",
+         "b",
+         "d",
+         "q",
+         "o",
+         "q",
+         "o",
+         "o",
+         "q",
+         "d",
+         "o",
+         "o",
+         "o",
+         "p",
+         "d",
+         "d",
+         "d",
+         "q",
+         "d",
+         "b",
+         "q",
+         "o"
+        ],
+        "q": {
+         "q": "between",
+         "target": "o",
+         "bound": "b"
+        }
+       },
+       "options": [
+        "9",
+        "3",
+        "8",
+        "6"
+       ]
+      },
+      "expected": "6"
+     }
+    }
+   ],
+   "solvingMethod": "Find both boundary symbols first, then count only inside them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:row:between",
+   "data": {
+    "kind": "row",
+    "row": [
+     "o",
+     "b",
+     "d",
+     "q",
+     "o",
+     "q",
+     "o",
+     "o",
+     "q",
+     "d",
+     "o",
+     "o",
+     "o",
+     "p",
+     "d",
+     "d",
+     "d",
+     "q",
+     "d",
+     "b",
+     "q",
+     "o"
+    ],
+    "q": {
+     "q": "between",
+     "target": "o",
+     "bound": "b"
+    }
+   },
+   "options": [
+    "9",
+    "3",
+    "8",
+    "6"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-row-between-L5-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 5,
+   "question": "There are exactly two q in this row. How many d lie between them? b b o p b o o p q p d d d b o d o p b q o b d o o",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "b",
+         "b",
+         "o",
+         "p",
+         "b",
+         "o",
+         "o",
+         "p",
+         "q",
+         "p",
+         "d",
+         "d",
+         "d",
+         "b",
+         "o",
+         "d",
+         "o",
+         "p",
+         "b",
+         "q",
+         "o",
+         "b",
+         "d",
+         "o",
+         "o"
+        ],
+        "q": {
+         "q": "between",
+         "target": "d",
+         "bound": "q"
+        }
+       },
+       "options": [
+        "4",
+        "6",
+        "7",
+        "3"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Find both boundary symbols first, then count only inside them.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:row:between",
+   "data": {
+    "kind": "row",
+    "row": [
+     "b",
+     "b",
+     "o",
+     "p",
+     "b",
+     "o",
+     "o",
+     "p",
+     "q",
+     "p",
+     "d",
+     "d",
+     "d",
+     "b",
+     "o",
+     "d",
+     "o",
+     "p",
+     "b",
+     "q",
+     "o",
+     "b",
+     "d",
+     "o",
+     "o"
+    ],
+    "q": {
+     "q": "between",
+     "target": "d",
+     "bound": "q"
+    }
+   },
+   "options": [
+    "4",
+    "6",
+    "7",
+    "3"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-row-sequence-L2-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 2,
+   "question": "How many times is ★ immediately followed by ●? ◆ ■ ◆ ■ ◆ ★ ● ★ ★ ◆ ● ★ ■ ▲ ■ ▲",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "So the answer is 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "◆",
+         "■",
+         "◆",
+         "■",
+         "◆",
+         "★",
+         "●",
+         "★",
+         "★",
+         "◆",
+         "●",
+         "★",
+         "■",
+         "▲",
+         "■",
+         "▲"
+        ],
+        "q": {
+         "q": "sequence",
+         "first": "★",
+         "second": "●"
+        }
+       },
+       "options": [
+        "0",
+        "1",
+        "3",
+        "4"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Stop at every first symbol and check only its right-hand neighbour.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:row:sequence",
+   "data": {
+    "kind": "row",
+    "row": [
+     "◆",
+     "■",
+     "◆",
+     "■",
+     "◆",
+     "★",
+     "●",
+     "★",
+     "★",
+     "◆",
+     "●",
+     "★",
+     "■",
+     "▲",
+     "■",
+     "▲"
+    ],
+    "q": {
+     "q": "sequence",
+     "first": "★",
+     "second": "●"
+    }
+   },
+   "options": [
+    "0",
+    "1",
+    "3",
+    "4"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-row-sequence-L3-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 3,
+   "question": "How many times is ● immediately followed by ◒? ◓ ◒ ◒ ◒ ◒ ◒ ● ● ◒ ◐ ◐ ◓ ◑ ◑ ◓ ◑ ◑ ◒ ◓",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "So the answer is 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "◓",
+         "◒",
+         "◒",
+         "◒",
+         "◒",
+         "◒",
+         "●",
+         "●",
+         "◒",
+         "◐",
+         "◐",
+         "◓",
+         "◑",
+         "◑",
+         "◓",
+         "◑",
+         "◑",
+         "◒",
+         "◓"
+        ],
+        "q": {
+         "q": "sequence",
+         "first": "●",
+         "second": "◒"
+        }
+       },
+       "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Stop at every first symbol and check only its right-hand neighbour.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:row:sequence",
+   "data": {
+    "kind": "row",
+    "row": [
+     "◓",
+     "◒",
+     "◒",
+     "◒",
+     "◒",
+     "◒",
+     "●",
+     "●",
+     "◒",
+     "◐",
+     "◐",
+     "◓",
+     "◑",
+     "◑",
+     "◓",
+     "◑",
+     "◑",
+     "◒",
+     "◓"
+    ],
+    "q": {
+     "q": "sequence",
+     "first": "●",
+     "second": "◒"
+    }
+   },
+   "options": [
+    "0",
+    "3",
+    "2",
+    "1"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-row-sequence-L4-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 4,
+   "question": "How many times is b immediately followed by q? d o p d b d b o q o d o o p o d d b q b p p",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "So the answer is 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "d",
+         "o",
+         "p",
+         "d",
+         "b",
+         "d",
+         "b",
+         "o",
+         "q",
+         "o",
+         "d",
+         "o",
+         "o",
+         "p",
+         "o",
+         "d",
+         "d",
+         "b",
+         "q",
+         "b",
+         "p",
+         "p"
+        ],
+        "q": {
+         "q": "sequence",
+         "first": "b",
+         "second": "q"
+        }
+       },
+       "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Stop at every first symbol and check only its right-hand neighbour.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:row:sequence",
+   "data": {
+    "kind": "row",
+    "row": [
+     "d",
+     "o",
+     "p",
+     "d",
+     "b",
+     "d",
+     "b",
+     "o",
+     "q",
+     "o",
+     "d",
+     "o",
+     "o",
+     "p",
+     "o",
+     "d",
+     "d",
+     "b",
+     "q",
+     "b",
+     "p",
+     "p"
+    ],
+    "q": {
+     "q": "sequence",
+     "first": "b",
+     "second": "q"
+    }
+   },
+   "options": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-row-sequence-L5-0",
+   "category": "attention",
+   "subtype": "symbol-row",
+   "difficulty": 5,
+   "question": "How many times is b immediately followed by p? p d q b d p b p q q b p o o p q b p b d q b o o o",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "row",
+        "row": [
+         "p",
+         "d",
+         "q",
+         "b",
+         "d",
+         "p",
+         "b",
+         "p",
+         "q",
+         "q",
+         "b",
+         "p",
+         "o",
+         "o",
+         "p",
+         "q",
+         "b",
+         "p",
+         "b",
+         "d",
+         "q",
+         "b",
+         "o",
+         "o",
+         "o"
+        ],
+        "q": {
+         "q": "sequence",
+         "first": "b",
+         "second": "p"
+        }
+       },
+       "options": [
+        "1",
+        "0",
+        "3",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Stop at every first symbol and check only its right-hand neighbour.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:row:sequence",
+   "data": {
+    "kind": "row",
+    "row": [
+     "p",
+     "d",
+     "q",
+     "b",
+     "d",
+     "p",
+     "b",
+     "p",
+     "q",
+     "q",
+     "b",
+     "p",
+     "o",
+     "o",
+     "p",
+     "q",
+     "b",
+     "p",
+     "b",
+     "d",
+     "q",
+     "b",
+     "o",
+     "o",
+     "o"
+    ],
+    "q": {
+     "q": "sequence",
+     "first": "b",
+     "second": "p"
+    }
+   },
+   "options": [
+    "1",
+    "0",
+    "3",
+    "5"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-scan-duplicate-L2-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 2,
+   "question": "The grid holds every number from 1 to 24, and one of them twice. Which number appears twice?",
+   "correctAnswer": "11",
+   "explanation": [
+    {
+     "text": "So the answer is 11.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "11",
+          "8",
+          "5",
+          "15",
+          "22"
+         ],
+         [
+          "10",
+          "17",
+          "18",
+          "21",
+          "1"
+         ],
+         [
+          "16",
+          "12",
+          "9",
+          "4",
+          "11"
+         ],
+         [
+          "23",
+          "7",
+          "24",
+          "14",
+          "3"
+         ],
+         [
+          "2",
+          "6",
+          "13",
+          "20",
+          "19"
+         ]
+        ],
+        "q": "duplicate"
+       },
+       "options": [
+        "11",
+        "12",
+        "8",
+        "13"
+       ]
+      },
+      "expected": "11"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:scan:duplicate",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "11",
+      "8",
+      "5",
+      "15",
+      "22"
+     ],
+     [
+      "10",
+      "17",
+      "18",
+      "21",
+      "1"
+     ],
+     [
+      "16",
+      "12",
+      "9",
+      "4",
+      "11"
+     ],
+     [
+      "23",
+      "7",
+      "24",
+      "14",
+      "3"
+     ],
+     [
+      "2",
+      "6",
+      "13",
+      "20",
+      "19"
+     ]
+    ],
+    "q": "duplicate"
+   },
+   "options": [
+    "11",
+    "12",
+    "8",
+    "13"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-scan-duplicate-L3-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 3,
+   "question": "The grid holds every number from 1 to 24, and one of them twice. Which number appears twice?",
+   "correctAnswer": "24",
+   "explanation": [
+    {
+     "text": "So the answer is 24.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "20",
+          "23",
+          "18",
+          "1",
+          "15"
+         ],
+         [
+          "2",
+          "8",
+          "7",
+          "10",
+          "6"
+         ],
+         [
+          "24",
+          "5",
+          "24",
+          "17",
+          "12"
+         ],
+         [
+          "21",
+          "14",
+          "9",
+          "16",
+          "4"
+         ],
+         [
+          "3",
+          "19",
+          "22",
+          "13",
+          "11"
+         ]
+        ],
+        "q": "duplicate"
+       },
+       "options": [
+        "22",
+        "27",
+        "21",
+        "24"
+       ]
+      },
+      "expected": "24"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:scan:duplicate",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "20",
+      "23",
+      "18",
+      "1",
+      "15"
+     ],
+     [
+      "2",
+      "8",
+      "7",
+      "10",
+      "6"
+     ],
+     [
+      "24",
+      "5",
+      "24",
+      "17",
+      "12"
+     ],
+     [
+      "21",
+      "14",
+      "9",
+      "16",
+      "4"
+     ],
+     [
+      "3",
+      "19",
+      "22",
+      "13",
+      "11"
+     ]
+    ],
+    "q": "duplicate"
+   },
+   "options": [
+    "22",
+    "27",
+    "21",
+    "24"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-scan-duplicate-L4-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 4,
+   "question": "The grid holds every number from 1 to 35, and one of them twice. Which number appears twice?",
+   "correctAnswer": "29",
+   "explanation": [
+    {
+     "text": "So the answer is 29.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "29",
+          "27",
+          "9",
+          "33",
+          "28",
+          "10"
+         ],
+         [
+          "8",
+          "14",
+          "17",
+          "29",
+          "22",
+          "19"
+         ],
+         [
+          "7",
+          "31",
+          "26",
+          "12",
+          "34",
+          "32"
+         ],
+         [
+          "3",
+          "30",
+          "35",
+          "4",
+          "24",
+          "15"
+         ],
+         [
+          "5",
+          "13",
+          "11",
+          "25",
+          "21",
+          "2"
+         ],
+         [
+          "6",
+          "16",
+          "23",
+          "20",
+          "18",
+          "1"
+         ]
+        ],
+        "q": "duplicate"
+       },
+       "options": [
+        "28",
+        "29",
+        "31",
+        "32"
+       ]
+      },
+      "expected": "29"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:scan:duplicate",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "29",
+      "27",
+      "9",
+      "33",
+      "28",
+      "10"
+     ],
+     [
+      "8",
+      "14",
+      "17",
+      "29",
+      "22",
+      "19"
+     ],
+     [
+      "7",
+      "31",
+      "26",
+      "12",
+      "34",
+      "32"
+     ],
+     [
+      "3",
+      "30",
+      "35",
+      "4",
+      "24",
+      "15"
+     ],
+     [
+      "5",
+      "13",
+      "11",
+      "25",
+      "21",
+      "2"
+     ],
+     [
+      "6",
+      "16",
+      "23",
+      "20",
+      "18",
+      "1"
+     ]
+    ],
+    "q": "duplicate"
+   },
+   "options": [
+    "28",
+    "29",
+    "31",
+    "32"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-scan-duplicate-L5-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 5,
+   "question": "The grid holds every number from 1 to 48, and one of them twice. Which number appears twice?",
+   "correctAnswer": "14",
+   "explanation": [
+    {
+     "text": "So the answer is 14.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "31",
+          "17",
+          "13",
+          "15",
+          "28",
+          "43",
+          "35"
+         ],
+         [
+          "41",
+          "8",
+          "6",
+          "29",
+          "39",
+          "7",
+          "37"
+         ],
+         [
+          "16",
+          "38",
+          "14",
+          "12",
+          "4",
+          "47",
+          "20"
+         ],
+         [
+          "36",
+          "24",
+          "19",
+          "23",
+          "3",
+          "45",
+          "21"
+         ],
+         [
+          "26",
+          "22",
+          "46",
+          "5",
+          "27",
+          "9",
+          "34"
+         ],
+         [
+          "11",
+          "18",
+          "10",
+          "30",
+          "1",
+          "32",
+          "42"
+         ],
+         [
+          "48",
+          "2",
+          "33",
+          "44",
+          "25",
+          "40",
+          "14"
+         ]
+        ],
+        "q": "duplicate"
+       },
+       "options": [
+        "12",
+        "15",
+        "11",
+        "14"
+       ]
+      },
+      "expected": "14"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:scan:duplicate",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "31",
+      "17",
+      "13",
+      "15",
+      "28",
+      "43",
+      "35"
+     ],
+     [
+      "41",
+      "8",
+      "6",
+      "29",
+      "39",
+      "7",
+      "37"
+     ],
+     [
+      "16",
+      "38",
+      "14",
+      "12",
+      "4",
+      "47",
+      "20"
+     ],
+     [
+      "36",
+      "24",
+      "19",
+      "23",
+      "3",
+      "45",
+      "21"
+     ],
+     [
+      "26",
+      "22",
+      "46",
+      "5",
+      "27",
+      "9",
+      "34"
+     ],
+     [
+      "11",
+      "18",
+      "10",
+      "30",
+      "1",
+      "32",
+      "42"
+     ],
+     [
+      "48",
+      "2",
+      "33",
+      "44",
+      "25",
+      "40",
+      "14"
+     ]
+    ],
+    "q": "duplicate"
+   },
+   "options": [
+    "12",
+    "15",
+    "11",
+    "14"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-scan-missing-L2-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 2,
+   "question": "The grid holds every number from 1 to 26 except one. Which number is missing?",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "So the answer is 15.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "14",
+          "5",
+          "1",
+          "22",
+          "19"
+         ],
+         [
+          "20",
+          "10",
+          "18",
+          "2",
+          "12"
+         ],
+         [
+          "21",
+          "24",
+          "9",
+          "13",
+          "11"
+         ],
+         [
+          "4",
+          "7",
+          "16",
+          "23",
+          "26"
+         ],
+         [
+          "8",
+          "17",
+          "25",
+          "6",
+          "3"
+         ]
+        ],
+        "q": "missing"
+       },
+       "options": [
+        "14",
+        "15",
+        "13",
+        "16"
+       ]
+      },
+      "expected": "15"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:scan:missing",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "14",
+      "5",
+      "1",
+      "22",
+      "19"
+     ],
+     [
+      "20",
+      "10",
+      "18",
+      "2",
+      "12"
+     ],
+     [
+      "21",
+      "24",
+      "9",
+      "13",
+      "11"
+     ],
+     [
+      "4",
+      "7",
+      "16",
+      "23",
+      "26"
+     ],
+     [
+      "8",
+      "17",
+      "25",
+      "6",
+      "3"
+     ]
+    ],
+    "q": "missing"
+   },
+   "options": [
+    "14",
+    "15",
+    "13",
+    "16"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-scan-missing-L3-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 3,
+   "question": "The grid holds every number from 1 to 26 except one. Which number is missing?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "26",
+          "6",
+          "15",
+          "21",
+          "24"
+         ],
+         [
+          "25",
+          "5",
+          "11",
+          "19",
+          "18"
+         ],
+         [
+          "1",
+          "8",
+          "17",
+          "22",
+          "10"
+         ],
+         [
+          "23",
+          "13",
+          "14",
+          "12",
+          "7"
+         ],
+         [
+          "20",
+          "2",
+          "16",
+          "4",
+          "9"
+         ]
+        ],
+        "q": "missing"
+       },
+       "options": [
+        "3",
+        "1",
+        "2",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:scan:missing",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "26",
+      "6",
+      "15",
+      "21",
+      "24"
+     ],
+     [
+      "25",
+      "5",
+      "11",
+      "19",
+      "18"
+     ],
+     [
+      "1",
+      "8",
+      "17",
+      "22",
+      "10"
+     ],
+     [
+      "23",
+      "13",
+      "14",
+      "12",
+      "7"
+     ],
+     [
+      "20",
+      "2",
+      "16",
+      "4",
+      "9"
+     ]
+    ],
+    "q": "missing"
+   },
+   "options": [
+    "3",
+    "1",
+    "2",
+    "5"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-scan-missing-L4-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 4,
+   "question": "The grid holds every number from 1 to 37 except one. Which number is missing?",
+   "correctAnswer": "10",
+   "explanation": [
+    {
+     "text": "So the answer is 10.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "16",
+          "11",
+          "24",
+          "34",
+          "25",
+          "21"
+         ],
+         [
+          "4",
+          "30",
+          "1",
+          "19",
+          "8",
+          "5"
+         ],
+         [
+          "15",
+          "9",
+          "14",
+          "20",
+          "33",
+          "7"
+         ],
+         [
+          "28",
+          "22",
+          "23",
+          "32",
+          "36",
+          "17"
+         ],
+         [
+          "12",
+          "31",
+          "13",
+          "6",
+          "2",
+          "18"
+         ],
+         [
+          "27",
+          "26",
+          "35",
+          "29",
+          "3",
+          "37"
+         ]
+        ],
+        "q": "missing"
+       },
+       "options": [
+        "12",
+        "13",
+        "10",
+        "7"
+       ]
+      },
+      "expected": "10"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:scan:missing",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "16",
+      "11",
+      "24",
+      "34",
+      "25",
+      "21"
+     ],
+     [
+      "4",
+      "30",
+      "1",
+      "19",
+      "8",
+      "5"
+     ],
+     [
+      "15",
+      "9",
+      "14",
+      "20",
+      "33",
+      "7"
+     ],
+     [
+      "28",
+      "22",
+      "23",
+      "32",
+      "36",
+      "17"
+     ],
+     [
+      "12",
+      "31",
+      "13",
+      "6",
+      "2",
+      "18"
+     ],
+     [
+      "27",
+      "26",
+      "35",
+      "29",
+      "3",
+      "37"
+     ]
+    ],
+    "q": "missing"
+   },
+   "options": [
+    "12",
+    "13",
+    "10",
+    "7"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-scan-missing-L5-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 5,
+   "question": "The grid holds every number from 1 to 50 except one. Which number is missing?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "So the answer is 27.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "1",
+          "40",
+          "50",
+          "49",
+          "31",
+          "7",
+          "32"
+         ],
+         [
+          "48",
+          "5",
+          "19",
+          "44",
+          "14",
+          "39",
+          "8"
+         ],
+         [
+          "33",
+          "35",
+          "43",
+          "29",
+          "9",
+          "41",
+          "12"
+         ],
+         [
+          "30",
+          "37",
+          "10",
+          "45",
+          "22",
+          "4",
+          "28"
+         ],
+         [
+          "38",
+          "20",
+          "42",
+          "25",
+          "17",
+          "23",
+          "21"
+         ],
+         [
+          "34",
+          "13",
+          "47",
+          "16",
+          "18",
+          "11",
+          "2"
+         ],
+         [
+          "26",
+          "36",
+          "6",
+          "15",
+          "46",
+          "3",
+          "24"
+         ]
+        ],
+        "q": "missing"
+       },
+       "options": [
+        "27",
+        "28",
+        "29",
+        "26"
+       ]
+      },
+      "expected": "27"
+     }
+    }
+   ],
+   "solvingMethod": "Search for the numbers in order (1, 2, 3, …) rather than reading the grid at random.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:scan:missing",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "1",
+      "40",
+      "50",
+      "49",
+      "31",
+      "7",
+      "32"
+     ],
+     [
+      "48",
+      "5",
+      "19",
+      "44",
+      "14",
+      "39",
+      "8"
+     ],
+     [
+      "33",
+      "35",
+      "43",
+      "29",
+      "9",
+      "41",
+      "12"
+     ],
+     [
+      "30",
+      "37",
+      "10",
+      "45",
+      "22",
+      "4",
+      "28"
+     ],
+     [
+      "38",
+      "20",
+      "42",
+      "25",
+      "17",
+      "23",
+      "21"
+     ],
+     [
+      "34",
+      "13",
+      "47",
+      "16",
+      "18",
+      "11",
+      "2"
+     ],
+     [
+      "26",
+      "36",
+      "6",
+      "15",
+      "46",
+      "3",
+      "24"
+     ]
+    ],
+    "q": "missing"
+   },
+   "options": [
+    "27",
+    "28",
+    "29",
+    "26"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-scan-odd-one-L1-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 1,
+   "question": "Every symbol is the same except one. Where is it?",
+   "correctAnswer": "row 4, column 1",
+   "explanation": [
+    {
+     "text": "So the answer is row 4, column 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "■",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "■",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "■",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "★",
+          "■",
+          "■",
+          "■"
+         ]
+        ],
+        "q": "odd-one"
+       },
+       "options": [
+        "row 2, column 2",
+        "row 4, column 1",
+        "row 2, column 4",
+        "row 2, column 3"
+       ]
+      },
+      "expected": "row 4, column 1"
+     }
+    }
+   ],
+   "solvingMethod": "Sweep the grid in rows; a different shape stands out more when you do not fixate.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "attention:scan:odd-one",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "■",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "■",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "■",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "★",
+      "■",
+      "■",
+      "■"
+     ]
+    ],
+    "q": "odd-one"
+   },
+   "options": [
+    "row 2, column 2",
+    "row 4, column 1",
+    "row 2, column 4",
+    "row 2, column 3"
+   ],
+   "timeLimit": 30
+  },
+  {
+   "id": "attention-scan-odd-one-L2-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 2,
+   "question": "Every symbol is the same except one. Where is it?",
+   "correctAnswer": "row 2, column 2",
+   "explanation": [
+    {
+     "text": "So the answer is row 2, column 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "■",
+          "■",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "■",
+          "★",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "■",
+          "■",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "■",
+          "■",
+          "■",
+          "■",
+          "■"
+         ],
+         [
+          "■",
+          "■",
+          "■",
+          "■",
+          "■"
+         ]
+        ],
+        "q": "odd-one"
+       },
+       "options": [
+        "row 5, column 2",
+        "row 3, column 5",
+        "row 2, column 2",
+        "row 1, column 2"
+       ]
+      },
+      "expected": "row 2, column 2"
+     }
+    }
+   ],
+   "solvingMethod": "Sweep the grid in rows; a different shape stands out more when you do not fixate.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:scan:odd-one",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "■",
+      "■",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "■",
+      "★",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "■",
+      "■",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "■",
+      "■",
+      "■",
+      "■",
+      "■"
+     ],
+     [
+      "■",
+      "■",
+      "■",
+      "■",
+      "■"
+     ]
+    ],
+    "q": "odd-one"
+   },
+   "options": [
+    "row 5, column 2",
+    "row 3, column 5",
+    "row 2, column 2",
+    "row 1, column 2"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-scan-odd-one-L3-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 3,
+   "question": "Every symbol is the same except one. Where is it?",
+   "correctAnswer": "row 5, column 2",
+   "explanation": [
+    {
+     "text": "So the answer is row 5, column 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "◐",
+          "◐",
+          "◐",
+          "◐",
+          "◐"
+         ],
+         [
+          "◐",
+          "◐",
+          "◐",
+          "◐",
+          "◐"
+         ],
+         [
+          "◐",
+          "◐",
+          "◐",
+          "◐",
+          "◐"
+         ],
+         [
+          "◐",
+          "◐",
+          "◐",
+          "◐",
+          "◐"
+         ],
+         [
+          "◐",
+          "◓",
+          "◐",
+          "◐",
+          "◐"
+         ]
+        ],
+        "q": "odd-one"
+       },
+       "options": [
+        "row 5, column 4",
+        "row 5, column 2",
+        "row 1, column 1",
+        "row 4, column 3"
+       ]
+      },
+      "expected": "row 5, column 2"
+     }
+    }
+   ],
+   "solvingMethod": "Sweep the grid in rows; a different shape stands out more when you do not fixate.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:scan:odd-one",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "◐",
+      "◐",
+      "◐",
+      "◐",
+      "◐"
+     ],
+     [
+      "◐",
+      "◐",
+      "◐",
+      "◐",
+      "◐"
+     ],
+     [
+      "◐",
+      "◐",
+      "◐",
+      "◐",
+      "◐"
+     ],
+     [
+      "◐",
+      "◐",
+      "◐",
+      "◐",
+      "◐"
+     ],
+     [
+      "◐",
+      "◓",
+      "◐",
+      "◐",
+      "◐"
+     ]
+    ],
+    "q": "odd-one"
+   },
+   "options": [
+    "row 5, column 4",
+    "row 5, column 2",
+    "row 1, column 1",
+    "row 4, column 3"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-scan-odd-one-L4-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 4,
+   "question": "Every symbol is the same except one. Where is it?",
+   "correctAnswer": "row 2, column 5",
+   "explanation": [
+    {
+     "text": "So the answer is row 2, column 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "b",
+          "b"
+         ],
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "o",
+          "b"
+         ],
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "b",
+          "b"
+         ],
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "b",
+          "b"
+         ],
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "b",
+          "b"
+         ],
+         [
+          "b",
+          "b",
+          "b",
+          "b",
+          "b",
+          "b"
+         ]
+        ],
+        "q": "odd-one"
+       },
+       "options": [
+        "row 1, column 4",
+        "row 4, column 3",
+        "row 2, column 5",
+        "row 2, column 6"
+       ]
+      },
+      "expected": "row 2, column 5"
+     }
+    }
+   ],
+   "solvingMethod": "Sweep the grid in rows; a different shape stands out more when you do not fixate.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:scan:odd-one",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+     ],
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "o",
+      "b"
+     ],
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+     ],
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+     ],
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+     ],
+     [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+     ]
+    ],
+    "q": "odd-one"
+   },
+   "options": [
+    "row 1, column 4",
+    "row 4, column 3",
+    "row 2, column 5",
+    "row 2, column 6"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-scan-odd-one-L5-0",
+   "category": "attention",
+   "subtype": "visual-scan",
+   "difficulty": 5,
+   "question": "Every symbol is the same except one. Where is it?",
+   "correctAnswer": "row 6, column 4",
+   "explanation": [
+    {
+     "text": "So the answer is row 6, column 4.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "scan",
+        "grid": [
+         [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "9",
+          "9",
+          "9",
+          "0",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9"
+         ]
+        ],
+        "q": "odd-one"
+       },
+       "options": [
+        "row 6, column 2",
+        "row 6, column 4",
+        "row 1, column 7",
+        "row 6, column 7"
+       ]
+      },
+      "expected": "row 6, column 4"
+     }
+    }
+   ],
+   "solvingMethod": "Sweep the grid in rows; a different shape stands out more when you do not fixate.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:scan:odd-one",
+   "data": {
+    "kind": "scan",
+    "grid": [
+     [
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9"
+     ],
+     [
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9"
+     ],
+     [
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9"
+     ],
+     [
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9"
+     ],
+     [
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9"
+     ],
+     [
+      "9",
+      "9",
+      "9",
+      "0",
+      "9",
+      "9",
+      "9"
+     ],
+     [
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9",
+      "9"
+     ]
+    ],
+    "q": "odd-one"
+   },
+   "options": [
+    "row 6, column 2",
+    "row 6, column 4",
+    "row 1, column 7",
+    "row 6, column 7"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-stroop-congruent-L2-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 2,
+   "question": "Each colour word is printed in an ink colour. How many words are printed in the colour they name?",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "So the answer is 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "green",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "blue",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "yellow",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "yellow"
+         }
+        ],
+        "q": {
+         "q": "congruent"
+        }
+       },
+       "options": [
+        "5",
+        "1",
+        "3",
+        "2"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "For each word, ignore its meaning first and name the ink; then compare.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:congruent",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "green",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "blue",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "yellow",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "yellow"
+     }
+    ],
+    "q": {
+     "q": "congruent"
+    }
+   },
+   "options": [
+    "5",
+    "1",
+    "3",
+    "2"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-stroop-congruent-L3-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 3,
+   "question": "Each colour word is printed in an ink colour. How many words are printed in the colour they name?",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "So the answer is 2.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "blue",
+          "ink": "red"
+         },
+         {
+          "word": "blue",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "red",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "yellow"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "green"
+         }
+        ],
+        "q": {
+         "q": "congruent"
+        }
+       },
+       "options": [
+        "2",
+        "1",
+        "4",
+        "0"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "For each word, ignore its meaning first and name the ink; then compare.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:congruent",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "blue",
+      "ink": "red"
+     },
+     {
+      "word": "blue",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "red",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "yellow"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "green"
+     }
+    ],
+    "q": {
+     "q": "congruent"
+    }
+   },
+   "options": [
+    "2",
+    "1",
+    "4",
+    "0"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-stroop-congruent-L4-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 4,
+   "question": "Each colour word is printed in an ink colour. How many words are printed in the colour they name?",
+   "correctAnswer": "8",
+   "explanation": [
+    {
+     "text": "So the answer is 8.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "blue",
+          "ink": "blue"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "yellow",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "blue",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "blue",
+          "ink": "yellow"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "yellow",
+          "ink": "yellow"
+         }
+        ],
+        "q": {
+         "q": "congruent"
+        }
+       },
+       "options": [
+        "8",
+        "11",
+        "7",
+        "6"
+       ]
+      },
+      "expected": "8"
+     }
+    }
+   ],
+   "solvingMethod": "For each word, ignore its meaning first and name the ink; then compare.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:congruent",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "blue",
+      "ink": "blue"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "yellow",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "blue",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "blue",
+      "ink": "yellow"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "yellow",
+      "ink": "yellow"
+     }
+    ],
+    "q": {
+     "q": "congruent"
+    }
+   },
+   "options": [
+    "8",
+    "11",
+    "7",
+    "6"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-stroop-congruent-L5-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 5,
+   "question": "Each colour word is printed in an ink colour. How many words are printed in the colour they name?",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "So the answer is 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "red",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "blue",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "green",
+          "ink": "blue"
+         },
+         {
+          "word": "yellow",
+          "ink": "blue"
+         },
+         {
+          "word": "yellow",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "red",
+          "ink": "yellow"
+         }
+        ],
+        "q": {
+         "q": "congruent"
+        }
+       },
+       "options": [
+        "5",
+        "8",
+        "3",
+        "7"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "For each word, ignore its meaning first and name the ink; then compare.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:congruent",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "red",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "blue",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "green",
+      "ink": "blue"
+     },
+     {
+      "word": "yellow",
+      "ink": "blue"
+     },
+     {
+      "word": "yellow",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "red",
+      "ink": "yellow"
+     }
+    ],
+    "q": {
+     "q": "congruent"
+    }
+   },
+   "options": [
+    "5",
+    "8",
+    "3",
+    "7"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-stroop-ink-L2-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 2,
+   "question": "How many words are printed in blue ink (whatever the word says)?",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "So the answer is 1.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "yellow",
+          "ink": "green"
+         },
+         {
+          "word": "yellow",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         },
+         {
+          "word": "blue",
+          "ink": "yellow"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         }
+        ],
+        "q": {
+         "q": "ink",
+         "ink": "blue"
+        }
+       },
+       "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the ink colour and ignore what the word says.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:ink",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "yellow",
+      "ink": "green"
+     },
+     {
+      "word": "yellow",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     },
+     {
+      "word": "blue",
+      "ink": "yellow"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     }
+    ],
+    "q": {
+     "q": "ink",
+     "ink": "blue"
+    }
+   },
+   "options": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-stroop-ink-L3-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 3,
+   "question": "How many words are printed in blue ink (whatever the word says)?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "blue",
+          "ink": "yellow"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "yellow",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "yellow",
+          "ink": "blue"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         }
+        ],
+        "q": {
+         "q": "ink",
+         "ink": "blue"
+        }
+       },
+       "options": [
+        "5",
+        "3",
+        "2",
+        "6"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the ink colour and ignore what the word says.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:ink",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "blue",
+      "ink": "yellow"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "yellow",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "yellow",
+      "ink": "blue"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     }
+    ],
+    "q": {
+     "q": "ink",
+     "ink": "blue"
+    }
+   },
+   "options": [
+    "5",
+    "3",
+    "2",
+    "6"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-stroop-ink-L4-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 4,
+   "question": "How many words are printed in green ink (whatever the word says)?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "blue",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         },
+         {
+          "word": "red",
+          "ink": "blue"
+         },
+         {
+          "word": "red",
+          "ink": "red"
+         },
+         {
+          "word": "yellow",
+          "ink": "green"
+         },
+         {
+          "word": "red",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "blue"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "blue",
+          "ink": "yellow"
+         }
+        ],
+        "q": {
+         "q": "ink",
+         "ink": "green"
+        }
+       },
+       "options": [
+        "0",
+        "2",
+        "1",
+        "3"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the ink colour and ignore what the word says.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:ink",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "blue",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     },
+     {
+      "word": "red",
+      "ink": "blue"
+     },
+     {
+      "word": "red",
+      "ink": "red"
+     },
+     {
+      "word": "yellow",
+      "ink": "green"
+     },
+     {
+      "word": "red",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "blue"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "blue",
+      "ink": "yellow"
+     }
+    ],
+    "q": {
+     "q": "ink",
+     "ink": "green"
+    }
+   },
+   "options": [
+    "0",
+    "2",
+    "1",
+    "3"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-stroop-ink-L5-0",
+   "category": "attention",
+   "subtype": "colour-word",
+   "difficulty": 5,
+   "question": "How many words are printed in yellow ink (whatever the word says)?",
+   "correctAnswer": "6",
+   "explanation": [
+    {
+     "text": "So the answer is 6.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "stroop",
+        "items": [
+         {
+          "word": "green",
+          "ink": "blue"
+         },
+         {
+          "word": "yellow",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "green"
+         },
+         {
+          "word": "red",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "yellow",
+          "ink": "red"
+         },
+         {
+          "word": "green",
+          "ink": "green"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "red",
+          "ink": "green"
+         },
+         {
+          "word": "yellow",
+          "ink": "green"
+         },
+         {
+          "word": "blue",
+          "ink": "blue"
+         },
+         {
+          "word": "green",
+          "ink": "yellow"
+         },
+         {
+          "word": "green",
+          "ink": "red"
+         }
+        ],
+        "q": {
+         "q": "ink",
+         "ink": "yellow"
+        }
+       },
+       "options": [
+        "6",
+        "3",
+        "7",
+        "9"
+       ]
+      },
+      "expected": "6"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the ink colour and ignore what the word says.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:stroop:ink",
+   "data": {
+    "kind": "stroop",
+    "items": [
+     {
+      "word": "green",
+      "ink": "blue"
+     },
+     {
+      "word": "yellow",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "green"
+     },
+     {
+      "word": "red",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "yellow",
+      "ink": "red"
+     },
+     {
+      "word": "green",
+      "ink": "green"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "red",
+      "ink": "green"
+     },
+     {
+      "word": "yellow",
+      "ink": "green"
+     },
+     {
+      "word": "blue",
+      "ink": "blue"
+     },
+     {
+      "word": "green",
+      "ink": "yellow"
+     },
+     {
+      "word": "green",
+      "ink": "red"
+     }
+    ],
+    "q": {
+     "q": "ink",
+     "ink": "yellow"
+    }
+   },
+   "options": [
+    "6",
+    "3",
+    "7",
+    "9"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-text-letter-L2-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 2,
+   "question": "How many times does the letter \"r\" appear? yellow eagle under idea island little basket umbrella table under",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "yellow eagle under idea island little basket umbrella table under",
+        "q": {
+         "q": "letter",
+         "letter": "r"
+        }
+       },
+       "options": [
+        "6",
+        "1",
+        "3",
+        "4"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Read letter by letter rather than word by word; skimming hides repeats.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:text:letter",
+   "data": {
+    "kind": "text",
+    "text": "yellow eagle under idea island little basket umbrella table under",
+    "q": {
+     "q": "letter",
+     "letter": "r"
+    }
+   },
+   "options": [
+    "6",
+    "1",
+    "3",
+    "4"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-text-letter-L3-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 3,
+   "question": "How many times does the letter \"e\" appear? table table eagle river umbrella orange river under idea window eagle under",
+   "correctAnswer": "13",
+   "explanation": [
+    {
+     "text": "So the answer is 13.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "table table eagle river umbrella orange river under idea window eagle under",
+        "q": {
+         "q": "letter",
+         "letter": "e"
+        }
+       },
+       "options": [
+        "12",
+        "13",
+        "15",
+        "10"
+       ]
+      },
+      "expected": "13"
+     }
+    }
+   ],
+   "solvingMethod": "Read letter by letter rather than word by word; skimming hides repeats.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:text:letter",
+   "data": {
+    "kind": "text",
+    "text": "table table eagle river umbrella orange river under idea window eagle under",
+    "q": {
+     "q": "letter",
+     "letter": "e"
+    }
+   },
+   "options": [
+    "12",
+    "13",
+    "15",
+    "10"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-text-letter-L4-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 4,
+   "question": "How many times does the letter \"e\" appear? stone idea idea island apple garden river evening yellow eagle yellow forest bottle garden",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "So the answer is 15.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "stone idea idea island apple garden river evening yellow eagle yellow forest bottle garden",
+        "q": {
+         "q": "letter",
+         "letter": "e"
+        }
+       },
+       "options": [
+        "12",
+        "18",
+        "15",
+        "14"
+       ]
+      },
+      "expected": "15"
+     }
+    }
+   ],
+   "solvingMethod": "Read letter by letter rather than word by word; skimming hides repeats.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:text:letter",
+   "data": {
+    "kind": "text",
+    "text": "stone idea idea island apple garden river evening yellow eagle yellow forest bottle garden",
+    "q": {
+     "q": "letter",
+     "letter": "e"
+    }
+   },
+   "options": [
+    "12",
+    "18",
+    "15",
+    "14"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-text-letter-L5-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 5,
+   "question": "How many times does the letter \"e\" appear? table apple every basket window orange island under under table stone eagle forest umbrella window river",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "So the answer is 15.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "table apple every basket window orange island under under table stone eagle forest umbrella window river",
+        "q": {
+         "q": "letter",
+         "letter": "e"
+        }
+       },
+       "options": [
+        "13",
+        "17",
+        "18",
+        "15"
+       ]
+      },
+      "expected": "15"
+     }
+    }
+   ],
+   "solvingMethod": "Read letter by letter rather than word by word; skimming hides repeats.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:text:letter",
+   "data": {
+    "kind": "text",
+    "text": "table apple every basket window orange island under under table stone eagle forest umbrella window river",
+    "q": {
+     "q": "letter",
+     "letter": "e"
+    }
+   },
+   "options": [
+    "13",
+    "17",
+    "18",
+    "15"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "attention-text-vowel-start-L2-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 2,
+   "question": "How many words begin with a vowel (a, e, i, o, u)? open eagle basket garden sugar eagle yellow table island open",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "So the answer is 5.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "open eagle basket garden sugar eagle yellow table island open",
+        "q": {
+         "q": "vowel-start"
+        }
+       },
+       "options": [
+        "7",
+        "2",
+        "8",
+        "5"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the first letter of each word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "attention:text:vowel-start",
+   "data": {
+    "kind": "text",
+    "text": "open eagle basket garden sugar eagle yellow table island open",
+    "q": {
+     "q": "vowel-start"
+    }
+   },
+   "options": [
+    "7",
+    "2",
+    "8",
+    "5"
+   ],
+   "timeLimit": 40
+  },
+  {
+   "id": "attention-text-vowel-start-L3-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 3,
+   "question": "How many words begin with a vowel (a, e, i, o, u)? forest forest window orange open window stone animal ink eagle apple island",
+   "correctAnswer": "7",
+   "explanation": [
+    {
+     "text": "So the answer is 7.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "forest forest window orange open window stone animal ink eagle apple island",
+        "q": {
+         "q": "vowel-start"
+        }
+       },
+       "options": [
+        "8",
+        "7",
+        "9",
+        "10"
+       ]
+      },
+      "expected": "7"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the first letter of each word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "attention:text:vowel-start",
+   "data": {
+    "kind": "text",
+    "text": "forest forest window orange open window stone animal ink eagle apple island",
+    "q": {
+     "q": "vowel-start"
+    }
+   },
+   "options": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "attention-text-vowel-start-L4-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 4,
+   "question": "How many words begin with a vowel (a, e, i, o, u)? forest orange animal table yellow eagle under river yellow under table open evening evening",
+   "correctAnswer": "8",
+   "explanation": [
+    {
+     "text": "So the answer is 8.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "forest orange animal table yellow eagle under river yellow under table open evening evening",
+        "q": {
+         "q": "vowel-start"
+        }
+       },
+       "options": [
+        "8",
+        "7",
+        "5",
+        "10"
+       ]
+      },
+      "expected": "8"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the first letter of each word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "attention:text:vowel-start",
+   "data": {
+    "kind": "text",
+    "text": "forest orange animal table yellow eagle under river yellow under table open evening evening",
+    "q": {
+     "q": "vowel-start"
+    }
+   },
+   "options": [
+    "8",
+    "7",
+    "5",
+    "10"
+   ],
+   "timeLimit": 50
+  },
+  {
+   "id": "attention-text-vowel-start-L5-0",
+   "category": "attention",
+   "subtype": "text-scan",
+   "difficulty": 5,
+   "question": "How many words begin with a vowel (a, e, i, o, u)? river orange evening river little forest idea ocean island basket apple apple table forest apple under",
+   "correctAnswer": "9",
+   "explanation": [
+    {
+     "text": "So the answer is 9.",
+     "check": {
+      "kind": "attention-solve",
+      "input": {
+       "spec": {
+        "kind": "text",
+        "text": "river orange evening river little forest idea ocean island basket apple apple table forest apple under",
+        "q": {
+         "q": "vowel-start"
+        }
+       },
+       "options": [
+        "8",
+        "12",
+        "9",
+        "7"
+       ]
+      },
+      "expected": "9"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the first letter of each word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "attention:text:vowel-start",
+   "data": {
+    "kind": "text",
+    "text": "river orange evening river little forest idea ocean island basket apple apple table forest apple under",
+    "q": {
+     "q": "vowel-start"
+    }
+   },
+   "options": [
+    "8",
+    "12",
+    "9",
+    "7"
+   ],
+   "timeLimit": 60
+  }
+ ]
+}

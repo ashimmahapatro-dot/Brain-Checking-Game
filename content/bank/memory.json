@@ -1,0 +1,5385 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "memory",
+ "puzzles": [
+  {
+   "id": "memory-grid-added-cell-L2-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 2,
+   "question": "One more square is lit now than before. Which one is new?",
+   "correctAnswer": "row 3, column 1",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 1, column 4; row 3, column 3; row 3, column 2; row 1, column 2."
+    },
+    {
+     "text": "So the answer is row 3, column 1.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 4,
+        "cells": [
+         [
+          0,
+          3
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "studyMs": 3000,
+        "query": {
+         "q": "added-cell",
+         "probe": [
+          [
+           2,
+           1
+          ],
+          [
+           2,
+           2
+          ],
+          [
+           0,
+           1
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           0,
+           3
+          ]
+         ]
+        }
+       },
+       "options": [
+        "row 3, column 1",
+        "row 1, column 2",
+        "row 1, column 4",
+        "row 3, column 3"
+       ]
+      },
+      "expected": "row 3, column 1"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:grid:added-cell",
+   "data": {
+    "kind": "grid",
+    "size": 4,
+    "cells": [
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "studyMs": 3000,
+    "query": {
+     "q": "added-cell",
+     "probe": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    }
+   },
+   "options": [
+    "row 3, column 1",
+    "row 1, column 2",
+    "row 1, column 4",
+    "row 3, column 3"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-grid-added-cell-L3-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 3,
+   "question": "One more square is lit now than before. Which one is new?",
+   "correctAnswer": "row 4, column 4",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 2, column 3; row 1, column 4; row 3, column 1; row 4, column 2; row 1, column 2."
+    },
+    {
+     "text": "So the answer is row 4, column 4.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 4,
+        "cells": [
+         [
+          1,
+          2
+         ],
+         [
+          0,
+          3
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "studyMs": 2500,
+        "query": {
+         "q": "added-cell",
+         "probe": [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           3
+          ],
+          [
+           0,
+           3
+          ],
+          [
+           0,
+           1
+          ],
+          [
+           3,
+           1
+          ],
+          [
+           2,
+           0
+          ]
+         ]
+        }
+       },
+       "options": [
+        "row 4, column 2",
+        "row 1, column 4",
+        "row 2, column 3",
+        "row 4, column 4"
+       ]
+      },
+      "expected": "row 4, column 4"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:grid:added-cell",
+   "data": {
+    "kind": "grid",
+    "size": 4,
+    "cells": [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "studyMs": 2500,
+    "query": {
+     "q": "added-cell",
+     "probe": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    }
+   },
+   "options": [
+    "row 4, column 2",
+    "row 1, column 4",
+    "row 2, column 3",
+    "row 4, column 4"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-grid-added-cell-L4-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 4,
+   "question": "One more square is lit now than before. Which one is new?",
+   "correctAnswer": "row 5, column 5",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 4, column 3; row 1, column 1; row 3, column 5; row 1, column 2; row 3, column 3; row 4, column 1."
+    },
+    {
+     "text": "So the answer is row 5, column 5.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 5,
+        "cells": [
+         [
+          3,
+          2
+         ],
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "studyMs": 2500,
+        "query": {
+         "q": "added-cell",
+         "probe": [
+          [
+           0,
+           1
+          ],
+          [
+           0,
+           0
+          ],
+          [
+           4,
+           4
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           3,
+           0
+          ],
+          [
+           2,
+           4
+          ],
+          [
+           2,
+           2
+          ]
+         ]
+        }
+       },
+       "options": [
+        "row 1, column 2",
+        "row 4, column 3",
+        "row 5, column 5",
+        "row 1, column 1"
+       ]
+      },
+      "expected": "row 5, column 5"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:grid:added-cell",
+   "data": {
+    "kind": "grid",
+    "size": 5,
+    "cells": [
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "studyMs": 2500,
+    "query": {
+     "q": "added-cell",
+     "probe": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   },
+   "options": [
+    "row 1, column 2",
+    "row 4, column 3",
+    "row 5, column 5",
+    "row 1, column 1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-grid-mirror-pattern-L4-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 4,
+   "question": "Which grid shows the pattern you saw, flipped left to right?",
+   "correctAnswer": "0,1;1,2;2,1;3,4;4,1;4,4",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 3, column 4; row 1, column 4; row 5, column 1; row 5, column 4; row 2, column 3; row 4, column 1."
+    },
+    {
+     "text": "So the answer is the grid that matches exactly.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 5,
+        "cells": [
+         [
+          2,
+          3
+         ],
+         [
+          0,
+          3
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          3
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "studyMs": 2500,
+        "query": {
+         "q": "mirror-pattern"
+        }
+       },
+       "options": [
+        "0,1;1,2;2,1;3,4;4,1;4,2",
+        "0,1;1,2;2,3;3,4;4,1;4,4",
+        "0,3;1,2;2,3;3,0;4,0;4,3",
+        "0,1;1,2;2,1;3,4;4,1;4,4"
+       ]
+      },
+      "expected": "0,1;1,2;2,1;3,4;4,1;4,4"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:grid:mirror-pattern",
+   "data": {
+    "kind": "grid",
+    "size": 5,
+    "cells": [
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "studyMs": 2500,
+    "query": {
+     "q": "mirror-pattern"
+    }
+   },
+   "options": [
+    "0,1;1,2;2,1;3,4;4,1;4,2",
+    "0,1;1,2;2,3;3,4;4,1;4,4",
+    "0,3;1,2;2,3;3,0;4,0;4,3",
+    "0,1;1,2;2,1;3,4;4,1;4,4"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-grid-mirror-pattern-L5-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 5,
+   "question": "Which grid shows the pattern you saw, flipped left to right?",
+   "correctAnswer": "0,1;0,2;1,1;2,0;2,3;4,0;4,2",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 1, column 3; row 2, column 4; row 1, column 4; row 3, column 2; row 5, column 5; row 5, column 3; row 3, column 5."
+    },
+    {
+     "text": "So the answer is the grid that matches exactly.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 5,
+        "cells": [
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          3
+         ],
+         [
+          0,
+          3
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "studyMs": 2000,
+        "query": {
+         "q": "mirror-pattern"
+        }
+       },
+       "options": [
+        "0,0;0,1;0,2;1,1;2,0;2,3;4,0",
+        "0,1;0,2;1,1;2,0;2,1;4,0;4,2",
+        "0,1;0,2;1,1;2,0;2,3;3,0;4,2",
+        "0,1;0,2;1,1;2,0;2,3;4,0;4,2"
+       ]
+      },
+      "expected": "0,1;0,2;1,1;2,0;2,3;4,0;4,2"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:grid:mirror-pattern",
+   "data": {
+    "kind": "grid",
+    "size": 5,
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "studyMs": 2000,
+    "query": {
+     "q": "mirror-pattern"
+    }
+   },
+   "options": [
+    "0,0;0,1;0,2;1,1;2,0;2,3;4,0",
+    "0,1;0,2;1,1;2,0;2,1;4,0;4,2",
+    "0,1;0,2;1,1;2,0;2,3;3,0;4,2",
+    "0,1;0,2;1,1;2,0;2,3;4,0;4,2"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-grid-removed-cell-L3-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 3,
+   "question": "One square that was lit is now dark. Which one?",
+   "correctAnswer": "row 4, column 1",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 1, column 3; row 3, column 4; row 3, column 1; row 2, column 3; row 4, column 1."
+    },
+    {
+     "text": "So the answer is row 4, column 1.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 4,
+        "cells": [
+         [
+          0,
+          2
+         ],
+         [
+          2,
+          3
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "studyMs": 2500,
+        "query": {
+         "q": "removed-cell",
+         "probe": [
+          [
+           0,
+           2
+          ],
+          [
+           2,
+           3
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           2
+          ]
+         ]
+        }
+       },
+       "options": [
+        "row 3, column 1",
+        "row 4, column 2",
+        "row 3, column 4",
+        "row 4, column 1"
+       ]
+      },
+      "expected": "row 4, column 1"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:grid:removed-cell",
+   "data": {
+    "kind": "grid",
+    "size": 4,
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "studyMs": 2500,
+    "query": {
+     "q": "removed-cell",
+     "probe": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    }
+   },
+   "options": [
+    "row 3, column 1",
+    "row 4, column 2",
+    "row 3, column 4",
+    "row 4, column 1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-grid-removed-cell-L4-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 4,
+   "question": "One square that was lit is now dark. Which one?",
+   "correctAnswer": "row 3, column 2",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 3, column 2; row 2, column 4; row 4, column 3; row 2, column 1; row 5, column 4; row 5, column 3."
+    },
+    {
+     "text": "So the answer is row 3, column 2.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 5,
+        "cells": [
+         [
+          2,
+          1
+         ],
+         [
+          1,
+          3
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          4,
+          3
+         ],
+         [
+          4,
+          2
+         ]
+        ],
+        "studyMs": 2500,
+        "query": {
+         "q": "removed-cell",
+         "probe": [
+          [
+           1,
+           3
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           0
+          ],
+          [
+           4,
+           3
+          ],
+          [
+           4,
+           2
+          ]
+         ]
+        }
+       },
+       "options": [
+        "row 3, column 2",
+        "row 2, column 4",
+        "row 5, column 4",
+        "row 4, column 4"
+       ]
+      },
+      "expected": "row 3, column 2"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:grid:removed-cell",
+   "data": {
+    "kind": "grid",
+    "size": 5,
+    "cells": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "studyMs": 2500,
+    "query": {
+     "q": "removed-cell",
+     "probe": [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    }
+   },
+   "options": [
+    "row 3, column 2",
+    "row 2, column 4",
+    "row 5, column 4",
+    "row 4, column 4"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-grid-removed-cell-L5-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 5,
+   "question": "One square that was lit is now dark. Which one?",
+   "correctAnswer": "row 2, column 2",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 4, column 1; row 2, column 3; row 5, column 5; row 2, column 2; row 3, column 3; row 5, column 1; row 4, column 2."
+    },
+    {
+     "text": "So the answer is row 2, column 2.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 5,
+        "cells": [
+         [
+          3,
+          0
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          3,
+          1
+         ]
+        ],
+        "studyMs": 2000,
+        "query": {
+         "q": "removed-cell",
+         "probe": [
+          [
+           3,
+           0
+          ],
+          [
+           1,
+           2
+          ],
+          [
+           4,
+           4
+          ],
+          [
+           2,
+           2
+          ],
+          [
+           4,
+           0
+          ],
+          [
+           3,
+           1
+          ]
+         ]
+        }
+       },
+       "options": [
+        "row 5, column 1",
+        "row 2, column 2",
+        "row 4, column 2",
+        "row 2, column 1"
+       ]
+      },
+      "expected": "row 2, column 2"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:grid:removed-cell",
+   "data": {
+    "kind": "grid",
+    "size": 5,
+    "cells": [
+     [
+      3,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "studyMs": 2000,
+    "query": {
+     "q": "removed-cell",
+     "probe": [
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    }
+   },
+   "options": [
+    "row 5, column 1",
+    "row 2, column 2",
+    "row 4, column 2",
+    "row 2, column 1"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-grid-same-pattern-L1-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 1,
+   "question": "Which grid shows the pattern you saw?",
+   "correctAnswer": "0,0;0,1;0,2",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 1, column 3; row 1, column 1; row 1, column 2."
+    },
+    {
+     "text": "So the answer is the grid that matches exactly.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 3,
+        "cells": [
+         [
+          0,
+          2
+         ],
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "studyMs": 3000,
+        "query": {
+         "q": "same-pattern"
+        }
+       },
+       "options": [
+        "0,0;0,1;0,2",
+        "0,0;0,1;1,1",
+        "0,1;0,2;1,1",
+        "0,1;0,2;1,0"
+       ]
+      },
+      "expected": "0,0;0,1;0,2"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "memory:grid:same-pattern",
+   "data": {
+    "kind": "grid",
+    "size": 3,
+    "cells": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "studyMs": 3000,
+    "query": {
+     "q": "same-pattern"
+    }
+   },
+   "options": [
+    "0,0;0,1;0,2",
+    "0,0;0,1;1,1",
+    "0,1;0,2;1,1",
+    "0,1;0,2;1,0"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "memory-grid-same-pattern-L2-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 2,
+   "question": "Which grid shows the pattern you saw?",
+   "correctAnswer": "0,0;0,1;1,3;2,3",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 1, column 1; row 3, column 4; row 2, column 4; row 1, column 2."
+    },
+    {
+     "text": "So the answer is the grid that matches exactly.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 4,
+        "cells": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          3
+         ],
+         [
+          1,
+          3
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "studyMs": 3000,
+        "query": {
+         "q": "same-pattern"
+        }
+       },
+       "options": [
+        "0,0;1,3;2,3;3,3",
+        "0,0;0,1;1,3;2,3",
+        "0,0;0,1;1,1;1,3",
+        "0,0;0,1;0,2;2,3"
+       ]
+      },
+      "expected": "0,0;0,1;1,3;2,3"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:grid:same-pattern",
+   "data": {
+    "kind": "grid",
+    "size": 4,
+    "cells": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "studyMs": 3000,
+    "query": {
+     "q": "same-pattern"
+    }
+   },
+   "options": [
+    "0,0;1,3;2,3;3,3",
+    "0,0;0,1;1,3;2,3",
+    "0,0;0,1;1,1;1,3",
+    "0,0;0,1;0,2;2,3"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-grid-same-pattern-L3-0",
+   "category": "memory",
+   "subtype": "grid-recall",
+   "difficulty": 3,
+   "question": "Which grid shows the pattern you saw?",
+   "correctAnswer": "0,0;1,1;1,3;2,2;3,3",
+   "explanation": [
+    {
+     "text": "The lit squares were: row 2, column 4; row 4, column 4; row 1, column 1; row 2, column 2; row 3, column 3."
+    },
+    {
+     "text": "So the answer is the grid that matches exactly.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "grid",
+        "size": 4,
+        "cells": [
+         [
+          1,
+          3
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          2,
+          2
+         ]
+        ],
+        "studyMs": 2500,
+        "query": {
+         "q": "same-pattern"
+        }
+       },
+       "options": [
+        "0,0;0,1;1,1;1,3;2,2",
+        "0,0;1,1;1,2;1,3;2,2",
+        "0,0;1,2;1,3;2,2;3,3",
+        "0,0;1,1;1,3;2,2;3,3"
+       ]
+      },
+      "expected": "0,0;1,1;1,3;2,2;3,3"
+     }
+    }
+   ],
+   "solvingMethod": "Look for a familiar shape or a path that links the lit squares.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:grid:same-pattern",
+   "data": {
+    "kind": "grid",
+    "size": 4,
+    "cells": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "studyMs": 2500,
+    "query": {
+     "q": "same-pattern"
+    }
+   },
+   "options": [
+    "0,0;0,1;1,1;1,3;2,2",
+    "0,0;1,1;1,2;1,3;2,2",
+    "0,0;1,2;1,3;2,2;3,3",
+    "0,0;1,1;1,3;2,2;3,3"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-layout-swapped-L4-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 4,
+   "question": "Two symbols have swapped places. Which two?",
+   "correctAnswer": "☂ and ♥",
+   "explanation": [
+    {
+     "text": "The symbols were at: ☂ row 2, column 2; ◆ row 4, column 1; ● row 1, column 2; ▲ row 4, column 4; ♥ row 1, column 3; ♣ row 2, column 3."
+    },
+    {
+     "text": "So the answer is ☂ and ♥.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          null,
+          "●",
+          "♥",
+          null
+         ],
+         [
+          null,
+          "☂",
+          "♣",
+          null
+         ],
+         [
+          null,
+          null,
+          null,
+          null
+         ],
+         [
+          "◆",
+          null,
+          null,
+          "▲"
+         ]
+        ],
+        "studyMs": 3500,
+        "query": {
+         "q": "swapped",
+         "probe": [
+          [
+           null,
+           "●",
+           "☂",
+           null
+          ],
+          [
+           null,
+           "♥",
+           "♣",
+           null
+          ],
+          [
+           null,
+           null,
+           null,
+           null
+          ],
+          [
+           "◆",
+           null,
+           null,
+           "▲"
+          ]
+         ]
+        }
+       },
+       "options": [
+        "● and ♣",
+        "☂ and ♥",
+        "● and ☂",
+        "◆ and ♥"
+       ]
+      },
+      "expected": "☂ and ♥"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:layout:swapped",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      null,
+      "●",
+      "♥",
+      null
+     ],
+     [
+      null,
+      "☂",
+      "♣",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "◆",
+      null,
+      null,
+      "▲"
+     ]
+    ],
+    "studyMs": 3500,
+    "query": {
+     "q": "swapped",
+     "probe": [
+      [
+       null,
+       "●",
+       "☂",
+       null
+      ],
+      [
+       null,
+       "♥",
+       "♣",
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       "◆",
+       null,
+       null,
+       "▲"
+      ]
+     ]
+    }
+   },
+   "options": [
+    "● and ♣",
+    "☂ and ♥",
+    "● and ☂",
+    "◆ and ♥"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-layout-swapped-L5-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 5,
+   "question": "Two symbols have swapped places. Which two?",
+   "correctAnswer": "◆ and ☂",
+   "explanation": [
+    {
+     "text": "The symbols were at: ♠ row 2, column 2; ● row 2, column 3; ★ row 3, column 4; ♣ row 1, column 2; ☂ row 3, column 3; ◆ row 4, column 1; ☾ row 1, column 4."
+    },
+    {
+     "text": "So the answer is ◆ and ☂.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          null,
+          "♣",
+          null,
+          "☾"
+         ],
+         [
+          null,
+          "♠",
+          "●",
+          null
+         ],
+         [
+          null,
+          null,
+          "☂",
+          "★"
+         ],
+         [
+          "◆",
+          null,
+          null,
+          null
+         ]
+        ],
+        "studyMs": 3000,
+        "query": {
+         "q": "swapped",
+         "probe": [
+          [
+           null,
+           "♣",
+           null,
+           "☾"
+          ],
+          [
+           null,
+           "♠",
+           "●",
+           null
+          ],
+          [
+           null,
+           null,
+           "◆",
+           "★"
+          ],
+          [
+           "☂",
+           null,
+           null,
+           null
+          ]
+         ]
+        }
+       },
+       "options": [
+        "● and ☂",
+        "◆ and ☂",
+        "♠ and ♣",
+        "★ and ♣"
+       ]
+      },
+      "expected": "◆ and ☂"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:layout:swapped",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      null,
+      "♣",
+      null,
+      "☾"
+     ],
+     [
+      null,
+      "♠",
+      "●",
+      null
+     ],
+     [
+      null,
+      null,
+      "☂",
+      "★"
+     ],
+     [
+      "◆",
+      null,
+      null,
+      null
+     ]
+    ],
+    "studyMs": 3000,
+    "query": {
+     "q": "swapped",
+     "probe": [
+      [
+       null,
+       "♣",
+       null,
+       "☾"
+      ],
+      [
+       null,
+       "♠",
+       "●",
+       null
+      ],
+      [
+       null,
+       null,
+       "◆",
+       "★"
+      ],
+      [
+       "☂",
+       null,
+       null,
+       null
+      ]
+     ]
+    }
+   },
+   "options": [
+    "● and ☂",
+    "◆ and ☂",
+    "♠ and ♣",
+    "★ and ♣"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-layout-what-was-at-L2-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 2,
+   "question": "Which symbol was at row 3, column 3?",
+   "correctAnswer": "▲",
+   "explanation": [
+    {
+     "text": "The symbols were at: ★ row 1, column 3; ☂ row 1, column 1; ☀ row 2, column 2; ▲ row 3, column 3."
+    },
+    {
+     "text": "So the answer is ▲.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          "☂",
+          null,
+          "★"
+         ],
+         [
+          null,
+          "☀",
+          null
+         ],
+         [
+          null,
+          null,
+          "▲"
+         ]
+        ],
+        "studyMs": 4000,
+        "query": {
+         "q": "what-was-at",
+         "cell": [
+          2,
+          2
+         ]
+        }
+       },
+       "options": [
+        "▲",
+        "☂",
+        "☀",
+        "★"
+       ]
+      },
+      "expected": "▲"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:layout:what-was-at",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      "☂",
+      null,
+      "★"
+     ],
+     [
+      null,
+      "☀",
+      null
+     ],
+     [
+      null,
+      null,
+      "▲"
+     ]
+    ],
+    "studyMs": 4000,
+    "query": {
+     "q": "what-was-at",
+     "cell": [
+      2,
+      2
+     ]
+    }
+   },
+   "options": [
+    "▲",
+    "☂",
+    "☀",
+    "★"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-layout-what-was-at-L3-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 3,
+   "question": "Which symbol was at row 1, column 3?",
+   "correctAnswer": "♥",
+   "explanation": [
+    {
+     "text": "The symbols were at: ■ row 3, column 2; ♥ row 1, column 3; ☾ row 1, column 1; ◆ row 3, column 1; ▲ row 2, column 3."
+    },
+    {
+     "text": "So the answer is ♥.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          "☾",
+          null,
+          "♥"
+         ],
+         [
+          null,
+          null,
+          "▲"
+         ],
+         [
+          "◆",
+          "■",
+          null
+         ]
+        ],
+        "studyMs": 3500,
+        "query": {
+         "q": "what-was-at",
+         "cell": [
+          0,
+          2
+         ]
+        }
+       },
+       "options": [
+        "☾",
+        "■",
+        "▲",
+        "♥"
+       ]
+      },
+      "expected": "♥"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:layout:what-was-at",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      "☾",
+      null,
+      "♥"
+     ],
+     [
+      null,
+      null,
+      "▲"
+     ],
+     [
+      "◆",
+      "■",
+      null
+     ]
+    ],
+    "studyMs": 3500,
+    "query": {
+     "q": "what-was-at",
+     "cell": [
+      0,
+      2
+     ]
+    }
+   },
+   "options": [
+    "☾",
+    "■",
+    "▲",
+    "♥"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-layout-what-was-at-L4-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 4,
+   "question": "Which symbol was at row 4, column 3?",
+   "correctAnswer": "✿",
+   "explanation": [
+    {
+     "text": "The symbols were at: ✿ row 4, column 3; ★ row 2, column 4; ☾ row 4, column 4; ◆ row 1, column 3; ♥ row 4, column 1; ■ row 2, column 2."
+    },
+    {
+     "text": "So the answer is ✿.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          null,
+          null,
+          "◆",
+          null
+         ],
+         [
+          null,
+          "■",
+          null,
+          "★"
+         ],
+         [
+          null,
+          null,
+          null,
+          null
+         ],
+         [
+          "♥",
+          null,
+          "✿",
+          "☾"
+         ]
+        ],
+        "studyMs": 3500,
+        "query": {
+         "q": "what-was-at",
+         "cell": [
+          3,
+          2
+         ]
+        }
+       },
+       "options": [
+        "☾",
+        "★",
+        "✿",
+        "◆"
+       ]
+      },
+      "expected": "✿"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:layout:what-was-at",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      null,
+      null,
+      "◆",
+      null
+     ],
+     [
+      null,
+      "■",
+      null,
+      "★"
+     ],
+     [
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "♥",
+      null,
+      "✿",
+      "☾"
+     ]
+    ],
+    "studyMs": 3500,
+    "query": {
+     "q": "what-was-at",
+     "cell": [
+      3,
+      2
+     ]
+    }
+   },
+   "options": [
+    "☾",
+    "★",
+    "✿",
+    "◆"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-layout-where-was-L1-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 1,
+   "question": "Where was the ♣?",
+   "correctAnswer": "row 3, column 2",
+   "explanation": [
+    {
+     "text": "The symbols were at: ☀ row 1, column 1; ♣ row 3, column 2; ♠ row 3, column 3; ✿ row 2, column 3."
+    },
+    {
+     "text": "So the answer is row 3, column 2.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          "☀",
+          null,
+          null
+         ],
+         [
+          null,
+          null,
+          "✿"
+         ],
+         [
+          null,
+          "♣",
+          "♠"
+         ]
+        ],
+        "studyMs": 4500,
+        "query": {
+         "q": "where-was",
+         "symbol": "♣"
+        }
+       },
+       "options": [
+        "row 3, column 2",
+        "row 2, column 3",
+        "row 1, column 1",
+        "row 3, column 3"
+       ]
+      },
+      "expected": "row 3, column 2"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "memory:layout:where-was",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      "☀",
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "✿"
+     ],
+     [
+      null,
+      "♣",
+      "♠"
+     ]
+    ],
+    "studyMs": 4500,
+    "query": {
+     "q": "where-was",
+     "symbol": "♣"
+    }
+   },
+   "options": [
+    "row 3, column 2",
+    "row 2, column 3",
+    "row 1, column 1",
+    "row 3, column 3"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "memory-layout-where-was-L2-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 2,
+   "question": "Where was the ☾?",
+   "correctAnswer": "row 1, column 3",
+   "explanation": [
+    {
+     "text": "The symbols were at: ● row 1, column 1; ☂ row 2, column 3; ☾ row 1, column 3; ♠ row 3, column 1."
+    },
+    {
+     "text": "So the answer is row 1, column 3.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          "●",
+          null,
+          "☾"
+         ],
+         [
+          null,
+          null,
+          "☂"
+         ],
+         [
+          "♠",
+          null,
+          null
+         ]
+        ],
+        "studyMs": 4000,
+        "query": {
+         "q": "where-was",
+         "symbol": "☾"
+        }
+       },
+       "options": [
+        "row 1, column 1",
+        "row 2, column 3",
+        "row 3, column 1",
+        "row 1, column 3"
+       ]
+      },
+      "expected": "row 1, column 3"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:layout:where-was",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      "●",
+      null,
+      "☾"
+     ],
+     [
+      null,
+      null,
+      "☂"
+     ],
+     [
+      "♠",
+      null,
+      null
+     ]
+    ],
+    "studyMs": 4000,
+    "query": {
+     "q": "where-was",
+     "symbol": "☾"
+    }
+   },
+   "options": [
+    "row 1, column 1",
+    "row 2, column 3",
+    "row 3, column 1",
+    "row 1, column 3"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-layout-where-was-L3-0",
+   "category": "memory",
+   "subtype": "layout-recall",
+   "difficulty": 3,
+   "question": "Where was the ♣?",
+   "correctAnswer": "row 2, column 2",
+   "explanation": [
+    {
+     "text": "The symbols were at: ☀ row 3, column 1; ♥ row 2, column 3; ■ row 3, column 2; ✿ row 1, column 1; ♣ row 2, column 2."
+    },
+    {
+     "text": "So the answer is row 2, column 2.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "layout",
+        "grid": [
+         [
+          "✿",
+          null,
+          null
+         ],
+         [
+          null,
+          "♣",
+          "♥"
+         ],
+         [
+          "☀",
+          "■",
+          null
+         ]
+        ],
+        "studyMs": 3500,
+        "query": {
+         "q": "where-was",
+         "symbol": "♣"
+        }
+       },
+       "options": [
+        "row 3, column 2",
+        "row 2, column 2",
+        "row 3, column 1",
+        "row 1, column 1"
+       ]
+      },
+      "expected": "row 2, column 2"
+     }
+    }
+   ],
+   "solvingMethod": "Name each symbol with its row and column while you study.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:layout:where-was",
+   "data": {
+    "kind": "layout",
+    "grid": [
+     [
+      "✿",
+      null,
+      null
+     ],
+     [
+      null,
+      "♣",
+      "♥"
+     ],
+     [
+      "☀",
+      "■",
+      null
+     ]
+    ],
+    "studyMs": 3500,
+    "query": {
+     "q": "where-was",
+     "symbol": "♣"
+    }
+   },
+   "options": [
+    "row 3, column 2",
+    "row 2, column 2",
+    "row 3, column 1",
+    "row 1, column 1"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-pairs-cue-to-target-L1-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 1,
+   "question": "Which word was paired with ✿?",
+   "correctAnswer": "carpet",
+   "explanation": [
+    {
+     "text": "The pairs were: ◆ – violin; ♠ – bottle; ✿ – carpet; ☂ – button."
+    },
+    {
+     "text": "So the answer is carpet.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "◆",
+          "violin"
+         ],
+         [
+          "♠",
+          "bottle"
+         ],
+         [
+          "✿",
+          "carpet"
+         ],
+         [
+          "☂",
+          "button"
+         ]
+        ],
+        "perPairMs": 2000,
+        "query": {
+         "q": "cue-to-target",
+         "cue": "✿"
+        }
+       },
+       "options": [
+        "bottle",
+        "carpet",
+        "button",
+        "violin"
+       ]
+      },
+      "expected": "carpet"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:cue-to-target",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "◆",
+      "violin"
+     ],
+     [
+      "♠",
+      "bottle"
+     ],
+     [
+      "✿",
+      "carpet"
+     ],
+     [
+      "☂",
+      "button"
+     ]
+    ],
+    "perPairMs": 2000,
+    "query": {
+     "q": "cue-to-target",
+     "cue": "✿"
+    }
+   },
+   "options": [
+    "bottle",
+    "carpet",
+    "button",
+    "violin"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "memory-pairs-cue-to-target-L2-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 2,
+   "question": "Which word was paired with ☂?",
+   "correctAnswer": "mirror",
+   "explanation": [
+    {
+     "text": "The pairs were: ◆ – stone; ■ – bottle; ☂ – mirror; ♥ – window."
+    },
+    {
+     "text": "So the answer is mirror.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "◆",
+          "stone"
+         ],
+         [
+          "■",
+          "bottle"
+         ],
+         [
+          "☂",
+          "mirror"
+         ],
+         [
+          "♥",
+          "window"
+         ]
+        ],
+        "perPairMs": 2000,
+        "query": {
+         "q": "cue-to-target",
+         "cue": "☂"
+        }
+       },
+       "options": [
+        "stone",
+        "window",
+        "bottle",
+        "mirror"
+       ]
+      },
+      "expected": "mirror"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:cue-to-target",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "◆",
+      "stone"
+     ],
+     [
+      "■",
+      "bottle"
+     ],
+     [
+      "☂",
+      "mirror"
+     ],
+     [
+      "♥",
+      "window"
+     ]
+    ],
+    "perPairMs": 2000,
+    "query": {
+     "q": "cue-to-target",
+     "cue": "☂"
+    }
+   },
+   "options": [
+    "stone",
+    "window",
+    "bottle",
+    "mirror"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-pairs-cue-to-target-L3-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 3,
+   "question": "Which word was paired with ☀?",
+   "correctAnswer": "pencil",
+   "explanation": [
+    {
+     "text": "The pairs were: ★ – ladder; ◆ – bottle; ☀ – pencil; ● – window; ▲ – glove."
+    },
+    {
+     "text": "So the answer is pencil.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "★",
+          "ladder"
+         ],
+         [
+          "◆",
+          "bottle"
+         ],
+         [
+          "☀",
+          "pencil"
+         ],
+         [
+          "●",
+          "window"
+         ],
+         [
+          "▲",
+          "glove"
+         ]
+        ],
+        "perPairMs": 1600,
+        "query": {
+         "q": "cue-to-target",
+         "cue": "☀"
+        }
+       },
+       "options": [
+        "pencil",
+        "glove",
+        "window",
+        "ladder"
+       ]
+      },
+      "expected": "pencil"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:cue-to-target",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "★",
+      "ladder"
+     ],
+     [
+      "◆",
+      "bottle"
+     ],
+     [
+      "☀",
+      "pencil"
+     ],
+     [
+      "●",
+      "window"
+     ],
+     [
+      "▲",
+      "glove"
+     ]
+    ],
+    "perPairMs": 1600,
+    "query": {
+     "q": "cue-to-target",
+     "cue": "☀"
+    }
+   },
+   "options": [
+    "pencil",
+    "glove",
+    "window",
+    "ladder"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-pairs-pair-order-L4-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 4,
+   "question": "Which pair was shown first?",
+   "correctAnswer": "✿ – tiger",
+   "explanation": [
+    {
+     "text": "The pairs were: ✿ – tiger; ● – cloud; ■ – lamp; ★ – mirror; ☾ – pencil; ◆ – bottle."
+    },
+    {
+     "text": "So the answer is ✿ – tiger.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "✿",
+          "tiger"
+         ],
+         [
+          "●",
+          "cloud"
+         ],
+         [
+          "■",
+          "lamp"
+         ],
+         [
+          "★",
+          "mirror"
+         ],
+         [
+          "☾",
+          "pencil"
+         ],
+         [
+          "◆",
+          "bottle"
+         ]
+        ],
+        "perPairMs": 1600,
+        "query": {
+         "q": "pair-order"
+        }
+       },
+       "options": [
+        "✿ – tiger",
+        "☾ – pencil",
+        "◆ – bottle",
+        "■ – lamp"
+       ]
+      },
+      "expected": "✿ – tiger"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:pair-order",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "✿",
+      "tiger"
+     ],
+     [
+      "●",
+      "cloud"
+     ],
+     [
+      "■",
+      "lamp"
+     ],
+     [
+      "★",
+      "mirror"
+     ],
+     [
+      "☾",
+      "pencil"
+     ],
+     [
+      "◆",
+      "bottle"
+     ]
+    ],
+    "perPairMs": 1600,
+    "query": {
+     "q": "pair-order"
+    }
+   },
+   "options": [
+    "✿ – tiger",
+    "☾ – pencil",
+    "◆ – bottle",
+    "■ – lamp"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-pairs-pair-order-L5-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 5,
+   "question": "Which pair was shown first?",
+   "correctAnswer": "♥ – candle",
+   "explanation": [
+    {
+     "text": "The pairs were: ♥ – candle; ☀ – window; ☂ – pepper; ☾ – mirror; ✿ – forest; ◆ – tiger."
+    },
+    {
+     "text": "So the answer is ♥ – candle.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "♥",
+          "candle"
+         ],
+         [
+          "☀",
+          "window"
+         ],
+         [
+          "☂",
+          "pepper"
+         ],
+         [
+          "☾",
+          "mirror"
+         ],
+         [
+          "✿",
+          "forest"
+         ],
+         [
+          "◆",
+          "tiger"
+         ]
+        ],
+        "perPairMs": 1300,
+        "query": {
+         "q": "pair-order"
+        }
+       },
+       "options": [
+        "♥ – candle",
+        "☀ – window",
+        "✿ – forest",
+        "◆ – tiger"
+       ]
+      },
+      "expected": "♥ – candle"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:pair-order",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "♥",
+      "candle"
+     ],
+     [
+      "☀",
+      "window"
+     ],
+     [
+      "☂",
+      "pepper"
+     ],
+     [
+      "☾",
+      "mirror"
+     ],
+     [
+      "✿",
+      "forest"
+     ],
+     [
+      "◆",
+      "tiger"
+     ]
+    ],
+    "perPairMs": 1300,
+    "query": {
+     "q": "pair-order"
+    }
+   },
+   "options": [
+    "♥ – candle",
+    "☀ – window",
+    "✿ – forest",
+    "◆ – tiger"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-pairs-target-to-cue-L2-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 2,
+   "question": "Which symbol was paired with \"chair\"?",
+   "correctAnswer": "☾",
+   "explanation": [
+    {
+     "text": "The pairs were: ☾ – chair; ■ – bread; ◆ – lamp; ▲ – apple."
+    },
+    {
+     "text": "So the answer is ☾.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "☾",
+          "chair"
+         ],
+         [
+          "■",
+          "bread"
+         ],
+         [
+          "◆",
+          "lamp"
+         ],
+         [
+          "▲",
+          "apple"
+         ]
+        ],
+        "perPairMs": 2000,
+        "query": {
+         "q": "target-to-cue",
+         "target": "chair"
+        }
+       },
+       "options": [
+        "◆",
+        "■",
+        "▲",
+        "☾"
+       ]
+      },
+      "expected": "☾"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:target-to-cue",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "☾",
+      "chair"
+     ],
+     [
+      "■",
+      "bread"
+     ],
+     [
+      "◆",
+      "lamp"
+     ],
+     [
+      "▲",
+      "apple"
+     ]
+    ],
+    "perPairMs": 2000,
+    "query": {
+     "q": "target-to-cue",
+     "target": "chair"
+    }
+   },
+   "options": [
+    "◆",
+    "■",
+    "▲",
+    "☾"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-pairs-target-to-cue-L3-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 3,
+   "question": "Which symbol was paired with \"river\"?",
+   "correctAnswer": "★",
+   "explanation": [
+    {
+     "text": "The pairs were: ◆ – piano; ★ – river; ✿ – forest; ♠ – violin; ☂ – pepper."
+    },
+    {
+     "text": "So the answer is ★.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "◆",
+          "piano"
+         ],
+         [
+          "★",
+          "river"
+         ],
+         [
+          "✿",
+          "forest"
+         ],
+         [
+          "♠",
+          "violin"
+         ],
+         [
+          "☂",
+          "pepper"
+         ]
+        ],
+        "perPairMs": 1600,
+        "query": {
+         "q": "target-to-cue",
+         "target": "river"
+        }
+       },
+       "options": [
+        "✿",
+        "★",
+        "◆",
+        "♠"
+       ]
+      },
+      "expected": "★"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:target-to-cue",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "◆",
+      "piano"
+     ],
+     [
+      "★",
+      "river"
+     ],
+     [
+      "✿",
+      "forest"
+     ],
+     [
+      "♠",
+      "violin"
+     ],
+     [
+      "☂",
+      "pepper"
+     ]
+    ],
+    "perPairMs": 1600,
+    "query": {
+     "q": "target-to-cue",
+     "target": "river"
+    }
+   },
+   "options": [
+    "✿",
+    "★",
+    "◆",
+    "♠"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-pairs-target-to-cue-L4-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 4,
+   "question": "Which symbol was paired with \"candle\"?",
+   "correctAnswer": "✿",
+   "explanation": [
+    {
+     "text": "The pairs were: ▲ – glove; ☂ – piano; ■ – rocket; ☾ – ladder; ☀ – stone; ✿ – candle."
+    },
+    {
+     "text": "So the answer is ✿.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "▲",
+          "glove"
+         ],
+         [
+          "☂",
+          "piano"
+         ],
+         [
+          "■",
+          "rocket"
+         ],
+         [
+          "☾",
+          "ladder"
+         ],
+         [
+          "☀",
+          "stone"
+         ],
+         [
+          "✿",
+          "candle"
+         ]
+        ],
+        "perPairMs": 1600,
+        "query": {
+         "q": "target-to-cue",
+         "target": "candle"
+        }
+       },
+       "options": [
+        "■",
+        "▲",
+        "✿",
+        "☂"
+       ]
+      },
+      "expected": "✿"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:target-to-cue",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "▲",
+      "glove"
+     ],
+     [
+      "☂",
+      "piano"
+     ],
+     [
+      "■",
+      "rocket"
+     ],
+     [
+      "☾",
+      "ladder"
+     ],
+     [
+      "☀",
+      "stone"
+     ],
+     [
+      "✿",
+      "candle"
+     ]
+    ],
+    "perPairMs": 1600,
+    "query": {
+     "q": "target-to-cue",
+     "target": "candle"
+    }
+   },
+   "options": [
+    "■",
+    "▲",
+    "✿",
+    "☂"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-pairs-which-pair-L3-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 3,
+   "question": "Which of these pairs did you see?",
+   "correctAnswer": "☂ – lamp",
+   "explanation": [
+    {
+     "text": "The pairs were: ☀ – bread; ♥ – pepper; ▲ – button; ☂ – lamp; ★ – window."
+    },
+    {
+     "text": "So the answer is ☂ – lamp.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "☀",
+          "bread"
+         ],
+         [
+          "♥",
+          "pepper"
+         ],
+         [
+          "▲",
+          "button"
+         ],
+         [
+          "☂",
+          "lamp"
+         ],
+         [
+          "★",
+          "window"
+         ]
+        ],
+        "perPairMs": 1600,
+        "query": {
+         "q": "which-pair"
+        }
+       },
+       "options": [
+        "☀ – window",
+        "▲ – lamp",
+        "♥ – bread",
+        "☂ – lamp"
+       ]
+      },
+      "expected": "☂ – lamp"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:which-pair",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "☀",
+      "bread"
+     ],
+     [
+      "♥",
+      "pepper"
+     ],
+     [
+      "▲",
+      "button"
+     ],
+     [
+      "☂",
+      "lamp"
+     ],
+     [
+      "★",
+      "window"
+     ]
+    ],
+    "perPairMs": 1600,
+    "query": {
+     "q": "which-pair"
+    }
+   },
+   "options": [
+    "☀ – window",
+    "▲ – lamp",
+    "♥ – bread",
+    "☂ – lamp"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-pairs-which-pair-L4-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 4,
+   "question": "Which of these pairs did you see?",
+   "correctAnswer": "▲ – stone",
+   "explanation": [
+    {
+     "text": "The pairs were: ♥ – button; ▲ – stone; ♠ – chair; ☀ – river; ✿ – violin; ♣ – tiger."
+    },
+    {
+     "text": "So the answer is ▲ – stone.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "♥",
+          "button"
+         ],
+         [
+          "▲",
+          "stone"
+         ],
+         [
+          "♠",
+          "chair"
+         ],
+         [
+          "☀",
+          "river"
+         ],
+         [
+          "✿",
+          "violin"
+         ],
+         [
+          "♣",
+          "tiger"
+         ]
+        ],
+        "perPairMs": 1600,
+        "query": {
+         "q": "which-pair"
+        }
+       },
+       "options": [
+        "▲ – river",
+        "▲ – stone",
+        "♠ – violin",
+        "✿ – river"
+       ]
+      },
+      "expected": "▲ – stone"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:which-pair",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "♥",
+      "button"
+     ],
+     [
+      "▲",
+      "stone"
+     ],
+     [
+      "♠",
+      "chair"
+     ],
+     [
+      "☀",
+      "river"
+     ],
+     [
+      "✿",
+      "violin"
+     ],
+     [
+      "♣",
+      "tiger"
+     ]
+    ],
+    "perPairMs": 1600,
+    "query": {
+     "q": "which-pair"
+    }
+   },
+   "options": [
+    "▲ – river",
+    "▲ – stone",
+    "♠ – violin",
+    "✿ – river"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-pairs-which-pair-L5-0",
+   "category": "memory",
+   "subtype": "pair-recall",
+   "difficulty": 5,
+   "question": "Which of these pairs did you see?",
+   "correctAnswer": "✿ – candle",
+   "explanation": [
+    {
+     "text": "The pairs were: ■ – pencil; ☂ – mirror; ☀ – rocket; ◆ – window; ♠ – apple; ✿ – candle."
+    },
+    {
+     "text": "So the answer is ✿ – candle.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "pairs",
+        "pairs": [
+         [
+          "■",
+          "pencil"
+         ],
+         [
+          "☂",
+          "mirror"
+         ],
+         [
+          "☀",
+          "rocket"
+         ],
+         [
+          "◆",
+          "window"
+         ],
+         [
+          "♠",
+          "apple"
+         ],
+         [
+          "✿",
+          "candle"
+         ]
+        ],
+        "perPairMs": 1300,
+        "query": {
+         "q": "which-pair"
+        }
+       },
+       "options": [
+        "■ – candle",
+        "☂ – pencil",
+        "✿ – candle",
+        "■ – apple"
+       ]
+      },
+      "expected": "✿ – candle"
+     }
+    }
+   ],
+   "solvingMethod": "Link each symbol and word with a quick mental picture.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:pairs:which-pair",
+   "data": {
+    "kind": "pairs",
+    "pairs": [
+     [
+      "■",
+      "pencil"
+     ],
+     [
+      "☂",
+      "mirror"
+     ],
+     [
+      "☀",
+      "rocket"
+     ],
+     [
+      "◆",
+      "window"
+     ],
+     [
+      "♠",
+      "apple"
+     ],
+     [
+      "✿",
+      "candle"
+     ]
+    ],
+    "perPairMs": 1300,
+    "query": {
+     "q": "which-pair"
+    }
+   },
+   "options": [
+    "■ – candle",
+    "☂ – pencil",
+    "✿ – candle",
+    "■ – apple"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-ascending-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Type the digits from smallest to largest.",
+   "correctAnswer": "0 2 3 5 6 9",
+   "explanation": [
+    {
+     "text": "The list was: 6 2 0 5 9 3."
+    },
+    {
+     "text": "So the answer is 0 2 3 5 6 9.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "sort-asc",
+       "items": [
+        "6",
+        "2",
+        "0",
+        "5",
+        "9",
+        "3"
+       ]
+      },
+      "expected": "0 2 3 5 6 9"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:ascending",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "6",
+     "2",
+     "0",
+     "5",
+     "9",
+     "3"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "ascending"
+    }
+   },
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-ascending-L5-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 5,
+   "question": "Type the digits from smallest to largest.",
+   "correctAnswer": "0 2 3 4 5 8 9",
+   "explanation": [
+    {
+     "text": "The list was: 9 3 2 0 5 8 4."
+    },
+    {
+     "text": "So the answer is 0 2 3 4 5 8 9.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "sort-asc",
+       "items": [
+        "9",
+        "3",
+        "2",
+        "0",
+        "5",
+        "8",
+        "4"
+       ]
+      },
+      "expected": "0 2 3 4 5 8 9"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:ascending",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "9",
+     "3",
+     "2",
+     "0",
+     "5",
+     "8",
+     "4"
+    ],
+    "perItemMs": 800,
+    "query": {
+     "q": "ascending"
+    }
+   },
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-at-position-L1-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 1,
+   "question": "Which item was 4th in the list?",
+   "correctAnswer": "Z",
+   "explanation": [
+    {
+     "text": "The list was: C V R Z."
+    },
+    {
+     "text": "So the answer is Z.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "C",
+         "V",
+         "R",
+         "Z"
+        ],
+        "perItemMs": 1200,
+        "query": {
+         "q": "at-position",
+         "pos": 3
+        }
+       },
+       "options": [
+        "V",
+        "R",
+        "C",
+        "Z"
+       ]
+      },
+      "expected": "Z"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:at-position",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "C",
+     "V",
+     "R",
+     "Z"
+    ],
+    "perItemMs": 1200,
+    "query": {
+     "q": "at-position",
+     "pos": 3
+    }
+   },
+   "options": [
+    "V",
+    "R",
+    "C",
+    "Z"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "memory-sequence-at-position-L2-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 2,
+   "question": "Which item was 5th in the list?",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "The list was: 6 2 1 7 5."
+    },
+    {
+     "text": "So the answer is 5.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "digits",
+        "items": [
+         "6",
+         "2",
+         "1",
+         "7",
+         "5"
+        ],
+        "perItemMs": 1100,
+        "query": {
+         "q": "at-position",
+         "pos": 4
+        }
+       },
+       "options": [
+        "2",
+        "7",
+        "5",
+        "1"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:at-position",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "6",
+     "2",
+     "1",
+     "7",
+     "5"
+    ],
+    "perItemMs": 1100,
+    "query": {
+     "q": "at-position",
+     "pos": 4
+    }
+   },
+   "options": [
+    "2",
+    "7",
+    "5",
+    "1"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-sequence-at-position-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "Which item was 5th in the list?",
+   "correctAnswer": "bread",
+   "explanation": [
+    {
+     "text": "The list was: garden chair basket candle bread."
+    },
+    {
+     "text": "So the answer is bread.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "garden",
+         "chair",
+         "basket",
+         "candle",
+         "bread"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "at-position",
+         "pos": 4
+        }
+       },
+       "options": [
+        "bread",
+        "basket",
+        "candle",
+        "chair"
+       ]
+      },
+      "expected": "bread"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:at-position",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "garden",
+     "chair",
+     "basket",
+     "candle",
+     "bread"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "at-position",
+     "pos": 4
+    }
+   },
+   "options": [
+    "bread",
+    "basket",
+    "candle",
+    "chair"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-backward-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "Type the digits in reverse order (last one first).",
+   "correctAnswer": "2 6 7 8 0",
+   "explanation": [
+    {
+     "text": "The list was: 0 8 7 6 2."
+    },
+    {
+     "text": "So the answer is 2 6 7 8 0.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "reverse",
+       "items": [
+        "0",
+        "8",
+        "7",
+        "6",
+        "2"
+       ]
+      },
+      "expected": "2 6 7 8 0"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:backward",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "0",
+     "8",
+     "7",
+     "6",
+     "2"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "backward"
+    }
+   },
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-backward-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Type the digits in reverse order (last one first).",
+   "correctAnswer": "2 9 7 0 6 4",
+   "explanation": [
+    {
+     "text": "The list was: 4 6 0 7 9 2."
+    },
+    {
+     "text": "So the answer is 2 9 7 0 6 4.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "reverse",
+       "items": [
+        "4",
+        "6",
+        "0",
+        "7",
+        "9",
+        "2"
+       ]
+      },
+      "expected": "2 9 7 0 6 4"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:backward",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "4",
+     "6",
+     "0",
+     "7",
+     "9",
+     "2"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "backward"
+    }
+   },
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-backward-L5-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 5,
+   "question": "Type the letters in reverse order (last one first).",
+   "correctAnswer": "N G C K B W P",
+   "explanation": [
+    {
+     "text": "The list was: P W B K C G N."
+    },
+    {
+     "text": "So the answer is N G C K B W P.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "reverse",
+       "items": [
+        "P",
+        "W",
+        "B",
+        "K",
+        "C",
+        "G",
+        "N"
+       ]
+      },
+      "expected": "N G C K B W P"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:backward",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "P",
+     "W",
+     "B",
+     "K",
+     "C",
+     "G",
+     "N"
+    ],
+    "perItemMs": 800,
+    "query": {
+     "q": "backward"
+    }
+   },
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-came-after-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "Which item came straight after \"H\"?",
+   "correctAnswer": "T",
+   "explanation": [
+    {
+     "text": "The list was: Z V H T G W."
+    },
+    {
+     "text": "So the answer is T.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "Z",
+         "V",
+         "H",
+         "T",
+         "G",
+         "W"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "came-after",
+         "item": "H"
+        }
+       },
+       "options": [
+        "G",
+        "Z",
+        "V",
+        "T"
+       ]
+      },
+      "expected": "T"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:came-after",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "Z",
+     "V",
+     "H",
+     "T",
+     "G",
+     "W"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "came-after",
+     "item": "H"
+    }
+   },
+   "options": [
+    "G",
+    "Z",
+    "V",
+    "T"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-came-after-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Which item came straight after \"T\"?",
+   "correctAnswer": "F",
+   "explanation": [
+    {
+     "text": "The list was: G T F J M D K."
+    },
+    {
+     "text": "So the answer is F.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "G",
+         "T",
+         "F",
+         "J",
+         "M",
+         "D",
+         "K"
+        ],
+        "perItemMs": 900,
+        "query": {
+         "q": "came-after",
+         "item": "T"
+        }
+       },
+       "options": [
+        "G",
+        "D",
+        "F",
+        "K"
+       ]
+      },
+      "expected": "F"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:came-after",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "G",
+     "T",
+     "F",
+     "J",
+     "M",
+     "D",
+     "K"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "came-after",
+     "item": "T"
+    }
+   },
+   "options": [
+    "G",
+    "D",
+    "F",
+    "K"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-came-after-L5-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 5,
+   "question": "Which item came straight after \"candle\"?",
+   "correctAnswer": "glove",
+   "explanation": [
+    {
+     "text": "The list was: button candle glove stone piano pencil violin."
+    },
+    {
+     "text": "So the answer is glove.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "button",
+         "candle",
+         "glove",
+         "stone",
+         "piano",
+         "pencil",
+         "violin"
+        ],
+        "perItemMs": 800,
+        "query": {
+         "q": "came-after",
+         "item": "candle"
+        }
+       },
+       "options": [
+        "glove",
+        "piano",
+        "stone",
+        "pencil"
+       ]
+      },
+      "expected": "glove"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:came-after",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "button",
+     "candle",
+     "glove",
+     "stone",
+     "piano",
+     "pencil",
+     "violin"
+    ],
+    "perItemMs": 800,
+    "query": {
+     "q": "came-after",
+     "item": "candle"
+    }
+   },
+   "options": [
+    "glove",
+    "piano",
+    "stone",
+    "pencil"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-came-first-L2-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 2,
+   "question": "Which of these came earliest in the list?",
+   "correctAnswer": "M",
+   "explanation": [
+    {
+     "text": "The list was: M X F P C."
+    },
+    {
+     "text": "So the answer is M.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "M",
+         "X",
+         "F",
+         "P",
+         "C"
+        ],
+        "perItemMs": 1100,
+        "query": {
+         "q": "came-first"
+        }
+       },
+       "options": [
+        "C",
+        "P",
+        "M",
+        "F"
+       ]
+      },
+      "expected": "M"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:came-first",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "M",
+     "X",
+     "F",
+     "P",
+     "C"
+    ],
+    "perItemMs": 1100,
+    "query": {
+     "q": "came-first"
+    }
+   },
+   "options": [
+    "C",
+    "P",
+    "M",
+    "F"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-sequence-came-first-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "Which of these came earliest in the list?",
+   "correctAnswer": "pencil",
+   "explanation": [
+    {
+     "text": "The list was: pencil ladder violin piano garden."
+    },
+    {
+     "text": "So the answer is pencil.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "pencil",
+         "ladder",
+         "violin",
+         "piano",
+         "garden"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "came-first"
+        }
+       },
+       "options": [
+        "piano",
+        "pencil",
+        "violin",
+        "garden"
+       ]
+      },
+      "expected": "pencil"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:came-first",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "pencil",
+     "ladder",
+     "violin",
+     "piano",
+     "garden"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "came-first"
+    }
+   },
+   "options": [
+    "piano",
+    "pencil",
+    "violin",
+    "garden"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-came-first-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Which of these came earliest in the list?",
+   "correctAnswer": "basket",
+   "explanation": [
+    {
+     "text": "The list was: basket mirror pencil carpet pepper violin."
+    },
+    {
+     "text": "So the answer is basket.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "basket",
+         "mirror",
+         "pencil",
+         "carpet",
+         "pepper",
+         "violin"
+        ],
+        "perItemMs": 900,
+        "query": {
+         "q": "came-first"
+        }
+       },
+       "options": [
+        "pencil",
+        "violin",
+        "carpet",
+        "basket"
+       ]
+      },
+      "expected": "basket"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:came-first",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "basket",
+     "mirror",
+     "pencil",
+     "carpet",
+     "pepper",
+     "violin"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "came-first"
+    }
+   },
+   "options": [
+    "pencil",
+    "violin",
+    "carpet",
+    "basket"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-count-even-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "How many of the digits were even?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "The list was: 6 9 8 3 4 2."
+    },
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "digits",
+        "items": [
+         "6",
+         "9",
+         "8",
+         "3",
+         "4",
+         "2"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "count-even"
+        }
+       },
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:count-even",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "6",
+     "9",
+     "8",
+     "3",
+     "4",
+     "2"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "count-even"
+    }
+   },
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-count-even-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "How many of the digits were even?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "The list was: 7 3 9 6 8 0 1."
+    },
+    {
+     "text": "So the answer is 3.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "digits",
+        "items": [
+         "7",
+         "3",
+         "9",
+         "6",
+         "8",
+         "0",
+         "1"
+        ],
+        "perItemMs": 900,
+        "query": {
+         "q": "count-even"
+        }
+       },
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:count-even",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "7",
+     "3",
+     "9",
+     "6",
+     "8",
+     "0",
+     "1"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "count-even"
+    }
+   },
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-count-even-L5-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 5,
+   "question": "How many of the digits were even?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "The list was: 8 1 4 5 3 7 6 0."
+    },
+    {
+     "text": "So the answer is 4.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "digits",
+        "items": [
+         "8",
+         "1",
+         "4",
+         "5",
+         "3",
+         "7",
+         "6",
+         "0"
+        ],
+        "perItemMs": 800,
+        "query": {
+         "q": "count-even"
+        }
+       },
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:count-even",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "8",
+     "1",
+     "4",
+     "5",
+     "3",
+     "7",
+     "6",
+     "0"
+    ],
+    "perItemMs": 800,
+    "query": {
+     "q": "count-even"
+    }
+   },
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-forward-L1-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 1,
+   "question": "Type the letters in the order you saw them.",
+   "correctAnswer": "X H G K",
+   "explanation": [
+    {
+     "text": "The list was: X H G K."
+    },
+    {
+     "text": "So the answer is X H G K.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "X",
+         "H",
+         "G",
+         "K"
+        ],
+        "perItemMs": 1200,
+        "query": {
+         "q": "forward"
+        }
+       }
+      },
+      "expected": "X H G K"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:forward",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "X",
+     "H",
+     "G",
+     "K"
+    ],
+    "perItemMs": 1200,
+    "query": {
+     "q": "forward"
+    }
+   },
+   "timeLimit": 45
+  },
+  {
+   "id": "memory-sequence-forward-L2-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 2,
+   "question": "Type the words in the order you saw them.",
+   "correctAnswer": "bread button chair river",
+   "explanation": [
+    {
+     "text": "The list was: bread button chair river."
+    },
+    {
+     "text": "So the answer is bread button chair river.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "bread",
+         "button",
+         "chair",
+         "river"
+        ],
+        "perItemMs": 1100,
+        "query": {
+         "q": "forward"
+        }
+       }
+      },
+      "expected": "bread button chair river"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:forward",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "bread",
+     "button",
+     "chair",
+     "river"
+    ],
+    "perItemMs": 1100,
+    "query": {
+     "q": "forward"
+    }
+   },
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-sequence-forward-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "Type the words in the order you saw them.",
+   "correctAnswer": "garden lamp violin cloud piano",
+   "explanation": [
+    {
+     "text": "The list was: garden lamp violin cloud piano."
+    },
+    {
+     "text": "So the answer is garden lamp violin cloud piano.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "garden",
+         "lamp",
+         "violin",
+         "cloud",
+         "piano"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "forward"
+        }
+       }
+      },
+      "expected": "garden lamp violin cloud piano"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:forward",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "garden",
+     "lamp",
+     "violin",
+     "cloud",
+     "piano"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "forward"
+    }
+   },
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-not-shown-L1-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 1,
+   "question": "Which of these was NOT in the list?",
+   "correctAnswer": "B",
+   "explanation": [
+    {
+     "text": "The list was: Z C T P."
+    },
+    {
+     "text": "So the answer is B.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "Z",
+         "C",
+         "T",
+         "P"
+        ],
+        "perItemMs": 1200,
+        "query": {
+         "q": "not-shown"
+        }
+       },
+       "options": [
+        "T",
+        "B",
+        "Z",
+        "C"
+       ]
+      },
+      "expected": "B"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:not-shown",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "Z",
+     "C",
+     "T",
+     "P"
+    ],
+    "perItemMs": 1200,
+    "query": {
+     "q": "not-shown"
+    }
+   },
+   "options": [
+    "T",
+    "B",
+    "Z",
+    "C"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "memory-sequence-not-shown-L2-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 2,
+   "question": "Which of these was NOT in the list?",
+   "correctAnswer": "W",
+   "explanation": [
+    {
+     "text": "The list was: K C B N L."
+    },
+    {
+     "text": "So the answer is W.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "K",
+         "C",
+         "B",
+         "N",
+         "L"
+        ],
+        "perItemMs": 1100,
+        "query": {
+         "q": "not-shown"
+        }
+       },
+       "options": [
+        "W",
+        "L",
+        "N",
+        "B"
+       ]
+      },
+      "expected": "W"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:not-shown",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "K",
+     "C",
+     "B",
+     "N",
+     "L"
+    ],
+    "perItemMs": 1100,
+    "query": {
+     "q": "not-shown"
+    }
+   },
+   "options": [
+    "W",
+    "L",
+    "N",
+    "B"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-sequence-not-shown-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "Which of these was NOT in the list?",
+   "correctAnswer": "violin",
+   "explanation": [
+    {
+     "text": "The list was: tiger window basket cloud carpet."
+    },
+    {
+     "text": "So the answer is violin.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "tiger",
+         "window",
+         "basket",
+         "cloud",
+         "carpet"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "not-shown"
+        }
+       },
+       "options": [
+        "carpet",
+        "violin",
+        "window",
+        "basket"
+       ]
+      },
+      "expected": "violin"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:not-shown",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "tiger",
+     "window",
+     "basket",
+     "cloud",
+     "carpet"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "not-shown"
+    }
+   },
+   "options": [
+    "carpet",
+    "violin",
+    "window",
+    "basket"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-not-shown-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Which of these was NOT in the list?",
+   "correctAnswer": "glove",
+   "explanation": [
+    {
+     "text": "The list was: candle apple chair bottle pepper garden."
+    },
+    {
+     "text": "So the answer is glove.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "words",
+        "items": [
+         "candle",
+         "apple",
+         "chair",
+         "bottle",
+         "pepper",
+         "garden"
+        ],
+        "perItemMs": 900,
+        "query": {
+         "q": "not-shown"
+        }
+       },
+       "options": [
+        "apple",
+        "candle",
+        "glove",
+        "pepper"
+       ]
+      },
+      "expected": "glove"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:not-shown",
+   "data": {
+    "kind": "sequence",
+    "content": "words",
+    "items": [
+     "candle",
+     "apple",
+     "chair",
+     "bottle",
+     "pepper",
+     "garden"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "not-shown"
+    }
+   },
+   "options": [
+    "apple",
+    "candle",
+    "glove",
+    "pepper"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-odd-positions-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Type only the 1st, 3rd, 5th … letters, in order.",
+   "correctAnswer": "P V C",
+   "explanation": [
+    {
+     "text": "The list was: P L V H C R."
+    },
+    {
+     "text": "So the answer is P V C.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "odd-positions",
+       "items": [
+        "P",
+        "L",
+        "V",
+        "H",
+        "C",
+        "R"
+       ]
+      },
+      "expected": "P V C"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:odd-positions",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "P",
+     "L",
+     "V",
+     "H",
+     "C",
+     "R"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "odd-positions"
+    }
+   },
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-odd-positions-L5-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 5,
+   "question": "Type only the 1st, 3rd, 5th … letters, in order.",
+   "correctAnswer": "H Z L S",
+   "explanation": [
+    {
+     "text": "The list was: H K Z F L P S."
+    },
+    {
+     "text": "So the answer is H Z L S.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "odd-positions",
+       "items": [
+        "H",
+        "K",
+        "Z",
+        "F",
+        "L",
+        "P",
+        "S"
+       ]
+      },
+      "expected": "H Z L S"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:odd-positions",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "H",
+     "K",
+     "Z",
+     "F",
+     "L",
+     "P",
+     "S"
+    ],
+    "perItemMs": 800,
+    "query": {
+     "q": "odd-positions"
+    }
+   },
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-plus-one-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "Type each digit plus one, in the order shown (9 becomes 0).",
+   "correctAnswer": "7 2 9 1 4 6",
+   "explanation": [
+    {
+     "text": "The list was: 6 1 8 0 3 5."
+    },
+    {
+     "text": "So the answer is 7 2 9 1 4 6.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "plus-one",
+       "items": [
+        "6",
+        "1",
+        "8",
+        "0",
+        "3",
+        "5"
+       ]
+      },
+      "expected": "7 2 9 1 4 6"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:plus-one",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "6",
+     "1",
+     "8",
+     "0",
+     "3",
+     "5"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "plus-one"
+    }
+   },
+   "timeLimit": 90
+  },
+  {
+   "id": "memory-sequence-plus-one-L5-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 5,
+   "question": "Type each digit plus one, in the order shown (9 becomes 0).",
+   "correctAnswer": "6 3 5 4 1 2 0",
+   "explanation": [
+    {
+     "text": "The list was: 5 2 4 3 0 1 9."
+    },
+    {
+     "text": "So the answer is 6 3 5 4 1 2 0.",
+     "check": {
+      "kind": "list-op",
+      "input": {
+       "op": "plus-one",
+       "items": [
+        "5",
+        "2",
+        "4",
+        "3",
+        "0",
+        "1",
+        "9"
+       ]
+      },
+      "expected": "6 3 5 4 1 2 0"
+     }
+    }
+   ],
+   "solvingMethod": "Rehearse the list silently, then transform it one item at a time.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:plus-one",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "5",
+     "2",
+     "4",
+     "3",
+     "0",
+     "1",
+     "9"
+    ],
+    "perItemMs": 800,
+    "query": {
+     "q": "plus-one"
+    }
+   },
+   "timeLimit": 120
+  },
+  {
+   "id": "memory-sequence-position-of-L2-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 2,
+   "question": "In which position was \"Z\"?",
+   "correctAnswer": "2nd",
+   "explanation": [
+    {
+     "text": "The list was: B Z F X W."
+    },
+    {
+     "text": "So the answer is 2nd.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "B",
+         "Z",
+         "F",
+         "X",
+         "W"
+        ],
+        "perItemMs": 1100,
+        "query": {
+         "q": "position-of",
+         "item": "Z"
+        }
+       },
+       "options": [
+        "4th",
+        "1st",
+        "2nd",
+        "5th"
+       ]
+      },
+      "expected": "2nd"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:position-of",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "B",
+     "Z",
+     "F",
+     "X",
+     "W"
+    ],
+    "perItemMs": 1100,
+    "query": {
+     "q": "position-of",
+     "item": "Z"
+    }
+   },
+   "options": [
+    "4th",
+    "1st",
+    "2nd",
+    "5th"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "memory-sequence-position-of-L3-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 3,
+   "question": "In which position was \"0\"?",
+   "correctAnswer": "4th",
+   "explanation": [
+    {
+     "text": "The list was: 8 2 5 0 6 3."
+    },
+    {
+     "text": "So the answer is 4th.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "digits",
+        "items": [
+         "8",
+         "2",
+         "5",
+         "0",
+         "6",
+         "3"
+        ],
+        "perItemMs": 1000,
+        "query": {
+         "q": "position-of",
+         "item": "0"
+        }
+       },
+       "options": [
+        "6th",
+        "4th",
+        "1st",
+        "5th"
+       ]
+      },
+      "expected": "4th"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:position-of",
+   "data": {
+    "kind": "sequence",
+    "content": "digits",
+    "items": [
+     "8",
+     "2",
+     "5",
+     "0",
+     "6",
+     "3"
+    ],
+    "perItemMs": 1000,
+    "query": {
+     "q": "position-of",
+     "item": "0"
+    }
+   },
+   "options": [
+    "6th",
+    "4th",
+    "1st",
+    "5th"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "memory-sequence-position-of-L4-0",
+   "category": "memory",
+   "subtype": "sequence-recall",
+   "difficulty": 4,
+   "question": "In which position was \"Z\"?",
+   "correctAnswer": "1st",
+   "explanation": [
+    {
+     "text": "The list was: Z P S K V W J."
+    },
+    {
+     "text": "So the answer is 1st.",
+     "check": {
+      "kind": "memory-answer",
+      "input": {
+       "spec": {
+        "kind": "sequence",
+        "content": "letters",
+        "items": [
+         "Z",
+         "P",
+         "S",
+         "K",
+         "V",
+         "W",
+         "J"
+        ],
+        "perItemMs": 900,
+        "query": {
+         "q": "position-of",
+         "item": "Z"
+        }
+       },
+       "options": [
+        "4th",
+        "5th",
+        "3rd",
+        "1st"
+       ]
+      },
+      "expected": "1st"
+     }
+    }
+   ],
+   "solvingMethod": "Group the items into chunks of two or three and rehearse them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "memory:sequence:position-of",
+   "data": {
+    "kind": "sequence",
+    "content": "letters",
+    "items": [
+     "Z",
+     "P",
+     "S",
+     "K",
+     "V",
+     "W",
+     "J"
+    ],
+    "perItemMs": 900,
+    "query": {
+     "q": "position-of",
+     "item": "Z"
+    }
+   },
+   "options": [
+    "4th",
+    "5th",
+    "3rd",
+    "1st"
+   ],
+   "timeLimit": 90
+  }
+ ]
+}

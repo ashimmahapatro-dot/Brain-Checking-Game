@@ -1,0 +1,4274 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "numerical",
+ "puzzles": [
+  {
+   "id": "numerical-affine-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 1, 8, 22, 50, 106, ?",
+   "correctAnswer": "218",
+   "explanation": [
+    {
+     "text": "Each term is the previous term × 2, then + 6.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        1,
+        8,
+        22,
+        50
+       ],
+       "expr": "x*2 + (6)"
+      },
+      "expected": [
+       8,
+       22,
+       50,
+       106
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 106 × 2 + 6 = 218.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "106*2 + (6)"
+      },
+      "expected": 218
+     }
+    }
+   ],
+   "solvingMethod": "Try \"multiply, then add\" between neighbouring terms.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:multiply-add",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     1,
+     8,
+     22,
+     50,
+     106
+    ]
+   },
+   "options": [
+    "218",
+    "217",
+    "219",
+    "220"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-affine-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 6, 19, 45, 97, 201, 409, ?",
+   "correctAnswer": "825",
+   "explanation": [
+    {
+     "text": "Each term is the previous term × 2, then + 7.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        6,
+        19,
+        45,
+        97,
+        201
+       ],
+       "expr": "x*2 + (7)"
+      },
+      "expected": [
+       19,
+       45,
+       97,
+       201,
+       409
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 409 × 2 + 7 = 825.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "409*2 + (7)"
+      },
+      "expected": 825
+     }
+    }
+   ],
+   "solvingMethod": "Try \"multiply, then add\" between neighbouring terms.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:multiply-add",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     6,
+     19,
+     45,
+     97,
+     201,
+     409
+    ]
+   },
+   "options": [
+    "823",
+    "617",
+    "1650",
+    "825"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-affine-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 2, -1, -7, -19, -43, -91, ?",
+   "correctAnswer": "-187",
+   "explanation": [
+    {
+     "text": "Each term is the previous term × 2, then − 5.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        2,
+        -1,
+        -7,
+        -19,
+        -43
+       ],
+       "expr": "x*2 + (-5)"
+      },
+      "expected": [
+       -1,
+       -7,
+       -19,
+       -43,
+       -91
+      ]
+     }
+    },
+    {
+     "text": "So the next term is -91 × 2 − 5 = -187.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "-91*2 + (-5)"
+      },
+      "expected": -187
+     }
+    }
+   ],
+   "solvingMethod": "Try \"multiply, then add\" between neighbouring terms.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:multiply-add",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     2,
+     -1,
+     -7,
+     -19,
+     -43,
+     -91
+    ]
+   },
+   "options": [
+    "-187",
+    "-189",
+    "-185",
+    "-139"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-alt-add-mul-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 1, 2, 3, 6, 7, 14, ?",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "The steps alternate: ×2, +1, ×2, +1, …",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1 * 2"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The next step is +1: 15.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "14 + 1"
+      },
+      "expected": 15
+     }
+    }
+   ],
+   "solvingMethod": "The operation between neighbours may alternate.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-add-multiply",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     14
+    ]
+   },
+   "options": [
+    "14",
+    "28",
+    "17",
+    "15"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-alt-add-mul-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 4, 5, 15, 16, 48, 49, 147, ?",
+   "correctAnswer": "148",
+   "explanation": [
+    {
+     "text": "The steps alternate: +1, ×3, +1, ×3, …",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "4 + 1"
+      },
+      "expected": 5
+     }
+    },
+    {
+     "text": "The next step is +1: 148.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "147 + 1"
+      },
+      "expected": 148
+     }
+    }
+   ],
+   "solvingMethod": "The operation between neighbours may alternate.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-add-multiply",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     4,
+     5,
+     15,
+     16,
+     48,
+     49,
+     147
+    ]
+   },
+   "options": [
+    "343",
+    "246",
+    "147",
+    "148"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-alt-add-mul-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 4, 12, 16, 48, 52, 156, 160, ?",
+   "correctAnswer": "480",
+   "explanation": [
+    {
+     "text": "The steps alternate: ×3, +4, ×3, +4, …",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "4 * 3"
+      },
+      "expected": 12
+     }
+    },
+    {
+     "text": "The next step is ×3: 480.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "160 * 3"
+      },
+      "expected": 480
+     }
+    }
+   ],
+   "solvingMethod": "The operation between neighbours may alternate.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-add-multiply",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     4,
+     12,
+     16,
+     48,
+     52,
+     156,
+     160
+    ]
+   },
+   "options": [
+    "164",
+    "478",
+    "168",
+    "480"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-alt-add-sub-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 18, 26, 22, 30, 26, 34, 30, ?",
+   "correctAnswer": "38",
+   "explanation": [
+    {
+     "text": "The steps alternate: +8, −4, +8, −4, …",
+     "check": {
+      "kind": "differences",
+      "input": [
+       18,
+       26,
+       22,
+       30,
+       26,
+       34,
+       30
+      ],
+      "expected": [
+       8,
+       -4,
+       8,
+       -4,
+       8,
+       -4
+      ]
+     }
+    },
+    {
+     "text": "The next step is +8: 30 + 8 = 38.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "30 + 8"
+      },
+      "expected": 38
+     }
+    }
+   ],
+   "solvingMethod": "The step between neighbours may alternate.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-differences",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     18,
+     26,
+     22,
+     30,
+     26,
+     34,
+     30
+    ]
+   },
+   "options": [
+    "40",
+    "38",
+    "39",
+    "34"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-alt-add-sub-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 8, 13, 9, 14, 10, 15, 11, ?",
+   "correctAnswer": "16",
+   "explanation": [
+    {
+     "text": "The steps alternate: +5, −4, +5, −4, …",
+     "check": {
+      "kind": "differences",
+      "input": [
+       8,
+       13,
+       9,
+       14,
+       10,
+       15,
+       11
+      ],
+      "expected": [
+       5,
+       -4,
+       5,
+       -4,
+       5,
+       -4
+      ]
+     }
+    },
+    {
+     "text": "The next step is +5: 11 + 5 = 16.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "11 + 5"
+      },
+      "expected": 16
+     }
+    }
+   ],
+   "solvingMethod": "The step between neighbours may alternate.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-differences",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     8,
+     13,
+     9,
+     14,
+     10,
+     15,
+     11
+    ]
+   },
+   "options": [
+    "14",
+    "12",
+    "32",
+    "16"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-alt-mul-div-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 48, 240, 120, 600, 300, 1500, 750, ?",
+   "correctAnswer": "3750",
+   "explanation": [
+    {
+     "text": "The steps alternate: ×5, ÷2, ×5, ÷2, …",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       48,
+       240,
+       120,
+       600,
+       300,
+       1500,
+       750
+      ],
+      "expected": [
+       5,
+       0.5,
+       5,
+       0.5,
+       5,
+       0.5
+      ]
+     }
+    },
+    {
+     "text": "The next step is ×5: 750 × 5 = 3750.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "750 * 5"
+      },
+      "expected": 3750
+     }
+    }
+   ],
+   "solvingMethod": "Look for alternating multiply and divide steps.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-ratios",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     48,
+     240,
+     120,
+     600,
+     300,
+     1500,
+     750
+    ]
+   },
+   "options": [
+    "3000",
+    "3750",
+    "3748",
+    "3752"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-alt-mul-div-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 243, 972, 324, 1296, 432, 1728, 576, ?",
+   "correctAnswer": "2304",
+   "explanation": [
+    {
+     "text": "The steps alternate: ×4, ÷3, ×4, ÷3, …",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       243,
+       972,
+       324,
+       1296,
+       432,
+       1728,
+       576
+      ],
+      "expected": [
+       4,
+       0.3333333333333333,
+       4,
+       0.3333333333333333,
+       4,
+       0.3333333333333333
+      ]
+     }
+    },
+    {
+     "text": "The next step is ×4: 576 × 4 = 2304.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "576 * 4"
+      },
+      "expected": 2304
+     }
+    }
+   ],
+   "solvingMethod": "Look for alternating multiply and divide steps.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:alternating-ratios",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     243,
+     972,
+     324,
+     1296,
+     432,
+     1728,
+     576
+    ]
+   },
+   "options": [
+    "2305",
+    "2304",
+    "1152",
+    "2306"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-arith-L1-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 1,
+   "question": "What number comes next? 12, 20, 28, 36, 44, ?",
+   "correctAnswer": "52",
+   "explanation": [
+    {
+     "text": "The difference between neighbouring terms is always 8.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       12,
+       20,
+       28,
+       36,
+       44
+      ],
+      "expected": [
+       8,
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 44 + 8 = 52.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "44 + (8)"
+      },
+      "expected": 52
+     }
+    }
+   ],
+   "solvingMethod": "Look at the difference between neighbouring terms.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:arithmetic",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     12,
+     20,
+     28,
+     36,
+     44
+    ]
+   },
+   "options": [
+    "52",
+    "60",
+    "54",
+    "44"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "numerical-arith-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 22, 29, 36, 43, 50, 57, ?",
+   "correctAnswer": "64",
+   "explanation": [
+    {
+     "text": "The difference between neighbouring terms is always 7.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       22,
+       29,
+       36,
+       43,
+       50,
+       57
+      ],
+      "expected": [
+       7,
+       7,
+       7,
+       7,
+       7
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 57 + 7 = 64.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "57 + (7)"
+      },
+      "expected": 64
+     }
+    }
+   ],
+   "solvingMethod": "Look at the difference between neighbouring terms.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:arithmetic",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     22,
+     29,
+     36,
+     43,
+     50,
+     57
+    ]
+   },
+   "options": [
+    "57",
+    "71",
+    "64",
+    "63"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-cubic-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 12, 31, 68, 129, 220, 347, ?",
+   "correctAnswer": "516",
+   "explanation": [
+    {
+     "text": "The terms are 2³, 3³, … 7³ + 4.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "expr": "x^3 + (4)"
+      },
+      "expected": [
+       12,
+       31,
+       68,
+       129,
+       220,
+       347
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 8³ + 4 = 516.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "8^3 + (4)"
+      },
+      "expected": 516
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the cube numbers.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:cubes-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     12,
+     31,
+     68,
+     129,
+     220,
+     347
+    ]
+   },
+   "options": [
+    "1032",
+    "601",
+    "516",
+    "474"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-cubic-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 68, 129, 220, 347, 516, 733, ?",
+   "correctAnswer": "1004",
+   "explanation": [
+    {
+     "text": "The terms are 4³, 5³, … 9³ + 4.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "expr": "x^3 + (4)"
+      },
+      "expected": [
+       68,
+       129,
+       220,
+       347,
+       516,
+       733
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 10³ + 4 = 1004.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "10^3 + (4)"
+      },
+      "expected": 1004
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the cube numbers.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:cubes-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     68,
+     129,
+     220,
+     347,
+     516,
+     733
+    ]
+   },
+   "options": [
+    "2008",
+    "1221",
+    "1004",
+    "950"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-diff-fibonacci-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 8, 9, 10, 12, 15, 20, 28, ?",
+   "correctAnswer": "41",
+   "explanation": [
+    {
+     "text": "The differences are 1, 1, 2, 3, 5, 8: each is the sum of the two before it.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       8,
+       9,
+       10,
+       12,
+       15,
+       20,
+       28
+      ],
+      "expected": [
+       1,
+       1,
+       2,
+       3,
+       5,
+       8
+      ]
+     }
+    },
+    {
+     "text": "So the next difference is 5 + 8 = 13.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "5 + 8"
+      },
+      "expected": 13
+     }
+    },
+    {
+     "text": "So the next term is 28 + 13 = 41.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "28 + 13"
+      },
+      "expected": 41
+     }
+    }
+   ],
+   "solvingMethod": "Look at the differences and how they relate to each other.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:fibonacci-differences",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     8,
+     9,
+     10,
+     12,
+     15,
+     20,
+     28
+    ]
+   },
+   "options": [
+    "41",
+    "39",
+    "44",
+    "40"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-digit-sum-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 11, 13, 17, 25, 32, ?",
+   "correctAnswer": "37",
+   "explanation": [
+    {
+     "text": "Each term adds the sum of the previous term's digits, e.g. 11 + 2 = 13.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 11,
+      "expected": 2
+     }
+    },
+    {
+     "text": "The digits of 32 add up to 5.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 32,
+      "expected": 5
+     }
+    },
+    {
+     "text": "So the next term is 32 + 5 = 37.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "32 + 5"
+      },
+      "expected": 37
+     }
+    }
+   ],
+   "solvingMethod": "Compare each step with the digits of the previous term.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:add-digit-sum",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     11,
+     13,
+     17,
+     25,
+     32
+    ]
+   },
+   "options": [
+    "37",
+    "46",
+    "38",
+    "35"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-digit-sum-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 39, 51, 57, 69, 84, ?",
+   "correctAnswer": "96",
+   "explanation": [
+    {
+     "text": "Each term adds the sum of the previous term's digits, e.g. 39 + 12 = 51.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 39,
+      "expected": 12
+     }
+    },
+    {
+     "text": "The digits of 84 add up to 12.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 84,
+      "expected": 12
+     }
+    },
+    {
+     "text": "So the next term is 84 + 12 = 96.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "84 + 12"
+      },
+      "expected": 96
+     }
+    }
+   ],
+   "solvingMethod": "Compare each step with the digits of the previous term.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:add-digit-sum",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     39,
+     51,
+     57,
+     69,
+     84
+    ]
+   },
+   "options": [
+    "94",
+    "97",
+    "99",
+    "96"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-fibonacci-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 5, 4, 9, 13, 22, 35, ?",
+   "correctAnswer": "57",
+   "explanation": [
+    {
+     "text": "Each term is the sum of the two before it, e.g. 9 + 13 = 22.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9 + 13"
+      },
+      "expected": 22
+     }
+    },
+    {
+     "text": "So the next term is 22 + 35 = 57.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "22 + 35"
+      },
+      "expected": 57
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the two terms before it.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:fibonacci",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     5,
+     4,
+     9,
+     13,
+     22,
+     35
+    ]
+   },
+   "options": [
+    "61",
+    "55",
+    "48",
+    "57"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-fibonacci-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 1, 8, 9, 17, 26, 43, ?",
+   "correctAnswer": "69",
+   "explanation": [
+    {
+     "text": "Each term is the sum of the two before it, e.g. 9 + 17 = 26.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9 + 17"
+      },
+      "expected": 26
+     }
+    },
+    {
+     "text": "So the next term is 26 + 43 = 69.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "26 + 43"
+      },
+      "expected": 69
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the two terms before it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:fibonacci",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     1,
+     8,
+     9,
+     17,
+     26,
+     43
+    ]
+   },
+   "options": [
+    "69",
+    "70",
+    "138",
+    "52"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-geometric-L1-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 1,
+   "question": "What number comes next? 5, 10, 20, 40, 80, ?",
+   "correctAnswer": "160",
+   "explanation": [
+    {
+     "text": "Each term is 2 times the one before it.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       5,
+       10,
+       20,
+       40,
+       80
+      ],
+      "expected": [
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 80 × 2 = 160.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "80 * 2"
+      },
+      "expected": 160
+     }
+    }
+   ],
+   "solvingMethod": "Divide each term by the one before it.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:geometric",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     5,
+     10,
+     20,
+     40,
+     80
+    ]
+   },
+   "options": [
+    "120",
+    "320",
+    "161",
+    "160"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "numerical-geometric-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 1, 3, 9, 27, 81, ?",
+   "correctAnswer": "243",
+   "explanation": [
+    {
+     "text": "Each term is 3 times the one before it.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       1,
+       3,
+       9,
+       27,
+       81
+      ],
+      "expected": [
+       3,
+       3,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 81 × 3 = 243.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "81 * 3"
+      },
+      "expected": 243
+     }
+    }
+   ],
+   "solvingMethod": "Divide each term by the one before it.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:geometric",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     1,
+     3,
+     9,
+     27,
+     81
+    ]
+   },
+   "options": [
+    "135",
+    "486",
+    "297",
+    "243"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-geometric-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 5, 10, 20, 40, 80, ?",
+   "correctAnswer": "160",
+   "explanation": [
+    {
+     "text": "Each term is 2 times the one before it.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       5,
+       10,
+       20,
+       40,
+       80
+      ],
+      "expected": [
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 80 × 2 = 160.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "80 * 2"
+      },
+      "expected": 160
+     }
+    }
+   ],
+   "solvingMethod": "Divide each term by the one before it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:geometric",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     5,
+     10,
+     20,
+     40,
+     80
+    ]
+   },
+   "options": [
+    "158",
+    "162",
+    "200",
+    "160"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-grid-double-sum-L3-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 3,
+   "question": "In each row, the third number is made from the first two by the same rule. 6, 13, 38   |   20, 12, 64   |   5, 7, ?. What is the missing number?",
+   "correctAnswer": "24",
+   "explanation": [
+    {
+     "text": "In the first row: 2 × (6 + 13) = 38.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*((6)+(13))"
+      },
+      "expected": 38
+     }
+    },
+    {
+     "text": "The second row agrees: 2 × (20 + 12) = 64.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*((20)+(12))"
+      },
+      "expected": 64
+     }
+    },
+    {
+     "text": "So the missing number is 2 × (5 + 7) = 24.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*((5)+(7))"
+      },
+      "expected": 24
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:2(a+b)",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      6,
+      13,
+      38
+     ],
+     [
+      20,
+      12,
+      64
+     ],
+     [
+      5,
+      7,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "29",
+    "24",
+    "35",
+    "23"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-grid-double-sum-L4-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 4,
+   "question": "In each row, the third number is made from the first two by the same rule. 13, 20, 66   |   12, 3, 30   |   10, 3, ?. What is the missing number?",
+   "correctAnswer": "26",
+   "explanation": [
+    {
+     "text": "In the first row: 2 × (13 + 20) = 66.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*((13)+(20))"
+      },
+      "expected": 66
+     }
+    },
+    {
+     "text": "The second row agrees: 2 × (12 + 3) = 30.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*((12)+(3))"
+      },
+      "expected": 30
+     }
+    },
+    {
+     "text": "So the missing number is 2 × (10 + 3) = 26.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*((10)+(3))"
+      },
+      "expected": 26
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:2(a+b)",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      13,
+      20,
+      66
+     ],
+     [
+      12,
+      3,
+      30
+     ],
+     [
+      10,
+      3,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "26",
+    "7",
+    "13",
+    "27"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-grid-product-L2-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 2,
+   "question": "In each row, the third number is made from the first two by the same rule. 4, 11, 44   |   8, 8, 64   |   7, 11, ?. What is the missing number?",
+   "correctAnswer": "77",
+   "explanation": [
+    {
+     "text": "In the first row: 4 × 11 = 44.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(4)*(11)"
+      },
+      "expected": 44
+     }
+    },
+    {
+     "text": "The second row agrees: 8 × 8 = 64.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(8)*(8)"
+      },
+      "expected": 64
+     }
+    },
+    {
+     "text": "So the missing number is 7 × 11 = 77.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(7)*(11)"
+      },
+      "expected": 77
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:a*b",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      4,
+      11,
+      44
+     ],
+     [
+      8,
+      8,
+      64
+     ],
+     [
+      7,
+      11,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "77",
+    "36",
+    "76",
+    "84"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-grid-product-L3-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 3,
+   "question": "In each row, the third number is made from the first two by the same rule. 2, 8, 16   |   11, 7, 77   |   2, 8, ?. What is the missing number?",
+   "correctAnswer": "16",
+   "explanation": [
+    {
+     "text": "In the first row: 2 × 8 = 16.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(2)*(8)"
+      },
+      "expected": 16
+     }
+    },
+    {
+     "text": "The second row agrees: 11 × 7 = 77.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(11)*(7)"
+      },
+      "expected": 77
+     }
+    },
+    {
+     "text": "So the missing number is 2 × 8 = 16.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(2)*(8)"
+      },
+      "expected": 16
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:a*b",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      2,
+      8,
+      16
+     ],
+     [
+      11,
+      7,
+      77
+     ],
+     [
+      2,
+      8,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "20",
+    "16",
+    "18",
+    "-6"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-grid-square-plus-L4-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 4,
+   "question": "In each row, the third number is made from the first two by the same rule. 5, 5, 30   |   8, 12, 76   |   9, 5, ?. What is the missing number?",
+   "correctAnswer": "86",
+   "explanation": [
+    {
+     "text": "In the first row: 5² + 5 = 30.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(5)^2+(5)"
+      },
+      "expected": 30
+     }
+    },
+    {
+     "text": "The second row agrees: 8² + 12 = 76.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(8)^2+(12)"
+      },
+      "expected": 76
+     }
+    },
+    {
+     "text": "So the missing number is 9² + 5 = 86.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(9)^2+(5)"
+      },
+      "expected": 86
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:a^2+b",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      5,
+      5,
+      30
+     ],
+     [
+      8,
+      12,
+      76
+     ],
+     [
+      9,
+      5,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "85",
+    "86",
+    "28",
+    "95"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-grid-square-plus-L5-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 5,
+   "question": "In each row, the third number is made from the first two by the same rule. 9, 2, 83   |   6, 5, 41   |   8, 3, ?. What is the missing number?",
+   "correctAnswer": "67",
+   "explanation": [
+    {
+     "text": "In the first row: 9² + 2 = 83.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(9)^2+(2)"
+      },
+      "expected": 83
+     }
+    },
+    {
+     "text": "The second row agrees: 6² + 5 = 41.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(6)^2+(5)"
+      },
+      "expected": 41
+     }
+    },
+    {
+     "text": "So the missing number is 8² + 3 = 67.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(8)^2+(3)"
+      },
+      "expected": 67
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:a^2+b",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      9,
+      2,
+      83
+     ],
+     [
+      6,
+      5,
+      41
+     ],
+     [
+      8,
+      3,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "5",
+    "66",
+    "67",
+    "68"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-grid-sum-L1-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 1,
+   "question": "In each row, the third number is made from the first two by the same rule. 15, 2, 17   |   18, 9, 27   |   25, 5, ?. What is the missing number?",
+   "correctAnswer": "30",
+   "explanation": [
+    {
+     "text": "In the first row: 15 + 2 = 17.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(15)+(2)"
+      },
+      "expected": 17
+     }
+    },
+    {
+     "text": "The second row agrees: 18 + 9 = 27.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(18)+(9)"
+      },
+      "expected": 27
+     }
+    },
+    {
+     "text": "So the missing number is 25 + 5 = 30.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(25)+(5)"
+      },
+      "expected": 30
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:a+b",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      15,
+      2,
+      17
+     ],
+     [
+      18,
+      9,
+      27
+     ],
+     [
+      25,
+      5,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "60",
+    "125",
+    "31",
+    "30"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "numerical-grid-sum-L2-0",
+   "category": "numerical",
+   "subtype": "number-grid",
+   "difficulty": 2,
+   "question": "In each row, the third number is made from the first two by the same rule. 12, 4, 16   |   18, 13, 31   |   27, 6, ?. What is the missing number?",
+   "correctAnswer": "33",
+   "explanation": [
+    {
+     "text": "In the first row: 12 + 4 = 16.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(12)+(4)"
+      },
+      "expected": 16
+     }
+    },
+    {
+     "text": "The second row agrees: 18 + 13 = 31.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(18)+(13)"
+      },
+      "expected": 31
+     }
+    },
+    {
+     "text": "So the missing number is 27 + 6 = 33.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(27)+(6)"
+      },
+      "expected": 33
+     }
+    }
+   ],
+   "solvingMethod": "Find one rule that works for both complete rows.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:number-grid:a+b",
+   "data": {
+    "kind": "grid",
+    "rows": [
+     [
+      12,
+      4,
+      16
+     ],
+     [
+      18,
+      13,
+      31
+     ],
+     [
+      27,
+      6,
+      null
+     ]
+    ]
+   },
+   "options": [
+    "33",
+    "66",
+    "60",
+    "21"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-interleave-arith-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 13, 6, 10, 9, 7, 12, 4, ?",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "The 1st, 3rd, 5th, 7th terms go up by -3 each time.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       13,
+       10,
+       7,
+       4
+      ],
+      "expected": [
+       -3,
+       -3,
+       -3
+      ]
+     }
+    },
+    {
+     "text": "The 2nd, 4th, 6th terms (6, 9, 12) change by 3 each time.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       6,
+       9,
+       12
+      ],
+      "expected": [
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "text": "The next term is the 8th, in the second series: 12 + (3) = 15.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "12 + (3)"
+      },
+      "expected": 15
+     }
+    }
+   ],
+   "solvingMethod": "Look at every second term separately.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:interleaved-arith-arith",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     13,
+     6,
+     10,
+     9,
+     7,
+     12,
+     4
+    ]
+   },
+   "options": [
+    "16",
+    "14",
+    "30",
+    "15"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-interleave-arith-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 17, 9, 21, 6, 25, 3, 29, ?",
+   "correctAnswer": "0",
+   "explanation": [
+    {
+     "text": "The 1st, 3rd, 5th, 7th terms go up by 4 each time.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       17,
+       21,
+       25,
+       29
+      ],
+      "expected": [
+       4,
+       4,
+       4
+      ]
+     }
+    },
+    {
+     "text": "The 2nd, 4th, 6th terms (9, 6, 3) change by -3 each time.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       9,
+       6,
+       3
+      ],
+      "expected": [
+       -3,
+       -3
+      ]
+     }
+    },
+    {
+     "text": "The next term is the 8th, in the second series: 3 + (-3) = 0.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3 + (-3)"
+      },
+      "expected": 0
+     }
+    }
+   ],
+   "solvingMethod": "Look at every second term separately.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:interleaved-arith-arith",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     17,
+     9,
+     21,
+     6,
+     25,
+     3,
+     29
+    ]
+   },
+   "options": [
+    "55",
+    "0",
+    "-26",
+    "1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-interleave-arith-geo-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 13, 1, 16, 3, 19, 9, 22, ?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "The 1st, 3rd, 5th, 7th terms go up by 3.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       13,
+       16,
+       19,
+       22
+      ],
+      "expected": [
+       3,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "text": "The 2nd, 4th, 6th terms (1, 3, 9) are multiplied by 3 each time.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       1,
+       3,
+       9
+      ],
+      "expected": [
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "text": "The next term is the 8th, in the second series: 9 × 3 = 27.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9 * 3"
+      },
+      "expected": 27
+     }
+    }
+   ],
+   "solvingMethod": "Look at every second term separately.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:interleaved-arith-geo",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     13,
+     1,
+     16,
+     3,
+     19,
+     9,
+     22
+    ]
+   },
+   "options": [
+    "27",
+    "48",
+    "35",
+    "40"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-interleave-arith-geo-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 4, 4, 7, 8, 10, 16, 13, ?",
+   "correctAnswer": "32",
+   "explanation": [
+    {
+     "text": "The 1st, 3rd, 5th, 7th terms go up by 3.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       4,
+       7,
+       10,
+       13
+      ],
+      "expected": [
+       3,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "text": "The 2nd, 4th, 6th terms (4, 8, 16) are multiplied by 2 each time.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       4,
+       8,
+       16
+      ],
+      "expected": [
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "text": "The next term is the 8th, in the second series: 16 × 2 = 32.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "16 * 2"
+      },
+      "expected": 32
+     }
+    }
+   ],
+   "solvingMethod": "Look at every second term separately.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:interleaved-arith-geo",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     4,
+     4,
+     7,
+     8,
+     10,
+     16,
+     13
+    ]
+   },
+   "options": [
+    "30",
+    "64",
+    "34",
+    "32"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-odd-digit-sum-L4-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 4,
+   "question": "Which number does not belong with the others? 614, 172, 910, 613, 109",
+   "correctAnswer": "614",
+   "explanation": [
+    {
+     "text": "The digits of 172 add up to 10, and the same holds for 613, 910, 109.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 172,
+      "expected": 10
+     }
+    },
+    {
+     "text": "614 is the only number whose digits do not add up to 10.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "614"
+      },
+      "expected": 614
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:digit-sum",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     614,
+     172,
+     910,
+     613,
+     109
+    ]
+   },
+   "options": [
+    "614",
+    "172",
+    "910",
+    "613",
+    "109"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-odd-digit-sum-L5-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 5,
+   "question": "Which number does not belong with the others? 715, 623, 164, 713, 344",
+   "correctAnswer": "715",
+   "explanation": [
+    {
+     "text": "The digits of 713 add up to 11, and the same holds for 623, 164, 344.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 713,
+      "expected": 11
+     }
+    },
+    {
+     "text": "715 is the only number whose digits do not add up to 11.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "715"
+      },
+      "expected": 715
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:digit-sum",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     715,
+     623,
+     164,
+     713,
+     344
+    ]
+   },
+   "options": [
+    "715",
+    "623",
+    "164",
+    "713",
+    "344"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-odd-multiple-L2-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 2,
+   "question": "Which number does not belong with the others? 18, 54, 42, 60, 17",
+   "correctAnswer": "17",
+   "explanation": [
+    {
+     "text": "54, 42, 18, 60 are all multiples of 6.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        9,
+        7,
+        3,
+        10
+       ],
+       "expr": "x*6"
+      },
+      "expected": [
+       54,
+       42,
+       18,
+       60
+      ]
+     }
+    },
+    {
+     "text": "17 is the only number that is not a multiple of 6.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "17"
+      },
+      "expected": 17
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:even",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     18,
+     54,
+     42,
+     60,
+     17
+    ]
+   },
+   "options": [
+    "18",
+    "54",
+    "42",
+    "60",
+    "17"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-odd-multiple-L3-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 3,
+   "question": "Which number does not belong with the others? 73, 72, 40, 48, 96",
+   "correctAnswer": "73",
+   "explanation": [
+    {
+     "text": "40, 72, 96, 48 are all multiples of 8.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        5,
+        9,
+        12,
+        6
+       ],
+       "expr": "x*8"
+      },
+      "expected": [
+       40,
+       72,
+       96,
+       48
+      ]
+     }
+    },
+    {
+     "text": "73 is the only number that is not a multiple of 8.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "73"
+      },
+      "expected": 73
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:even",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     73,
+     72,
+     40,
+     48,
+     96
+    ]
+   },
+   "options": [
+    "73",
+    "72",
+    "40",
+    "48",
+    "96"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-odd-multiple-L4-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 4,
+   "question": "Which number does not belong with the others? 24, 96, 25, 56, 40",
+   "correctAnswer": "25",
+   "explanation": [
+    {
+     "text": "56, 96, 24, 40 are all multiples of 8.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        7,
+        12,
+        3,
+        5
+       ],
+       "expr": "x*8"
+      },
+      "expected": [
+       56,
+       96,
+       24,
+       40
+      ]
+     }
+    },
+    {
+     "text": "25 is the only number that is not a multiple of 8.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "25"
+      },
+      "expected": 25
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:even",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     24,
+     96,
+     25,
+     56,
+     40
+    ]
+   },
+   "options": [
+    "24",
+    "96",
+    "25",
+    "56",
+    "40"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-odd-prime-L2-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 2,
+   "question": "Which number does not belong with the others? 63, 71, 11, 37, 61",
+   "correctAnswer": "63",
+   "explanation": [
+    {
+     "text": "11, 37, 61, 71 are all prime.",
+     "check": {
+      "kind": "all-prime",
+      "input": [
+       61,
+       37,
+       71,
+       11
+      ],
+      "expected": true
+     }
+    },
+    {
+     "text": "63 is the only number that is not prime.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "63"
+      },
+      "expected": 63
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:prime",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     63,
+     71,
+     11,
+     37,
+     61
+    ]
+   },
+   "options": [
+    "63",
+    "71",
+    "11",
+    "37",
+    "61"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-odd-prime-L3-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 3,
+   "question": "Which number does not belong with the others? 11, 61, 39, 37, 13",
+   "correctAnswer": "39",
+   "explanation": [
+    {
+     "text": "11, 13, 37, 61 are all prime.",
+     "check": {
+      "kind": "all-prime",
+      "input": [
+       61,
+       11,
+       37,
+       13
+      ],
+      "expected": true
+     }
+    },
+    {
+     "text": "39 is the only number that is not prime.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "39"
+      },
+      "expected": 39
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:prime",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     11,
+     61,
+     39,
+     37,
+     13
+    ]
+   },
+   "options": [
+    "11",
+    "61",
+    "39",
+    "37",
+    "13"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-odd-square-L1-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 1,
+   "question": "Which number does not belong with the others? 15, 16, 100, 49, 81",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "100, 49, 81, 16 are the squares of 10, 7, 9, 4.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        10,
+        7,
+        9,
+        4
+       ],
+       "expr": "x^2"
+      },
+      "expected": [
+       100,
+       49,
+       81,
+       16
+      ]
+     }
+    },
+    {
+     "text": "15 is the only number that is not a perfect square.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "15"
+      },
+      "expected": 15
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:square",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     15,
+     16,
+     100,
+     49,
+     81
+    ]
+   },
+   "options": [
+    "15",
+    "16",
+    "100",
+    "49",
+    "81"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "numerical-odd-square-L2-0",
+   "category": "numerical",
+   "subtype": "odd-one-out",
+   "difficulty": 2,
+   "question": "Which number does not belong with the others? 121, 25, 49, 18, 16",
+   "correctAnswer": "18",
+   "explanation": [
+    {
+     "text": "49, 25, 16, 121 are the squares of 7, 5, 4, 11.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        7,
+        5,
+        4,
+        11
+       ],
+       "expr": "x^2"
+      },
+      "expected": [
+       49,
+       25,
+       16,
+       121
+      ]
+     }
+    },
+    {
+     "text": "18 is the only number that is not a perfect square.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "18"
+      },
+      "expected": 18
+     }
+    }
+   ],
+   "solvingMethod": "Look for a property that all but one of the numbers share.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:odd-one-out:square",
+   "data": {
+    "kind": "odd",
+    "numbers": [
+     121,
+     25,
+     49,
+     18,
+     16
+    ]
+   },
+   "options": [
+    "121",
+    "25",
+    "49",
+    "18",
+    "16"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-pair-digit-product-L3-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 3,
+   "question": "The same rule turns each number on the left into the number on the right: 28 → 16,  48 → 32,  74 → 28. What does 64 become?",
+   "correctAnswer": "24",
+   "explanation": [
+    {
+     "text": "Each output is the product of the input's digits, e.g. 28 → 16.",
+     "check": {
+      "kind": "digit-product",
+      "input": 28,
+      "expected": 16
+     }
+    },
+    {
+     "text": "The digits of 64 multiply to 24.",
+     "check": {
+      "kind": "digit-product",
+      "input": 64,
+      "expected": 24
+     }
+    }
+   ],
+   "solvingMethod": "Look at the digits of each input.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:digit-product",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      28,
+      16
+     ],
+     [
+      48,
+      32
+     ],
+     [
+      74,
+      28
+     ]
+    ],
+    "query": 64
+   },
+   "options": [
+    "34",
+    "24",
+    "14",
+    "26"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-pair-digit-product-L4-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 4,
+   "question": "The same rule turns each number on the left into the number on the right: 33 → 9,  53 → 15,  69 → 54. What does 36 become?",
+   "correctAnswer": "18",
+   "explanation": [
+    {
+     "text": "Each output is the product of the input's digits, e.g. 33 → 9.",
+     "check": {
+      "kind": "digit-product",
+      "input": 33,
+      "expected": 9
+     }
+    },
+    {
+     "text": "The digits of 36 multiply to 18.",
+     "check": {
+      "kind": "digit-product",
+      "input": 36,
+      "expected": 18
+     }
+    }
+   ],
+   "solvingMethod": "Look at the digits of each input.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:digit-product",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      33,
+      9
+     ],
+     [
+      53,
+      15
+     ],
+     [
+      69,
+      54
+     ]
+    ],
+    "query": 36
+   },
+   "options": [
+    "12",
+    "17",
+    "18",
+    "19"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-pair-digit-reverse-L2-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 2,
+   "question": "The same rule turns each number on the left into the number on the right: 84 → 48,  43 → 34,  54 → 45. What does 27 become?",
+   "correctAnswer": "72",
+   "explanation": [
+    {
+     "text": "Each output has the input's digits reversed, e.g. 84 → 48.",
+     "check": {
+      "kind": "digit-reverse",
+      "input": 84,
+      "expected": 48
+     }
+    },
+    {
+     "text": "Reversing 27 gives 72.",
+     "check": {
+      "kind": "digit-reverse",
+      "input": 27,
+      "expected": 72
+     }
+    }
+   ],
+   "solvingMethod": "Look at the order of the digits.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:digit-reverse",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      84,
+      48
+     ],
+     [
+      43,
+      34
+     ],
+     [
+      54,
+      45
+     ]
+    ],
+    "query": 27
+   },
+   "options": [
+    "72",
+    "-9",
+    "74",
+    "73"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-pair-digit-reverse-L3-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 3,
+   "question": "The same rule turns each number on the left into the number on the right: 26 → 62,  35 → 53,  97 → 79. What does 51 become?",
+   "correctAnswer": "15",
+   "explanation": [
+    {
+     "text": "Each output has the input's digits reversed, e.g. 26 → 62.",
+     "check": {
+      "kind": "digit-reverse",
+      "input": 26,
+      "expected": 62
+     }
+    },
+    {
+     "text": "Reversing 51 gives 15.",
+     "check": {
+      "kind": "digit-reverse",
+      "input": 51,
+      "expected": 15
+     }
+    }
+   ],
+   "solvingMethod": "Look at the order of the digits.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:digit-reverse",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      26,
+      62
+     ],
+     [
+      35,
+      53
+     ],
+     [
+      97,
+      79
+     ]
+    ],
+    "query": 51
+   },
+   "options": [
+    "15",
+    "5",
+    "87",
+    "30"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-pair-digit-sum-L2-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 2,
+   "question": "The same rule turns each number on the left into the number on the right: 158 → 14,  699 → 24,  241 → 7. What does 500 become?",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "Each output is the sum of the input's digits, e.g. 158 → 14.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 158,
+      "expected": 14
+     }
+    },
+    {
+     "text": "The digits of 500 add up to 5.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 500,
+      "expected": 5
+     }
+    }
+   ],
+   "solvingMethod": "Look at the digits of each input.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:digit-sum",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      158,
+      14
+     ],
+     [
+      699,
+      24
+     ],
+     [
+      241,
+      7
+     ]
+    ],
+    "query": 500
+   },
+   "options": [
+    "5",
+    "6",
+    "10",
+    "15"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-pair-digit-sum-L3-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 3,
+   "question": "The same rule turns each number on the left into the number on the right: 612 → 9,  171 → 9,  963 → 18. What does 441 become?",
+   "correctAnswer": "9",
+   "explanation": [
+    {
+     "text": "Each output is the sum of the input's digits, e.g. 612 → 9.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 612,
+      "expected": 9
+     }
+    },
+    {
+     "text": "The digits of 441 add up to 9.",
+     "check": {
+      "kind": "digit-sum",
+      "input": 441,
+      "expected": 9
+     }
+    }
+   ],
+   "solvingMethod": "Look at the digits of each input.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:digit-sum",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      612,
+      9
+     ],
+     [
+      171,
+      9
+     ],
+     [
+      963,
+      18
+     ]
+    ],
+    "query": 441
+   },
+   "options": [
+    "9",
+    "-1",
+    "10",
+    "-162"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-pair-linear-L1-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 1,
+   "question": "The same rule turns each number on the left into the number on the right: 7 → 18,  12 → 33,  8 → 21. What does 19 become?",
+   "correctAnswer": "54",
+   "explanation": [
+    {
+     "text": "Each output is the input × 3 − 3.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        7,
+        12,
+        8
+       ],
+       "expr": "x*3 + (-3)"
+      },
+      "expected": [
+       18,
+       33,
+       21
+      ]
+     }
+    },
+    {
+     "text": "So 19 becomes 19 × 3 − 3 = 54.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "19*3 + (-3)"
+      },
+      "expected": 54
+     }
+    }
+   ],
+   "solvingMethod": "Try \"multiply, then add\" and test it on every pair.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:linear",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      7,
+      18
+     ],
+     [
+      12,
+      33
+     ],
+     [
+      8,
+      21
+     ]
+    ],
+    "query": 19
+   },
+   "options": [
+    "56",
+    "54",
+    "108",
+    "64"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "numerical-pair-linear-L2-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 2,
+   "question": "The same rule turns each number on the left into the number on the right: 6 → 9,  9 → 15,  4 → 5. What does 13 become?",
+   "correctAnswer": "23",
+   "explanation": [
+    {
+     "text": "Each output is the input × 2 − 3.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        6,
+        9,
+        4
+       ],
+       "expr": "x*2 + (-3)"
+      },
+      "expected": [
+       9,
+       15,
+       5
+      ]
+     }
+    },
+    {
+     "text": "So 13 becomes 13 × 2 − 3 = 23.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "13*2 + (-3)"
+      },
+      "expected": 23
+     }
+    }
+   ],
+   "solvingMethod": "Try \"multiply, then add\" and test it on every pair.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:linear",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      6,
+      9
+     ],
+     [
+      9,
+      15
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "query": 13
+   },
+   "options": [
+    "33",
+    "46",
+    "23",
+    "16"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-pair-linear-L3-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 3,
+   "question": "The same rule turns each number on the left into the number on the right: 11 → 47,  3 → 15,  4 → 19. What does 16 become?",
+   "correctAnswer": "67",
+   "explanation": [
+    {
+     "text": "Each output is the input × 4 + 3.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        11,
+        3,
+        4
+       ],
+       "expr": "x*4 + (3)"
+      },
+      "expected": [
+       47,
+       15,
+       19
+      ]
+     }
+    },
+    {
+     "text": "So 16 becomes 16 × 4 + 3 = 67.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "16*4 + (3)"
+      },
+      "expected": 67
+     }
+    }
+   ],
+   "solvingMethod": "Try \"multiply, then add\" and test it on every pair.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:linear",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      11,
+      47
+     ],
+     [
+      3,
+      15
+     ],
+     [
+      4,
+      19
+     ]
+    ],
+    "query": 16
+   },
+   "options": [
+    "67",
+    "57",
+    "68",
+    "69"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-pair-square-L2-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 2,
+   "question": "The same rule turns each number on the left into the number on the right: 2 → 3,  3 → 8,  5 → 24,  8 → 63. What does 14 become?",
+   "correctAnswer": "195",
+   "explanation": [
+    {
+     "text": "Each output is the input squared − 1.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        2,
+        3,
+        5,
+        8
+       ],
+       "expr": "x^2 + (-1)"
+      },
+      "expected": [
+       3,
+       8,
+       24,
+       63
+      ]
+     }
+    },
+    {
+     "text": "So 14 becomes 14² − 1 = 195.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "14^2 + (-1)"
+      },
+      "expected": 195
+     }
+    }
+   ],
+   "solvingMethod": "Compare the outputs with the squares of the inputs.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:square-offset",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      5,
+      24
+     ],
+     [
+      8,
+      63
+     ]
+    ],
+    "query": 14
+   },
+   "options": [
+    "194",
+    "15",
+    "195",
+    "197"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-pair-square-L3-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 3,
+   "question": "The same rule turns each number on the left into the number on the right: 6 → 34,  9 → 79,  8 → 62,  10 → 98. What does 15 become?",
+   "correctAnswer": "223",
+   "explanation": [
+    {
+     "text": "Each output is the input squared − 2.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        6,
+        9,
+        8,
+        10
+       ],
+       "expr": "x^2 + (-2)"
+      },
+      "expected": [
+       34,
+       79,
+       62,
+       98
+      ]
+     }
+    },
+    {
+     "text": "So 15 becomes 15² − 2 = 223.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "15^2 + (-2)"
+      },
+      "expected": 223
+     }
+    }
+   ],
+   "solvingMethod": "Compare the outputs with the squares of the inputs.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:square-offset",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      6,
+      34
+     ],
+     [
+      9,
+      79
+     ],
+     [
+      8,
+      62
+     ],
+     [
+      10,
+      98
+     ]
+    ],
+    "query": 15
+   },
+   "options": [
+    "225",
+    "223",
+    "224",
+    "213"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-pair-square-L4-0",
+   "category": "numerical",
+   "subtype": "function-pair",
+   "difficulty": 4,
+   "question": "The same rule turns each number on the left into the number on the right: 9 → 83,  11 → 123,  8 → 66,  7 → 51. What does 13 become?",
+   "correctAnswer": "171",
+   "explanation": [
+    {
+     "text": "Each output is the input squared + 2.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        9,
+        11,
+        8,
+        7
+       ],
+       "expr": "x^2 + (2)"
+      },
+      "expected": [
+       83,
+       123,
+       66,
+       51
+      ]
+     }
+    },
+    {
+     "text": "So 13 becomes 13² + 2 = 171.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "13^2 + (2)"
+      },
+      "expected": 171
+     }
+    }
+   ],
+   "solvingMethod": "Compare the outputs with the squares of the inputs.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:function-pair:square-offset",
+   "data": {
+    "kind": "pair",
+    "examples": [
+     [
+      9,
+      83
+     ],
+     [
+      11,
+      123
+     ],
+     [
+      8,
+      66
+     ],
+     [
+      7,
+      51
+     ]
+    ],
+    "query": 13
+   },
+   "options": [
+    "87",
+    "172",
+    "342",
+    "171"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-primes-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 2, 3, 5, 7, 11, ?",
+   "correctAnswer": "13",
+   "explanation": [
+    {
+     "text": "These are consecutive prime numbers.",
+     "check": {
+      "kind": "all-prime",
+      "input": [
+       2,
+       3,
+       5,
+       7,
+       11
+      ],
+      "expected": true
+     }
+    },
+    {
+     "text": "The next prime after 11 is 13.",
+     "check": {
+      "kind": "next-prime",
+      "input": 11,
+      "expected": 13
+     }
+    }
+   ],
+   "solvingMethod": "Check whether the terms are prime numbers.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:consecutive-primes-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     2,
+     3,
+     5,
+     7,
+     11
+    ]
+   },
+   "options": [
+    "13",
+    "12",
+    "11",
+    "19"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-primes-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 41, 43, 47, 53, 59, ?",
+   "correctAnswer": "61",
+   "explanation": [
+    {
+     "text": "These are consecutive prime numbers.",
+     "check": {
+      "kind": "all-prime",
+      "input": [
+       41,
+       43,
+       47,
+       53,
+       59
+      ],
+      "expected": true
+     }
+    },
+    {
+     "text": "The next prime after 59 is 61.",
+     "check": {
+      "kind": "next-prime",
+      "input": 59,
+      "expected": 61
+     }
+    }
+   ],
+   "solvingMethod": "Check whether the terms are prime numbers.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:consecutive-primes-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     41,
+     43,
+     47,
+     53,
+     59
+    ]
+   },
+   "options": [
+    "65",
+    "122",
+    "61",
+    "67"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-primes-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 19, 21, 25, 31, 33, ?",
+   "correctAnswer": "39",
+   "explanation": [
+    {
+     "text": "Subtracting 2 from each term gives consecutive primes: 17, 19, 23, 29, 31.",
+     "check": {
+      "kind": "all-prime",
+      "input": [
+       17,
+       19,
+       23,
+       29,
+       31
+      ],
+      "expected": true
+     }
+    },
+    {
+     "text": "The next prime after 31 is 37.",
+     "check": {
+      "kind": "next-prime",
+      "input": 31,
+      "expected": 37
+     }
+    },
+    {
+     "text": "Adding 2 back gives 39.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "37 + (2)"
+      },
+      "expected": 39
+     }
+    }
+   ],
+   "solvingMethod": "Check whether the terms are prime numbers.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:consecutive-primes-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     19,
+     21,
+     25,
+     31,
+     33
+    ]
+   },
+   "options": [
+    "38",
+    "41",
+    "37",
+    "39"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-quadratic-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 4, 8, 13, 19, 26, 34, ?",
+   "correctAnswer": "43",
+   "explanation": [
+    {
+     "text": "The differences are 4, 5, 6, 7, 8.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       4,
+       8,
+       13,
+       19,
+       26,
+       34
+      ],
+      "expected": [
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     }
+    },
+    {
+     "text": "The differences grow by 1 each time, so the next difference is 9.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "expected": [
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 34 + 9 = 43.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "34 + 9"
+      },
+      "expected": 43
+     }
+    }
+   ],
+   "solvingMethod": "Look at the differences, then at the differences of the differences.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:poly2",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     4,
+     8,
+     13,
+     19,
+     26,
+     34
+    ]
+   },
+   "options": [
+    "43",
+    "51",
+    "41",
+    "42"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-quadratic-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 6, 11, 19, 30, 44, 61, ?",
+   "correctAnswer": "81",
+   "explanation": [
+    {
+     "text": "The differences are 5, 8, 11, 14, 17.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       6,
+       11,
+       19,
+       30,
+       44,
+       61
+      ],
+      "expected": [
+       5,
+       8,
+       11,
+       14,
+       17
+      ]
+     }
+    },
+    {
+     "text": "The differences grow by 3 each time, so the next difference is 20.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       5,
+       8,
+       11,
+       14,
+       17
+      ],
+      "expected": [
+       3,
+       3,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 61 + 20 = 81.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "61 + 20"
+      },
+      "expected": 81
+     }
+    }
+   ],
+   "solvingMethod": "Look at the differences, then at the differences of the differences.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:poly2",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     6,
+     11,
+     19,
+     30,
+     44,
+     61
+    ]
+   },
+   "options": [
+    "80",
+    "64",
+    "81",
+    "79"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-quadratic-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 3, 8, 15, 24, 35, 48, ?",
+   "correctAnswer": "63",
+   "explanation": [
+    {
+     "text": "The differences are 5, 7, 9, 11, 13.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       3,
+       8,
+       15,
+       24,
+       35,
+       48
+      ],
+      "expected": [
+       5,
+       7,
+       9,
+       11,
+       13
+      ]
+     }
+    },
+    {
+     "text": "The differences grow by 2 each time, so the next difference is 15.",
+     "check": {
+      "kind": "differences",
+      "input": [
+       5,
+       7,
+       9,
+       11,
+       13
+      ],
+      "expected": [
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 48 + 15 = 63.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "48 + 15"
+      },
+      "expected": 63
+     }
+    }
+   ],
+   "solvingMethod": "Look at the differences, then at the differences of the differences.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:squares-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     3,
+     8,
+     15,
+     24,
+     35,
+     48
+    ]
+   },
+   "options": [
+    "61",
+    "63",
+    "74",
+    "126"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-ratio-arith-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 2, 4, 12, 48, 240, ?",
+   "correctAnswer": "1440",
+   "explanation": [
+    {
+     "text": "The multipliers are 2, 3, 4, 5: they go up by one.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       2,
+       4,
+       12,
+       48,
+       240
+      ],
+      "expected": [
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    },
+    {
+     "text": "So the next multiplier is 6: 240 × 6 = 1440.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "240 * 6"
+      },
+      "expected": 1440
+     }
+    }
+   ],
+   "solvingMethod": "Divide each term by the one before it and look at the results.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:growing-multiplier",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     2,
+     4,
+     12,
+     48,
+     240
+    ]
+   },
+   "options": [
+    "624",
+    "1441",
+    "1442",
+    "1440"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-ratio-arith-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 1, 2, 6, 24, 120, ?",
+   "correctAnswer": "720",
+   "explanation": [
+    {
+     "text": "The multipliers are 2, 3, 4, 5: they go up by one.",
+     "check": {
+      "kind": "ratios",
+      "input": [
+       1,
+       2,
+       6,
+       24,
+       120
+      ],
+      "expected": [
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    },
+    {
+     "text": "So the next multiplier is 6: 120 × 6 = 720.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "120 * 6"
+      },
+      "expected": 720
+     }
+    }
+   ],
+   "solvingMethod": "Divide each term by the one before it and look at the results.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:growing-multiplier",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     1,
+     2,
+     6,
+     24,
+     120
+    ]
+   },
+   "options": [
+    "624",
+    "721",
+    "216",
+    "720"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "numerical-squares-L2-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 2,
+   "question": "What number comes next? 10, 17, 26, 37, 50, 65, ?",
+   "correctAnswer": "82",
+   "explanation": [
+    {
+     "text": "The terms are 3², 4², … 8² + 1.",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "expr": "x^2 + (1)"
+      },
+      "expected": [
+       10,
+       17,
+       26,
+       37,
+       50,
+       65
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 9² + 1 = 82.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9^2 + (1)"
+      },
+      "expected": 82
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the square numbers.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:squares-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     10,
+     17,
+     26,
+     37,
+     50,
+     65
+    ]
+   },
+   "options": [
+    "95",
+    "67",
+    "97",
+    "82"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "numerical-squares-L3-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 3,
+   "question": "What number comes next? 9, 16, 25, 36, 49, 64, ?",
+   "correctAnswer": "81",
+   "explanation": [
+    {
+     "text": "The terms are 3², 4², … 8².",
+     "check": {
+      "kind": "map",
+      "input": {
+       "values": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "expr": "x^2 + (0)"
+      },
+      "expected": [
+       9,
+       16,
+       25,
+       36,
+       49,
+       64
+      ]
+     }
+    },
+    {
+     "text": "So the next term is 9² = 81.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9^2 + (0)"
+      },
+      "expected": 81
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the square numbers.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:squares-offset",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ]
+   },
+   "options": [
+    "79",
+    "82",
+    "81",
+    "162"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "numerical-tribonacci-L4-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 4,
+   "question": "What number comes next? 3, 1, 2, 6, 9, 17, ?",
+   "correctAnswer": "32",
+   "explanation": [
+    {
+     "text": "Each term is the sum of the three before it, e.g. 3 + 1 + 2 = 6.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3 + 1 + 2"
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "So the next term is 6 + 9 + 17 = 32.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "6 + 9 + 17"
+      },
+      "expected": 32
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the three terms before it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:tribonacci",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     3,
+     1,
+     2,
+     6,
+     9,
+     17
+    ]
+   },
+   "options": [
+    "25",
+    "32",
+    "64",
+    "31"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "numerical-tribonacci-L5-0",
+   "category": "numerical",
+   "subtype": "sequence",
+   "difficulty": 5,
+   "question": "What number comes next? 1, 3, 3, 7, 13, 23, ?",
+   "correctAnswer": "43",
+   "explanation": [
+    {
+     "text": "Each term is the sum of the three before it, e.g. 1 + 3 + 3 = 7.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1 + 3 + 3"
+      },
+      "expected": 7
+     }
+    },
+    {
+     "text": "So the next term is 7 + 13 + 23 = 43.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "7 + 13 + 23"
+      },
+      "expected": 43
+     }
+    }
+   ],
+   "solvingMethod": "Compare each term with the three terms before it.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "numerical:sequence:tribonacci",
+   "data": {
+    "kind": "seq",
+    "terms": [
+     1,
+     3,
+     3,
+     7,
+     13,
+     23
+    ]
+   },
+   "options": [
+    "33",
+    "43",
+    "53",
+    "41"
+   ],
+   "timeLimit": 120
+  }
+ ]
+}

@@ -1,0 +1,2551 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "pattern",
+ "puzzles": [
+  {
+   "id": "pattern-figure-analogy-L1-0",
+   "category": "pattern",
+   "subtype": "figure-analogy",
+   "difficulty": 1,
+   "question": "The first figure changes into the second in the same way in both examples. Which figure completes the last pair?",
+   "correctAnswer": "triangle|4|1|2|0",
+   "explanation": [
+    {
+     "text": "In both examples the number of shapes goes up by one step.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "count",
+       "pairs": [
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "query": 3
+      },
+      "expected": 4
+     }
+    },
+    {
+     "text": "So the missing figure is 4 large striped triangles.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "triangle",
+       "count": 4,
+       "fill": 1,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "triangle|4|1|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Work out what changes from left to right in both examples, then apply exactly that change.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-analogy:count=add",
+   "data": {
+    "kind": "figure-analogy",
+    "pairs": [
+     [
+      "hexagon|2|2|0|0",
+      "hexagon|3|2|0|0"
+     ],
+     [
+      "square|3|0|1|0",
+      "square|4|0|1|0"
+     ]
+    ],
+    "query": "triangle|3|1|2|0",
+    "alt": [
+     "2 small solid hexagons",
+     "3 small solid hexagons",
+     "3 medium empty squares",
+     "4 medium empty squares",
+     "3 large striped triangles"
+    ]
+   },
+   "options": [
+    "triangle|5|1|2|0",
+    "triangle|2|1|2|0",
+    "triangle|4|1|2|0",
+    "triangle|3|1|2|0"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "pattern-figure-analogy-L2-0",
+   "category": "pattern",
+   "subtype": "figure-analogy",
+   "difficulty": 2,
+   "question": "The first figure changes into the second in the same way in both examples. Which figure completes the last pair?",
+   "correctAnswer": "hexagon|3|1|0|0",
+   "explanation": [
+    {
+     "text": "In both examples the number of shapes goes up by one step.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "count",
+       "pairs": [
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "query": 2
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "So the missing figure is 3 small striped hexagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "hexagon",
+       "count": 3,
+       "fill": 1,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "hexagon|3|1|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Work out what changes from left to right in both examples, then apply exactly that change.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-analogy:count=add",
+   "data": {
+    "kind": "figure-analogy",
+    "pairs": [
+     [
+      "pentagon|3|1|0|0",
+      "pentagon|4|1|0|0"
+     ],
+     [
+      "triangle|1|0|0|0",
+      "triangle|2|0|0|0"
+     ]
+    ],
+    "query": "hexagon|2|1|0|0",
+    "alt": [
+     "3 small striped pentagons",
+     "4 small striped pentagons",
+     "1 small empty triangle",
+     "2 small empty triangles",
+     "2 small striped hexagons"
+    ]
+   },
+   "options": [
+    "hexagon|2|1|0|0",
+    "hexagon|3|1|0|0",
+    "hexagon|1|1|0|0",
+    "hexagon|4|1|0|0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "pattern-figure-analogy-L3-0",
+   "category": "pattern",
+   "subtype": "figure-analogy",
+   "difficulty": 3,
+   "question": "The first figure changes into the second in the same way in both examples. Which figure completes the last pair?",
+   "correctAnswer": "arrow|1|2|2|2",
+   "explanation": [
+    {
+     "text": "In both examples the size becomes large, whatever it was before.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "size",
+       "pairs": [
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "query": 0
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "In both examples the arrow turns 135° clockwise.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "rot",
+       "pairs": [
+        [
+         3,
+         6
+        ],
+        [
+         7,
+         2
+        ]
+       ],
+       "query": 7
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the missing figure is 1 large solid arrow pointing right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 1,
+       "fill": 2,
+       "size": 2,
+       "rot": 2
+      },
+      "expected": "arrow|1|2|2|2"
+     }
+    }
+   ],
+   "solvingMethod": "Work out what changes from left to right in both examples, then apply exactly that change.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-analogy:rot=add+size=set",
+   "data": {
+    "kind": "figure-analogy",
+    "pairs": [
+     [
+      "arrow|2|2|1|3",
+      "arrow|2|2|2|6"
+     ],
+     [
+      "arrow|1|1|2|7",
+      "arrow|1|1|2|2"
+     ]
+    ],
+    "query": "arrow|1|2|0|7",
+    "alt": [
+     "2 medium solid arrows pointing down-right",
+     "2 large solid arrows pointing left",
+     "1 large striped arrow pointing up-left",
+     "1 large striped arrow pointing right",
+     "1 small solid arrow pointing up-left"
+    ]
+   },
+   "options": [
+    "arrow|1|2|0|7",
+    "arrow|1|2|0|2",
+    "arrow|1|2|1|2",
+    "arrow|1|2|2|2"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "pattern-figure-analogy-L4-0",
+   "category": "pattern",
+   "subtype": "figure-analogy",
+   "difficulty": 4,
+   "question": "The first figure changes into the second in the same way in both examples. Which figure completes the last pair?",
+   "correctAnswer": "arrow|3|2|0|0",
+   "explanation": [
+    {
+     "text": "In both examples the shading goes up by one step.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "fill",
+       "pairs": [
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "query": 1
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "In both examples the number of shapes goes up by one step.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "count",
+       "pairs": [
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "query": 2
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "So the missing figure is 3 small solid arrows pointing up.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 3,
+       "fill": 2,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "arrow|3|2|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Work out what changes from left to right in both examples, then apply exactly that change.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-analogy:count=add+fill=add",
+   "data": {
+    "kind": "figure-analogy",
+    "pairs": [
+     [
+      "arrow|1|1|1|7",
+      "arrow|2|2|1|7"
+     ],
+     [
+      "arrow|3|0|2|1",
+      "arrow|4|1|2|1"
+     ]
+    ],
+    "query": "arrow|2|1|0|0",
+    "alt": [
+     "1 medium striped arrow pointing up-left",
+     "2 medium solid arrows pointing up-left",
+     "3 large empty arrows pointing up-right",
+     "4 large striped arrows pointing up-right",
+     "2 small striped arrows pointing up"
+    ]
+   },
+   "options": [
+    "arrow|2|1|0|0",
+    "arrow|2|2|0|0",
+    "arrow|3|2|0|0",
+    "arrow|3|0|0|0"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "pattern-figure-analogy-L5-0",
+   "category": "pattern",
+   "subtype": "figure-analogy",
+   "difficulty": 5,
+   "question": "The first figure changes into the second in the same way in both examples. Which figure completes the last pair?",
+   "correctAnswer": "arrow|6|1|1|3",
+   "explanation": [
+    {
+     "text": "In both examples the size becomes medium, whatever it was before.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "size",
+       "pairs": [
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       "query": 0
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In both examples the number of shapes doubles.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "count",
+       "pairs": [
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       "query": 3
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "In both examples the arrow turns 135° clockwise.",
+     "check": {
+      "kind": "analogy-attr",
+      "input": {
+       "attr": "rot",
+       "pairs": [
+        [
+         3,
+         6
+        ],
+        [
+         5,
+         0
+        ]
+       ],
+       "query": 0
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "So the missing figure is 6 medium striped arrows pointing down-right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 6,
+       "fill": 1,
+       "size": 1,
+       "rot": 3
+      },
+      "expected": "arrow|6|1|1|3"
+     }
+    }
+   ],
+   "solvingMethod": "Work out what changes from left to right in both examples, then apply exactly that change.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-analogy:count=double+rot=add+size=set",
+   "data": {
+    "kind": "figure-analogy",
+    "pairs": [
+     [
+      "arrow|1|0|1|3",
+      "arrow|2|0|1|6"
+     ],
+     [
+      "arrow|2|1|2|5",
+      "arrow|4|1|1|0"
+     ]
+    ],
+    "query": "arrow|3|1|0|0",
+    "alt": [
+     "1 medium empty arrow pointing down-right",
+     "2 medium empty arrows pointing left",
+     "2 large striped arrows pointing down-left",
+     "4 medium striped arrows pointing up",
+     "3 small striped arrows pointing up"
+    ]
+   },
+   "options": [
+    "arrow|6|1|1|5",
+    "arrow|3|1|0|0",
+    "arrow|6|1|1|3",
+    "arrow|6|1|0|3"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "pattern-figure-sequence-L1-0",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 1,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "arrow|2|0|0|1",
+   "explanation": [
+    {
+     "text": "The number of shapes changes by the same amount each time.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "count",
+       "values": [
+        6,
+        5,
+        4,
+        3
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The shading and size and arrow direction stay the same."
+    },
+    {
+     "text": "So the next figure is 2 small empty arrows pointing up-right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 2,
+       "fill": 0,
+       "size": 0,
+       "rot": 1
+      },
+      "expected": "arrow|2|0|0|1"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:count=step",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "arrow|6|0|0|1",
+     "arrow|5|0|0|1",
+     "arrow|4|0|0|1",
+     "arrow|3|0|0|1"
+    ],
+    "alt": [
+     "6 small empty arrows pointing up-right",
+     "5 small empty arrows pointing up-right",
+     "4 small empty arrows pointing up-right",
+     "3 small empty arrows pointing up-right"
+    ]
+   },
+   "options": [
+    "arrow|4|0|0|1",
+    "arrow|3|0|0|1",
+    "arrow|2|0|0|1",
+    "arrow|1|0|0|1"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "pattern-figure-sequence-L1-1",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 1,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "arrow|3|0|0|3",
+   "explanation": [
+    {
+     "text": "The arrow direction changes by the same amount each time (45° anticlockwise).",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "rot",
+       "values": [
+        7,
+        6,
+        5,
+        4
+       ]
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "The number of shapes and shading and size stay the same."
+    },
+    {
+     "text": "So the next figure is 3 small empty arrows pointing down-right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 3,
+       "fill": 0,
+       "size": 0,
+       "rot": 3
+      },
+      "expected": "arrow|3|0|0|3"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:rot=step",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "arrow|3|0|0|7",
+     "arrow|3|0|0|6",
+     "arrow|3|0|0|5",
+     "arrow|3|0|0|4"
+    ],
+    "alt": [
+     "3 small empty arrows pointing up-left",
+     "3 small empty arrows pointing left",
+     "3 small empty arrows pointing down-left",
+     "3 small empty arrows pointing down"
+    ]
+   },
+   "options": [
+    "arrow|3|0|0|2",
+    "arrow|3|0|0|3",
+    "arrow|3|0|0|4",
+    "arrow|3|0|0|5"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "pattern-figure-sequence-L2-0",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 2,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "pentagon|1|0|0|0",
+   "explanation": [
+    {
+     "text": "The size repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "size",
+       "values": [
+        0,
+        2,
+        0,
+        2
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The shading repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "fill",
+       "values": [
+        0,
+        1,
+        0,
+        1
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The number of shapes and shape (its number of sides) stay the same."
+    },
+    {
+     "text": "So the next figure is 1 small empty pentagon.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 1,
+       "fill": 0,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "pentagon|1|0|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:fill=cycle+size=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "pentagon|1|0|0|0",
+     "pentagon|1|1|2|0",
+     "pentagon|1|0|0|0",
+     "pentagon|1|1|2|0"
+    ],
+    "alt": [
+     "1 small empty pentagon",
+     "1 large striped pentagon",
+     "1 small empty pentagon",
+     "1 large striped pentagon"
+    ]
+   },
+   "options": [
+    "pentagon|1|0|1|0",
+    "pentagon|1|2|0|0",
+    "pentagon|1|0|0|0",
+    "pentagon|1|1|2|0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "pattern-figure-sequence-L2-1",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 2,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "square|3|0|2|0",
+   "explanation": [
+    {
+     "text": "The shape (its number of sides) repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "shape",
+       "values": [
+        1,
+        2,
+        1,
+        2
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "The size repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "size",
+       "values": [
+        2,
+        0,
+        2,
+        0
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The number of shapes and shading stay the same."
+    },
+    {
+     "text": "So the next figure is 3 large empty squares.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "square",
+       "count": 3,
+       "fill": 0,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "square|3|0|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:shape=cycle+size=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "square|3|0|2|0",
+     "pentagon|3|0|0|0",
+     "square|3|0|2|0",
+     "pentagon|3|0|0|0"
+    ],
+    "alt": [
+     "3 large empty squares",
+     "3 small empty pentagons",
+     "3 large empty squares",
+     "3 small empty pentagons"
+    ]
+   },
+   "options": [
+    "pentagon|3|0|0|0",
+    "pentagon|3|0|2|0",
+    "square|3|0|0|0",
+    "square|3|0|2|0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "pattern-figure-sequence-L3-0",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 3,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "arrow|6|0|2|7",
+   "explanation": [
+    {
+     "text": "The shading repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "fill",
+       "values": [
+        2,
+        0,
+        2,
+        0,
+        2
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The number of shapes changes by the same amount each time.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "count",
+       "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "The size and arrow direction stay the same."
+    },
+    {
+     "text": "So the next figure is 6 large empty arrows pointing up-left.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 6,
+       "fill": 0,
+       "size": 2,
+       "rot": 7
+      },
+      "expected": "arrow|6|0|2|7"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:count=step+fill=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "arrow|1|2|2|7",
+     "arrow|2|0|2|7",
+     "arrow|3|2|2|7",
+     "arrow|4|0|2|7",
+     "arrow|5|2|2|7"
+    ],
+    "alt": [
+     "1 large solid arrow pointing up-left",
+     "2 large empty arrows pointing up-left",
+     "3 large solid arrows pointing up-left",
+     "4 large empty arrows pointing up-left",
+     "5 large solid arrows pointing up-left"
+    ]
+   },
+   "options": [
+    "arrow|6|2|2|7",
+    "arrow|6|0|2|7",
+    "arrow|6|1|2|7",
+    "arrow|5|0|2|7"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "pattern-figure-sequence-L4-0",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 4,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "arrow|2|0|0|2",
+   "explanation": [
+    {
+     "text": "The size repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "size",
+       "values": [
+        1,
+        0,
+        1,
+        0,
+        1
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The shading repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "fill",
+       "values": [
+        1,
+        2,
+        0,
+        1,
+        2
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The arrow direction changes by the same amount each time (90° clockwise).",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "rot",
+       "values": [
+        0,
+        2,
+        4,
+        6,
+        0
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The number of shapes stays the same."
+    },
+    {
+     "text": "So the next figure is 2 small empty arrows pointing right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 2,
+       "fill": 0,
+       "size": 0,
+       "rot": 2
+      },
+      "expected": "arrow|2|0|0|2"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:fill=cycle+rot=step+size=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "arrow|2|1|1|0",
+     "arrow|2|2|0|2",
+     "arrow|2|0|1|4",
+     "arrow|2|1|0|6",
+     "arrow|2|2|1|0"
+    ],
+    "alt": [
+     "2 medium striped arrows pointing up",
+     "2 small solid arrows pointing right",
+     "2 medium empty arrows pointing down",
+     "2 small striped arrows pointing left",
+     "2 medium solid arrows pointing up"
+    ]
+   },
+   "options": [
+    "arrow|2|0|0|2",
+    "arrow|2|1|0|2",
+    "arrow|2|2|0|2",
+    "arrow|2|0|0|4"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "pattern-figure-sequence-L4-1",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 4,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "arrow|6|2|1|1",
+   "explanation": [
+    {
+     "text": "The size repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "size",
+       "values": [
+        2,
+        0,
+        1,
+        2,
+        0
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "The number of shapes changes by the same amount each time.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "count",
+       "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "The arrow direction repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "rot",
+       "values": [
+        6,
+        4,
+        1,
+        6,
+        4
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "The shading stays the same."
+    },
+    {
+     "text": "So the next figure is 6 medium solid arrows pointing up-right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 6,
+       "fill": 2,
+       "size": 1,
+       "rot": 1
+      },
+      "expected": "arrow|6|2|1|1"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:count=step+rot=cycle+size=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "arrow|1|2|2|6",
+     "arrow|2|2|0|4",
+     "arrow|3|2|1|1",
+     "arrow|4|2|2|6",
+     "arrow|5|2|0|4"
+    ],
+    "alt": [
+     "1 large solid arrow pointing left",
+     "2 small solid arrows pointing down",
+     "3 medium solid arrows pointing up-right",
+     "4 large solid arrows pointing left",
+     "5 small solid arrows pointing down"
+    ]
+   },
+   "options": [
+    "arrow|5|2|1|1",
+    "arrow|6|2|1|3",
+    "arrow|6|2|1|1",
+    "arrow|4|2|1|1"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "pattern-figure-sequence-L5-0",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 5,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "pentagon|1|2|2|0",
+   "explanation": [
+    {
+     "text": "The shape (its number of sides) repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "shape",
+       "values": [
+        1,
+        3,
+        2,
+        1,
+        3
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The size repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "size",
+       "values": [
+        0,
+        1,
+        2,
+        0,
+        1
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The number of shapes changes by the same amount each time.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "count",
+       "values": [
+        6,
+        5,
+        4,
+        3,
+        2
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "The shading stays the same."
+    },
+    {
+     "text": "So the next figure is 1 large solid pentagon.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 1,
+       "fill": 2,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "pentagon|1|2|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:count=step+shape=cycle+size=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "square|6|2|0|0",
+     "hexagon|5|2|1|0",
+     "pentagon|4|2|2|0",
+     "square|3|2|0|0",
+     "hexagon|2|2|1|0"
+    ],
+    "alt": [
+     "6 small solid squares",
+     "5 medium solid hexagons",
+     "4 large solid pentagons",
+     "3 small solid squares",
+     "2 medium solid hexagons"
+    ]
+   },
+   "options": [
+    "pentagon|2|2|2|0",
+    "pentagon|1|2|2|0",
+    "pentagon|3|2|2|0",
+    "hexagon|2|2|1|0"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "pattern-figure-sequence-L5-1",
+   "category": "pattern",
+   "subtype": "figure-sequence",
+   "difficulty": 5,
+   "question": "Which figure comes next in the sequence?",
+   "correctAnswer": "hexagon|3|0|2|0",
+   "explanation": [
+    {
+     "text": "The shading repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "fill",
+       "values": [
+        1,
+        2,
+        0,
+        1,
+        2
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The shape (its number of sides) repeats in a cycle of 2.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "shape",
+       "values": [
+        0,
+        3,
+        0,
+        3,
+        0
+       ]
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "The size repeats in a cycle of 3.",
+     "check": {
+      "kind": "attr-next",
+      "input": {
+       "attr": "size",
+       "values": [
+        0,
+        1,
+        2,
+        0,
+        1
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The number of shapes stays the same."
+    },
+    {
+     "text": "So the next figure is 3 large empty hexagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "hexagon",
+       "count": 3,
+       "fill": 0,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "hexagon|3|0|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Track one feature at a time: count, shading, size, shape and direction.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "pattern:figure-sequence:fill=cycle+shape=cycle+size=cycle",
+   "data": {
+    "kind": "figure-sequence",
+    "figures": [
+     "triangle|3|1|0|0",
+     "hexagon|3|2|1|0",
+     "triangle|3|0|2|0",
+     "hexagon|3|1|0|0",
+     "triangle|3|2|1|0"
+    ],
+    "alt": [
+     "3 small striped triangles",
+     "3 medium solid hexagons",
+     "3 large empty triangles",
+     "3 small striped hexagons",
+     "3 medium solid triangles"
+    ]
+   },
+   "options": [
+    "hexagon|3|1|2|0",
+    "hexagon|3|0|2|0",
+    "pentagon|3|0|2|0",
+    "square|3|0|2|0"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "pattern-matrix-L1-0",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 1,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "square|3|2|2|0",
+   "explanation": [
+    {
+     "text": "The shape (its number of sides) is the same within each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "shape",
+       "rows": [
+        [
+         3,
+         3,
+         3
+        ],
+        [
+         2,
+         2,
+         2
+        ],
+        [
+         1,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "So the missing figure is 3 large solid squares.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "square",
+       "count": 3,
+       "fill": 2,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "square|3|2|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:shape=row-constant",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "hexagon|3|2|2|0",
+     "hexagon|3|2|2|0",
+     "hexagon|3|2|2|0",
+     "pentagon|3|2|2|0",
+     "pentagon|3|2|2|0",
+     "pentagon|3|2|2|0",
+     "square|3|2|2|0",
+     "square|3|2|2|0",
+     null
+    ],
+    "alt": [
+     "3 large solid hexagons",
+     "3 large solid hexagons",
+     "3 large solid hexagons",
+     "3 large solid pentagons",
+     "3 large solid pentagons",
+     "3 large solid pentagons",
+     "3 large solid squares",
+     "3 large solid squares",
+     "missing"
+    ]
+   },
+   "options": [
+    "pentagon|3|2|2|0",
+    "square|3|2|2|0",
+    "hexagon|3|2|2|0",
+    "triangle|3|2|2|0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "pattern-matrix-L1-1",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 1,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "arrow|3|0|1|2",
+   "explanation": [
+    {
+     "text": "The arrow direction changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "rot",
+       "rows": [
+        [
+         0,
+         6,
+         4
+        ],
+        [
+         4,
+         2,
+         0
+        ],
+        [
+         6,
+         4,
+         null
+        ]
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the missing figure is 3 medium empty arrows pointing right.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 3,
+       "fill": 0,
+       "size": 1,
+       "rot": 2
+      },
+      "expected": "arrow|3|0|1|2"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:rot=progression",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "arrow|3|0|1|0",
+     "arrow|3|0|1|6",
+     "arrow|3|0|1|4",
+     "arrow|3|0|1|4",
+     "arrow|3|0|1|2",
+     "arrow|3|0|1|0",
+     "arrow|3|0|1|6",
+     "arrow|3|0|1|4",
+     null
+    ],
+    "alt": [
+     "3 medium empty arrows pointing up",
+     "3 medium empty arrows pointing left",
+     "3 medium empty arrows pointing down",
+     "3 medium empty arrows pointing down",
+     "3 medium empty arrows pointing right",
+     "3 medium empty arrows pointing up",
+     "3 medium empty arrows pointing left",
+     "3 medium empty arrows pointing down",
+     "missing"
+    ]
+   },
+   "options": [
+    "arrow|3|0|1|2",
+    "arrow|3|0|1|4",
+    "arrow|3|0|1|3",
+    "arrow|3|0|1|1"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "pattern-matrix-L2-0",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 2,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "pentagon|3|1|2|0",
+   "explanation": [
+    {
+     "text": "The number of shapes changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "count",
+       "rows": [
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         4,
+         5,
+         6
+        ],
+        [
+         1,
+         2,
+         null
+        ]
+       ]
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "The size changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "size",
+       "rows": [
+        [
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the missing figure is 3 large striped pentagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 3,
+       "fill": 1,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "pentagon|3|1|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:count=progression+size=progression",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "pentagon|1|1|0|0",
+     "pentagon|2|1|1|0",
+     "pentagon|3|1|2|0",
+     "pentagon|4|1|0|0",
+     "pentagon|5|1|1|0",
+     "pentagon|6|1|2|0",
+     "pentagon|1|1|0|0",
+     "pentagon|2|1|1|0",
+     null
+    ],
+    "alt": [
+     "1 small striped pentagon",
+     "2 medium striped pentagons",
+     "3 large striped pentagons",
+     "4 small striped pentagons",
+     "5 medium striped pentagons",
+     "6 large striped pentagons",
+     "1 small striped pentagon",
+     "2 medium striped pentagons",
+     "missing"
+    ]
+   },
+   "options": [
+    "pentagon|1|1|2|0",
+    "pentagon|4|1|2|0",
+    "pentagon|3|1|2|0",
+    "pentagon|2|1|1|0"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "pattern-matrix-L3-0",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 3,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "arrow|1|0|2|5",
+   "explanation": [
+    {
+     "text": "The size changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "size",
+       "rows": [
+        [
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The shading changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "fill",
+       "rows": [
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "So the missing figure is 1 large empty arrow pointing down-left.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 1,
+       "fill": 0,
+       "size": 2,
+       "rot": 5
+      },
+      "expected": "arrow|1|0|2|5"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:fill=progression+size=progression",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "arrow|1|2|0|5",
+     "arrow|1|1|1|5",
+     "arrow|1|0|2|5",
+     "arrow|1|2|0|5",
+     "arrow|1|1|1|5",
+     "arrow|1|0|2|5",
+     "arrow|1|2|0|5",
+     "arrow|1|1|1|5",
+     null
+    ],
+    "alt": [
+     "1 small solid arrow pointing down-left",
+     "1 medium striped arrow pointing down-left",
+     "1 large empty arrow pointing down-left",
+     "1 small solid arrow pointing down-left",
+     "1 medium striped arrow pointing down-left",
+     "1 large empty arrow pointing down-left",
+     "1 small solid arrow pointing down-left",
+     "1 medium striped arrow pointing down-left",
+     "missing"
+    ]
+   },
+   "options": [
+    "arrow|1|0|2|5",
+    "arrow|1|0|0|5",
+    "arrow|1|0|1|5",
+    "arrow|1|1|1|5"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "pattern-matrix-L3-1",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 3,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "pentagon|1|0|0|0",
+   "explanation": [
+    {
+     "text": "The size changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "size",
+       "rows": [
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The shape (its number of sides) takes the same three values in every row, in different orders.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "shape",
+       "rows": [
+        [
+         2,
+         0,
+         1
+        ],
+        [
+         1,
+         2,
+         0
+        ],
+        [
+         0,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the missing figure is 1 small empty pentagon.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 1,
+       "fill": 0,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "pentagon|1|0|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:shape=distribution+size=progression",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "pentagon|1|0|2|0",
+     "triangle|1|0|1|0",
+     "square|1|0|0|0",
+     "square|1|0|2|0",
+     "pentagon|1|0|1|0",
+     "triangle|1|0|0|0",
+     "triangle|1|0|2|0",
+     "square|1|0|1|0",
+     null
+    ],
+    "alt": [
+     "1 large empty pentagon",
+     "1 medium empty triangle",
+     "1 small empty square",
+     "1 large empty square",
+     "1 medium empty pentagon",
+     "1 small empty triangle",
+     "1 large empty triangle",
+     "1 medium empty square",
+     "missing"
+    ]
+   },
+   "options": [
+    "hexagon|1|0|0|0",
+    "square|1|0|1|0",
+    "pentagon|1|0|0|0",
+    "pentagon|1|0|2|0"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "pattern-matrix-L4-0",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 4,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "arrow|2|0|0|5",
+   "explanation": [
+    {
+     "text": "The arrow direction takes the same three values in every row, in different orders.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "rot",
+       "rows": [
+        [
+         6,
+         7,
+         5
+        ],
+        [
+         7,
+         5,
+         6
+        ],
+        [
+         7,
+         6,
+         null
+        ]
+       ]
+      },
+      "expected": 5
+     }
+    },
+    {
+     "text": "The number of shapes changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "count",
+       "rows": [
+        [
+         3,
+         2,
+         1
+        ],
+        [
+         5,
+         4,
+         3
+        ],
+        [
+         4,
+         3,
+         null
+        ]
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The shading is the same within each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "fill",
+       "rows": [
+        [
+         2,
+         2,
+         2
+        ],
+        [
+         1,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         null
+        ]
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "So the missing figure is 2 small empty arrows pointing down-left.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "arrow",
+       "count": 2,
+       "fill": 0,
+       "size": 0,
+       "rot": 5
+      },
+      "expected": "arrow|2|0|0|5"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:count=progression+fill=row-constant+rot=distribution",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "arrow|3|2|0|6",
+     "arrow|2|2|0|7",
+     "arrow|1|2|0|5",
+     "arrow|5|1|0|7",
+     "arrow|4|1|0|5",
+     "arrow|3|1|0|6",
+     "arrow|4|0|0|7",
+     "arrow|3|0|0|6",
+     null
+    ],
+    "alt": [
+     "3 small solid arrows pointing left",
+     "2 small solid arrows pointing up-left",
+     "1 small solid arrow pointing down-left",
+     "5 small striped arrows pointing up-left",
+     "4 small striped arrows pointing down-left",
+     "3 small striped arrows pointing left",
+     "4 small empty arrows pointing up-left",
+     "3 small empty arrows pointing left",
+     "missing"
+    ]
+   },
+   "options": [
+    "arrow|2|2|0|5",
+    "arrow|2|0|0|5",
+    "arrow|1|0|0|5",
+    "arrow|2|1|0|5"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "pattern-matrix-L4-1",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 4,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "hexagon|4|0|2|0",
+   "explanation": [
+    {
+     "text": "The number of shapes takes the same three values in every row, in different orders.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "count",
+       "rows": [
+        [
+         4,
+         6,
+         3
+        ],
+        [
+         6,
+         4,
+         3
+        ],
+        [
+         3,
+         6,
+         null
+        ]
+       ]
+      },
+      "expected": 4
+     }
+    },
+    {
+     "text": "The shading changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "fill",
+       "rows": [
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The size takes the same three values in every row, in different orders.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "size",
+       "rows": [
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         0,
+         2,
+         1
+        ],
+        [
+         1,
+         0,
+         null
+        ]
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "So the missing figure is 4 large empty hexagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "hexagon",
+       "count": 4,
+       "fill": 0,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "hexagon|4|0|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:count=distribution+fill=progression+size=distribution",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "hexagon|4|2|2|0",
+     "hexagon|6|1|1|0",
+     "hexagon|3|0|0|0",
+     "hexagon|6|2|0|0",
+     "hexagon|4|1|2|0",
+     "hexagon|3|0|1|0",
+     "hexagon|3|2|1|0",
+     "hexagon|6|1|0|0",
+     null
+    ],
+    "alt": [
+     "4 large solid hexagons",
+     "6 medium striped hexagons",
+     "3 small empty hexagons",
+     "6 small solid hexagons",
+     "4 large striped hexagons",
+     "3 medium empty hexagons",
+     "3 medium solid hexagons",
+     "6 small striped hexagons",
+     "missing"
+    ]
+   },
+   "options": [
+    "hexagon|6|0|2|0",
+    "hexagon|4|0|2|0",
+    "hexagon|4|1|2|0",
+    "hexagon|4|0|1|0"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "pattern-matrix-L5-0",
+   "category": "pattern",
+   "subtype": "matrix",
+   "difficulty": 5,
+   "question": "Which figure completes the grid? Read each row from left to right.",
+   "correctAnswer": "square|1|0|2|0",
+   "explanation": [
+    {
+     "text": "The shading changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "fill",
+       "rows": [
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         2,
+         1,
+         null
+        ]
+       ]
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The number of shapes takes the same three values in every row, in different orders.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "count",
+       "rows": [
+        [
+         5,
+         1,
+         4
+        ],
+        [
+         4,
+         1,
+         5
+        ],
+        [
+         5,
+         4,
+         null
+        ]
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "The shape (its number of sides) changes by the same step along each row.",
+     "check": {
+      "kind": "matrix-attr",
+      "input": {
+       "attr": "shape",
+       "rows": [
+        [
+         3,
+         2,
+         1
+        ],
+        [
+         2,
+         1,
+         0
+        ],
+        [
+         3,
+         2,
+         null
+        ]
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "So the missing figure is 1 large empty square.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "square",
+       "count": 1,
+       "fill": 0,
+       "size": 2,
+       "rot": 0
+      },
+      "expected": "square|1|0|2|0"
+     }
+    }
+   ],
+   "solvingMethod": "Find a rule for each feature that holds in the first two rows, then apply it to the third.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "pattern:matrix:count=distribution+fill=progression+shape=progression",
+   "data": {
+    "kind": "matrix",
+    "cells": [
+     "hexagon|5|2|2|0",
+     "pentagon|1|1|2|0",
+     "square|4|0|2|0",
+     "pentagon|4|2|2|0",
+     "square|1|1|2|0",
+     "triangle|5|0|2|0",
+     "hexagon|5|2|2|0",
+     "pentagon|4|1|2|0",
+     null
+    ],
+    "alt": [
+     "5 large solid hexagons",
+     "1 large striped pentagon",
+     "4 large empty squares",
+     "4 large solid pentagons",
+     "1 large striped square",
+     "5 large empty triangles",
+     "5 large solid hexagons",
+     "4 large striped pentagons",
+     "missing"
+    ]
+   },
+   "options": [
+    "square|1|0|2|0",
+    "pentagon|1|0|2|0",
+    "square|2|0|2|0",
+    "square|1|2|2|0"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "pattern-odd-figure-L1-0",
+   "category": "pattern",
+   "subtype": "odd-figure",
+   "difficulty": 1,
+   "question": "Which figure is the odd one out?",
+   "correctAnswer": "pentagon|3|1|0|0",
+   "explanation": [
+    {
+     "text": "Four of the figures have the same shape.",
+     "check": {
+      "kind": "odd-figure-index",
+      "input": {
+       "figures": [
+        "triangle|1|2|1|0",
+        "triangle|6|0|1|0",
+        "triangle|2|2|1|0",
+        "pentagon|3|1|0|0",
+        "triangle|4|1|2|0"
+       ],
+       "property": "shape"
+      },
+      "expected": 3
+     }
+    },
+    {
+     "text": "The odd one out is 3 small striped pentagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 3,
+       "fill": 1,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "pentagon|3|1|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one feature at a time and look for the one figure that breaks a shared property.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "pattern:odd-figure:shape",
+   "data": {
+    "kind": "odd-figure",
+    "alt": [
+     "1 medium solid triangle",
+     "6 medium empty triangles",
+     "2 medium solid triangles",
+     "3 small striped pentagons",
+     "4 large striped triangles"
+    ]
+   },
+   "options": [
+    "triangle|1|2|1|0",
+    "triangle|6|0|1|0",
+    "triangle|2|2|1|0",
+    "pentagon|3|1|0|0",
+    "triangle|4|1|2|0"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "pattern-odd-figure-L2-0",
+   "category": "pattern",
+   "subtype": "odd-figure",
+   "difficulty": 2,
+   "question": "Which figure is the odd one out?",
+   "correctAnswer": "square|1|1|1|0",
+   "explanation": [
+    {
+     "text": "Four of the figures have the same size.",
+     "check": {
+      "kind": "odd-figure-index",
+      "input": {
+       "figures": [
+        "hexagon|5|1|0|0",
+        "square|1|1|1|0",
+        "pentagon|2|1|0|0",
+        "square|6|0|0|0",
+        "triangle|6|2|0|0"
+       ],
+       "property": "size"
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "The odd one out is 1 medium striped square.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "square",
+       "count": 1,
+       "fill": 1,
+       "size": 1,
+       "rot": 0
+      },
+      "expected": "square|1|1|1|0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one feature at a time and look for the one figure that breaks a shared property.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "pattern:odd-figure:size",
+   "data": {
+    "kind": "odd-figure",
+    "alt": [
+     "5 small striped hexagons",
+     "1 medium striped square",
+     "2 small striped pentagons",
+     "6 small empty squares",
+     "6 small solid triangles"
+    ]
+   },
+   "options": [
+    "hexagon|5|1|0|0",
+    "square|1|1|1|0",
+    "pentagon|2|1|0|0",
+    "square|6|0|0|0",
+    "triangle|6|2|0|0"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "pattern-odd-figure-L3-0",
+   "category": "pattern",
+   "subtype": "odd-figure",
+   "difficulty": 3,
+   "question": "Which figure is the odd one out?",
+   "correctAnswer": "pentagon|5|2|0|0",
+   "explanation": [
+    {
+     "text": "Four of the figures have an even number of shapes.",
+     "check": {
+      "kind": "odd-figure-index",
+      "input": {
+       "figures": [
+        "pentagon|5|2|0|0",
+        "pentagon|6|0|1|0",
+        "triangle|4|2|1|0",
+        "square|4|2|2|0",
+        "triangle|2|1|1|0"
+       ],
+       "property": "count-parity"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The odd one out is 5 small solid pentagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 5,
+       "fill": 2,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "pentagon|5|2|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one feature at a time and look for the one figure that breaks a shared property.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "pattern:odd-figure:count-parity",
+   "data": {
+    "kind": "odd-figure",
+    "alt": [
+     "5 small solid pentagons",
+     "6 medium empty pentagons",
+     "4 medium solid triangles",
+     "4 large solid squares",
+     "2 medium striped triangles"
+    ]
+   },
+   "options": [
+    "pentagon|5|2|0|0",
+    "pentagon|6|0|1|0",
+    "triangle|4|2|1|0",
+    "square|4|2|2|0",
+    "triangle|2|1|1|0"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "pattern-odd-figure-L4-0",
+   "category": "pattern",
+   "subtype": "odd-figure",
+   "difficulty": 4,
+   "question": "Which figure is the odd one out?",
+   "correctAnswer": "square|1|2|0|0",
+   "explanation": [
+    {
+     "text": "Four of the figures have an even number of shapes.",
+     "check": {
+      "kind": "odd-figure-index",
+      "input": {
+       "figures": [
+        "square|1|2|0|0",
+        "hexagon|4|1|2|0",
+        "triangle|6|0|0|0",
+        "pentagon|2|0|2|0",
+        "pentagon|2|2|1|0"
+       ],
+       "property": "count-parity"
+      },
+      "expected": 0
+     }
+    },
+    {
+     "text": "The odd one out is 1 small solid square.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "square",
+       "count": 1,
+       "fill": 2,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "square|1|2|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one feature at a time and look for the one figure that breaks a shared property.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "pattern:odd-figure:count-parity",
+   "data": {
+    "kind": "odd-figure",
+    "alt": [
+     "1 small solid square",
+     "4 large striped hexagons",
+     "6 small empty triangles",
+     "2 large empty pentagons",
+     "2 medium solid pentagons"
+    ]
+   },
+   "options": [
+    "square|1|2|0|0",
+    "hexagon|4|1|2|0",
+    "triangle|6|0|0|0",
+    "pentagon|2|0|2|0",
+    "pentagon|2|2|1|0"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "pattern-odd-figure-L5-0",
+   "category": "pattern",
+   "subtype": "odd-figure",
+   "difficulty": 5,
+   "question": "Which figure is the odd one out?",
+   "correctAnswer": "pentagon|6|2|0|0",
+   "explanation": [
+    {
+     "text": "Four of the figures have as many shapes as each shape has sides.",
+     "check": {
+      "kind": "odd-figure-index",
+      "input": {
+       "figures": [
+        "pentagon|5|0|1|0",
+        "triangle|3|1|1|0",
+        "pentagon|6|2|0|0",
+        "square|4|2|1|0",
+        "square|4|1|1|0"
+       ],
+       "property": "count-equals-sides"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "The odd one out is 6 small solid pentagons.",
+     "check": {
+      "kind": "figure-encode",
+      "input": {
+       "shape": "pentagon",
+       "count": 6,
+       "fill": 2,
+       "size": 0,
+       "rot": 0
+      },
+      "expected": "pentagon|6|2|0|0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare one feature at a time and look for the one figure that breaks a shared property.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "pattern:odd-figure:size",
+   "data": {
+    "kind": "odd-figure",
+    "alt": [
+     "5 medium empty pentagons",
+     "3 medium striped triangles",
+     "6 small solid pentagons",
+     "4 medium solid squares",
+     "4 medium striped squares"
+    ]
+   },
+   "options": [
+    "pentagon|5|0|1|0",
+    "triangle|3|1|1|0",
+    "pentagon|6|2|0|0",
+    "square|4|2|1|0",
+    "square|4|1|1|0"
+   ],
+   "timeLimit": 120
+  }
+ ]
+}

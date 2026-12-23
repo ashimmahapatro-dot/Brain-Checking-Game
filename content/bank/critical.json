@@ -1,0 +1,8646 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "critical",
+ "puzzles": [
+  {
+   "id": "critical-break-even-L2-0",
+   "category": "critical",
+   "subtype": "ct-break-even",
+   "difficulty": 2,
+   "question": "Gym A charges a ₹200 joining fee plus ₹110 per visit. Gym B charges ₹800 to join plus ₹90 per visit. What is the smallest number of visits for which Gym B is cheaper?",
+   "correctAnswer": "31",
+   "explanation": [
+    {
+     "text": "B costs ₹600 more to join but saves ₹20 per visit."
+    },
+    {
+     "text": "600 ÷ 20 = 30, so B becomes strictly cheaper at 31 visits."
+    },
+    {
+     "text": "So the answer is: 31.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "break-even",
+        "a": {
+         "fixed": 200,
+         "per": 110
+        },
+        "b": {
+         "fixed": 800,
+         "per": 90
+        }
+       },
+       "options": [
+        "36",
+        "33",
+        "31",
+        "26"
+       ]
+      },
+      "expected": "31"
+     }
+    }
+   ],
+   "solvingMethod": "B saves the per-visit difference each time; divide the extra joining fee by that saving, then make sure B is strictly cheaper.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:break-even",
+   "data": {
+    "kind": "break-even",
+    "a": {
+     "fixed": 200,
+     "per": 110
+    },
+    "b": {
+     "fixed": 800,
+     "per": 90
+    }
+   },
+   "options": [
+    "36",
+    "33",
+    "31",
+    "26"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-break-even-L3-0",
+   "category": "critical",
+   "subtype": "ct-break-even",
+   "difficulty": 3,
+   "question": "Gym A charges a ₹200 joining fee plus ₹70 per visit. Gym B charges ₹1300 to join plus ₹60 per visit. What is the smallest number of visits for which Gym B is cheaper?",
+   "correctAnswer": "111",
+   "explanation": [
+    {
+     "text": "B costs ₹1100 more to join but saves ₹10 per visit."
+    },
+    {
+     "text": "1100 ÷ 10 = 110, so B becomes strictly cheaper at 111 visits."
+    },
+    {
+     "text": "So the answer is: 111.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "break-even",
+        "a": {
+         "fixed": 200,
+         "per": 70
+        },
+        "b": {
+         "fixed": 1300,
+         "per": 60
+        }
+       },
+       "options": [
+        "111",
+        "110",
+        "106",
+        "113"
+       ]
+      },
+      "expected": "111"
+     }
+    }
+   ],
+   "solvingMethod": "B saves the per-visit difference each time; divide the extra joining fee by that saving, then make sure B is strictly cheaper.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:break-even",
+   "data": {
+    "kind": "break-even",
+    "a": {
+     "fixed": 200,
+     "per": 70
+    },
+    "b": {
+     "fixed": 1300,
+     "per": 60
+    }
+   },
+   "options": [
+    "111",
+    "110",
+    "106",
+    "113"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-break-even-L4-0",
+   "category": "critical",
+   "subtype": "ct-break-even",
+   "difficulty": 4,
+   "question": "Gym A charges a ₹500 joining fee plus ₹80 per visit. Gym B charges ₹1600 to join plus ₹50 per visit. What is the smallest number of visits for which Gym B is cheaper?",
+   "correctAnswer": "37",
+   "explanation": [
+    {
+     "text": "B costs ₹1100 more to join but saves ₹30 per visit."
+    },
+    {
+     "text": "1100 ÷ 30 = 36.67, so B becomes strictly cheaper at 37 visits."
+    },
+    {
+     "text": "So the answer is: 37.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "break-even",
+        "a": {
+         "fixed": 500,
+         "per": 80
+        },
+        "b": {
+         "fixed": 1600,
+         "per": 50
+        }
+       },
+       "options": [
+        "37",
+        "36",
+        "39",
+        "35"
+       ]
+      },
+      "expected": "37"
+     }
+    }
+   ],
+   "solvingMethod": "B saves the per-visit difference each time; divide the extra joining fee by that saving, then make sure B is strictly cheaper.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:break-even",
+   "data": {
+    "kind": "break-even",
+    "a": {
+     "fixed": 500,
+     "per": 80
+    },
+    "b": {
+     "fixed": 1600,
+     "per": 50
+    }
+   },
+   "options": [
+    "37",
+    "36",
+    "39",
+    "35"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-budget-L3-0",
+   "category": "critical",
+   "subtype": "ct-budget",
+   "difficulty": 3,
+   "question": "A fair has ₹1300 to spend. Options (cost, visitors gained): stall ₹700 → 8; banner ₹600 → 11; flyers ₹300 → 2; music ₹900 → 20; lights ₹900 → 6. Each can be bought once. What is the most visitors the fair can gain?",
+   "correctAnswer": "22",
+   "explanation": [
+    {
+     "text": "So the answer is: 22.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "budget",
+        "budget": 1300,
+        "items": [
+         {
+          "name": "stall",
+          "cost": 700,
+          "value": 8
+         },
+         {
+          "name": "banner",
+          "cost": 600,
+          "value": 11
+         },
+         {
+          "name": "flyers",
+          "cost": 300,
+          "value": 2
+         },
+         {
+          "name": "music",
+          "cost": 900,
+          "value": 20
+         },
+         {
+          "name": "lights",
+          "cost": 900,
+          "value": 6
+         }
+        ]
+       },
+       "options": [
+        "17",
+        "24",
+        "22",
+        "23"
+       ]
+      },
+      "expected": "22"
+     }
+    }
+   ],
+   "solvingMethod": "Picking the biggest gain first can waste money; compare combinations that fit the budget.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:budget",
+   "data": {
+    "kind": "budget",
+    "budget": 1300,
+    "items": [
+     {
+      "name": "stall",
+      "cost": 700,
+      "value": 8
+     },
+     {
+      "name": "banner",
+      "cost": 600,
+      "value": 11
+     },
+     {
+      "name": "flyers",
+      "cost": 300,
+      "value": 2
+     },
+     {
+      "name": "music",
+      "cost": 900,
+      "value": 20
+     },
+     {
+      "name": "lights",
+      "cost": 900,
+      "value": 6
+     }
+    ]
+   },
+   "options": [
+    "17",
+    "24",
+    "22",
+    "23"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-budget-L4-0",
+   "category": "critical",
+   "subtype": "ct-budget",
+   "difficulty": 4,
+   "question": "A fair has ₹1700 to spend. Options (cost, visitors gained): stall ₹900 → 5; banner ₹900 → 19; flyers ₹300 → 4; music ₹300 → 7; lights ₹600 → 20; prizes ₹700 → 15. Each can be bought once. What is the most visitors the fair can gain?",
+   "correctAnswer": "42",
+   "explanation": [
+    {
+     "text": "So the answer is: 42.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "budget",
+        "budget": 1700,
+        "items": [
+         {
+          "name": "stall",
+          "cost": 900,
+          "value": 5
+         },
+         {
+          "name": "banner",
+          "cost": 900,
+          "value": 19
+         },
+         {
+          "name": "flyers",
+          "cost": 300,
+          "value": 4
+         },
+         {
+          "name": "music",
+          "cost": 300,
+          "value": 7
+         },
+         {
+          "name": "lights",
+          "cost": 600,
+          "value": 20
+         },
+         {
+          "name": "prizes",
+          "cost": 700,
+          "value": 15
+         }
+        ]
+       },
+       "options": [
+        "43",
+        "42",
+        "37",
+        "41"
+       ]
+      },
+      "expected": "42"
+     }
+    }
+   ],
+   "solvingMethod": "Picking the biggest gain first can waste money; compare combinations that fit the budget.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:budget",
+   "data": {
+    "kind": "budget",
+    "budget": 1700,
+    "items": [
+     {
+      "name": "stall",
+      "cost": 900,
+      "value": 5
+     },
+     {
+      "name": "banner",
+      "cost": 900,
+      "value": 19
+     },
+     {
+      "name": "flyers",
+      "cost": 300,
+      "value": 4
+     },
+     {
+      "name": "music",
+      "cost": 300,
+      "value": 7
+     },
+     {
+      "name": "lights",
+      "cost": 600,
+      "value": 20
+     },
+     {
+      "name": "prizes",
+      "cost": 700,
+      "value": 15
+     }
+    ]
+   },
+   "options": [
+    "43",
+    "42",
+    "37",
+    "41"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-budget-L5-0",
+   "category": "critical",
+   "subtype": "ct-budget",
+   "difficulty": 5,
+   "question": "A fair has ₹1700 to spend. Options (cost, visitors gained): stall ₹900 → 5; banner ₹200 → 9; flyers ₹700 → 11; music ₹700 → 20; lights ₹900 → 17; prizes ₹500 → 15. Each can be bought once. What is the most visitors the fair can gain?",
+   "correctAnswer": "44",
+   "explanation": [
+    {
+     "text": "So the answer is: 44.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "budget",
+        "budget": 1700,
+        "items": [
+         {
+          "name": "stall",
+          "cost": 900,
+          "value": 5
+         },
+         {
+          "name": "banner",
+          "cost": 200,
+          "value": 9
+         },
+         {
+          "name": "flyers",
+          "cost": 700,
+          "value": 11
+         },
+         {
+          "name": "music",
+          "cost": 700,
+          "value": 20
+         },
+         {
+          "name": "lights",
+          "cost": 900,
+          "value": 17
+         },
+         {
+          "name": "prizes",
+          "cost": 500,
+          "value": 15
+         }
+        ]
+       },
+       "options": [
+        "77",
+        "43",
+        "45",
+        "44"
+       ]
+      },
+      "expected": "44"
+     }
+    }
+   ],
+   "solvingMethod": "Picking the biggest gain first can waste money; compare combinations that fit the budget.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:budget",
+   "data": {
+    "kind": "budget",
+    "budget": 1700,
+    "items": [
+     {
+      "name": "stall",
+      "cost": 900,
+      "value": 5
+     },
+     {
+      "name": "banner",
+      "cost": 200,
+      "value": 9
+     },
+     {
+      "name": "flyers",
+      "cost": 700,
+      "value": 11
+     },
+     {
+      "name": "music",
+      "cost": 700,
+      "value": 20
+     },
+     {
+      "name": "lights",
+      "cost": 900,
+      "value": 17
+     },
+     {
+      "name": "prizes",
+      "cost": 500,
+      "value": 15
+     }
+    ]
+   },
+   "options": [
+    "77",
+    "43",
+    "45",
+    "44"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-claim-L3-0",
+   "category": "critical",
+   "subtype": "ct-claim",
+   "difficulty": 3,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 57 | 33 | 57 / Coffee | 42 | 52 | 21 / Juice | 25 | 48 | 24. Which statement is supported by the data?",
+   "correctAnswer": "Over all the months, Tea sold more in total than Juice.",
+   "explanation": [
+    {
+     "text": "So the answer is: Over all the months, Tea sold more in total than Juice..",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "claim",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           57,
+           33,
+           57
+          ],
+          [
+           42,
+           52,
+           21
+          ],
+          [
+           25,
+           48,
+           24
+          ]
+         ]
+        },
+        "claims": {
+         "Tea was the best seller in Feb.": {
+          "t": "highest-in",
+          "a": "Tea",
+          "col": "Feb"
+         },
+         "Juice sold more than Coffee in every month.": {
+          "t": "greater-every",
+          "a": "Juice",
+          "b": "Coffee"
+         },
+         "Over all the months, Tea sold more in total than Juice.": {
+          "t": "total-greater",
+          "a": "Tea",
+          "b": "Juice"
+         },
+         "Juice was the best seller in Mar.": {
+          "t": "highest-in",
+          "a": "Juice",
+          "col": "Mar"
+         }
+        }
+       },
+       "options": [
+        "Tea was the best seller in Feb.",
+        "Juice sold more than Coffee in every month.",
+        "Over all the months, Tea sold more in total than Juice.",
+        "Juice was the best seller in Mar."
+       ]
+      },
+      "expected": "Over all the months, Tea sold more in total than Juice."
+     }
+    }
+   ],
+   "solvingMethod": "Check each claim against every number it depends on; \"every month\" claims fail on a single exception.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:claim",
+   "data": {
+    "kind": "claim",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       57,
+       33,
+       57
+      ],
+      [
+       42,
+       52,
+       21
+      ],
+      [
+       25,
+       48,
+       24
+      ]
+     ]
+    },
+    "claims": {
+     "Tea was the best seller in Feb.": {
+      "t": "highest-in",
+      "a": "Tea",
+      "col": "Feb"
+     },
+     "Juice sold more than Coffee in every month.": {
+      "t": "greater-every",
+      "a": "Juice",
+      "b": "Coffee"
+     },
+     "Over all the months, Tea sold more in total than Juice.": {
+      "t": "total-greater",
+      "a": "Tea",
+      "b": "Juice"
+     },
+     "Juice was the best seller in Mar.": {
+      "t": "highest-in",
+      "a": "Juice",
+      "col": "Mar"
+     }
+    }
+   },
+   "options": [
+    "Tea was the best seller in Feb.",
+    "Juice sold more than Coffee in every month.",
+    "Over all the months, Tea sold more in total than Juice.",
+    "Juice was the best seller in Mar."
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-claim-L4-0",
+   "category": "critical",
+   "subtype": "ct-claim",
+   "difficulty": 4,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar | Apr / Tea | 23 | 11 | 49 | 21 / Coffee | 14 | 28 | 16 | 30 / Juice | 47 | 28 | 35 | 40. Which statement is supported by the data?",
+   "correctAnswer": "Over all the months, Juice sold more in total than Tea.",
+   "explanation": [
+    {
+     "text": "So the answer is: Over all the months, Juice sold more in total than Tea..",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "claim",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+         ],
+         "values": [
+          [
+           23,
+           11,
+           49,
+           21
+          ],
+          [
+           14,
+           28,
+           16,
+           30
+          ],
+          [
+           47,
+           28,
+           35,
+           40
+          ]
+         ]
+        },
+        "claims": {
+         "Over all the months, Coffee sold more in total than Juice.": {
+          "t": "total-greater",
+          "a": "Coffee",
+          "b": "Juice"
+         },
+         "Coffee's sales rose every month.": {
+          "t": "rose-every",
+          "a": "Coffee"
+         },
+         "Over all the months, Juice sold more in total than Tea.": {
+          "t": "total-greater",
+          "a": "Juice",
+          "b": "Tea"
+         },
+         "Coffee was the best seller in Jan.": {
+          "t": "highest-in",
+          "a": "Coffee",
+          "col": "Jan"
+         }
+        }
+       },
+       "options": [
+        "Over all the months, Coffee sold more in total than Juice.",
+        "Coffee's sales rose every month.",
+        "Over all the months, Juice sold more in total than Tea.",
+        "Coffee was the best seller in Jan."
+       ]
+      },
+      "expected": "Over all the months, Juice sold more in total than Tea."
+     }
+    }
+   ],
+   "solvingMethod": "Check each claim against every number it depends on; \"every month\" claims fail on a single exception.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:claim",
+   "data": {
+    "kind": "claim",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+     ],
+     "values": [
+      [
+       23,
+       11,
+       49,
+       21
+      ],
+      [
+       14,
+       28,
+       16,
+       30
+      ],
+      [
+       47,
+       28,
+       35,
+       40
+      ]
+     ]
+    },
+    "claims": {
+     "Over all the months, Coffee sold more in total than Juice.": {
+      "t": "total-greater",
+      "a": "Coffee",
+      "b": "Juice"
+     },
+     "Coffee's sales rose every month.": {
+      "t": "rose-every",
+      "a": "Coffee"
+     },
+     "Over all the months, Juice sold more in total than Tea.": {
+      "t": "total-greater",
+      "a": "Juice",
+      "b": "Tea"
+     },
+     "Coffee was the best seller in Jan.": {
+      "t": "highest-in",
+      "a": "Coffee",
+      "col": "Jan"
+     }
+    }
+   },
+   "options": [
+    "Over all the months, Coffee sold more in total than Juice.",
+    "Coffee's sales rose every month.",
+    "Over all the months, Juice sold more in total than Tea.",
+    "Coffee was the best seller in Jan."
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-claim-L5-0",
+   "category": "critical",
+   "subtype": "ct-claim",
+   "difficulty": 5,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar | Apr / Tea | 31 | 56 | 36 | 25 / Coffee | 46 | 33 | 49 | 30 / Juice | 52 | 14 | 14 | 24. Which statement is supported by the data?",
+   "correctAnswer": "Juice was the best seller in Jan.",
+   "explanation": [
+    {
+     "text": "So the answer is: Juice was the best seller in Jan..",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "claim",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+         ],
+         "values": [
+          [
+           31,
+           56,
+           36,
+           25
+          ],
+          [
+           46,
+           33,
+           49,
+           30
+          ],
+          [
+           52,
+           14,
+           14,
+           24
+          ]
+         ]
+        },
+        "claims": {
+         "Juice was the best seller in Jan.": {
+          "t": "highest-in",
+          "a": "Juice",
+          "col": "Jan"
+         },
+         "Over all the months, Tea sold more in total than Coffee.": {
+          "t": "total-greater",
+          "a": "Tea",
+          "b": "Coffee"
+         },
+         "Coffee sold more than Tea in every month.": {
+          "t": "greater-every",
+          "a": "Coffee",
+          "b": "Tea"
+         },
+         "Over all the months, Juice sold more in total than Coffee.": {
+          "t": "total-greater",
+          "a": "Juice",
+          "b": "Coffee"
+         }
+        }
+       },
+       "options": [
+        "Juice was the best seller in Jan.",
+        "Over all the months, Tea sold more in total than Coffee.",
+        "Coffee sold more than Tea in every month.",
+        "Over all the months, Juice sold more in total than Coffee."
+       ]
+      },
+      "expected": "Juice was the best seller in Jan."
+     }
+    }
+   ],
+   "solvingMethod": "Check each claim against every number it depends on; \"every month\" claims fail on a single exception.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:claim",
+   "data": {
+    "kind": "claim",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+     ],
+     "values": [
+      [
+       31,
+       56,
+       36,
+       25
+      ],
+      [
+       46,
+       33,
+       49,
+       30
+      ],
+      [
+       52,
+       14,
+       14,
+       24
+      ]
+     ]
+    },
+    "claims": {
+     "Juice was the best seller in Jan.": {
+      "t": "highest-in",
+      "a": "Juice",
+      "col": "Jan"
+     },
+     "Over all the months, Tea sold more in total than Coffee.": {
+      "t": "total-greater",
+      "a": "Tea",
+      "b": "Coffee"
+     },
+     "Coffee sold more than Tea in every month.": {
+      "t": "greater-every",
+      "a": "Coffee",
+      "b": "Tea"
+     },
+     "Over all the months, Juice sold more in total than Coffee.": {
+      "t": "total-greater",
+      "a": "Juice",
+      "b": "Coffee"
+     }
+    }
+   },
+   "options": [
+    "Juice was the best seller in Jan.",
+    "Over all the months, Tea sold more in total than Coffee.",
+    "Coffee sold more than Tea in every month.",
+    "Over all the months, Juice sold more in total than Coffee."
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-deadlines-L3-0",
+   "category": "critical",
+   "subtype": "ct-deadlines",
+   "difficulty": 3,
+   "question": "One machine does these jobs one at a time, starting at hour 0. A takes 2 h, due by hour 10; B takes 4 h, due by hour 8; C takes 2 h, due by hour 9; D takes 2 h, due by hour 3. Which order finishes every job on time?",
+   "correctAnswer": "D → C → B → A",
+   "explanation": [
+    {
+     "text": "So the answer is: D → C → B → A.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "deadlines",
+        "jobs": [
+         {
+          "name": "A",
+          "dur": 2,
+          "due": 10
+         },
+         {
+          "name": "B",
+          "dur": 4,
+          "due": 8
+         },
+         {
+          "name": "C",
+          "dur": 2,
+          "due": 9
+         },
+         {
+          "name": "D",
+          "dur": 2,
+          "due": 3
+         }
+        ],
+        "orders": {
+         "D → C → B → A": [
+          "D",
+          "C",
+          "B",
+          "A"
+         ],
+         "B → A → C → D": [
+          "B",
+          "A",
+          "C",
+          "D"
+         ],
+         "C → A → B → D": [
+          "C",
+          "A",
+          "B",
+          "D"
+         ],
+         "D → B → A → C": [
+          "D",
+          "B",
+          "A",
+          "C"
+         ]
+        }
+       },
+       "options": [
+        "D → C → B → A",
+        "B → A → C → D",
+        "C → A → B → D",
+        "D → B → A → C"
+       ]
+      },
+      "expected": "D → C → B → A"
+     }
+    }
+   ],
+   "solvingMethod": "Simulate each order and track the running clock; an order fails at the first late job. Doing the earliest deadline first is a good first guess.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:deadlines",
+   "data": {
+    "kind": "deadlines",
+    "jobs": [
+     {
+      "name": "A",
+      "dur": 2,
+      "due": 10
+     },
+     {
+      "name": "B",
+      "dur": 4,
+      "due": 8
+     },
+     {
+      "name": "C",
+      "dur": 2,
+      "due": 9
+     },
+     {
+      "name": "D",
+      "dur": 2,
+      "due": 3
+     }
+    ],
+    "orders": {
+     "D → C → B → A": [
+      "D",
+      "C",
+      "B",
+      "A"
+     ],
+     "B → A → C → D": [
+      "B",
+      "A",
+      "C",
+      "D"
+     ],
+     "C → A → B → D": [
+      "C",
+      "A",
+      "B",
+      "D"
+     ],
+     "D → B → A → C": [
+      "D",
+      "B",
+      "A",
+      "C"
+     ]
+    }
+   },
+   "options": [
+    "D → C → B → A",
+    "B → A → C → D",
+    "C → A → B → D",
+    "D → B → A → C"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-deadlines-L4-0",
+   "category": "critical",
+   "subtype": "ct-deadlines",
+   "difficulty": 4,
+   "question": "One machine does these jobs one at a time, starting at hour 0. A takes 3 h, due by hour 13; B takes 2 h, due by hour 4; C takes 4 h, due by hour 6; D takes 4 h, due by hour 11. Which order finishes every job on time?",
+   "correctAnswer": "B → C → D → A",
+   "explanation": [
+    {
+     "text": "So the answer is: B → C → D → A.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "deadlines",
+        "jobs": [
+         {
+          "name": "A",
+          "dur": 3,
+          "due": 13
+         },
+         {
+          "name": "B",
+          "dur": 2,
+          "due": 4
+         },
+         {
+          "name": "C",
+          "dur": 4,
+          "due": 6
+         },
+         {
+          "name": "D",
+          "dur": 4,
+          "due": 11
+         }
+        ],
+        "orders": {
+         "A → D → C → B": [
+          "A",
+          "D",
+          "C",
+          "B"
+         ],
+         "D → B → A → C": [
+          "D",
+          "B",
+          "A",
+          "C"
+         ],
+         "A → B → D → C": [
+          "A",
+          "B",
+          "D",
+          "C"
+         ],
+         "B → C → D → A": [
+          "B",
+          "C",
+          "D",
+          "A"
+         ]
+        }
+       },
+       "options": [
+        "A → D → C → B",
+        "D → B → A → C",
+        "A → B → D → C",
+        "B → C → D → A"
+       ]
+      },
+      "expected": "B → C → D → A"
+     }
+    }
+   ],
+   "solvingMethod": "Simulate each order and track the running clock; an order fails at the first late job. Doing the earliest deadline first is a good first guess.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:deadlines",
+   "data": {
+    "kind": "deadlines",
+    "jobs": [
+     {
+      "name": "A",
+      "dur": 3,
+      "due": 13
+     },
+     {
+      "name": "B",
+      "dur": 2,
+      "due": 4
+     },
+     {
+      "name": "C",
+      "dur": 4,
+      "due": 6
+     },
+     {
+      "name": "D",
+      "dur": 4,
+      "due": 11
+     }
+    ],
+    "orders": {
+     "A → D → C → B": [
+      "A",
+      "D",
+      "C",
+      "B"
+     ],
+     "D → B → A → C": [
+      "D",
+      "B",
+      "A",
+      "C"
+     ],
+     "A → B → D → C": [
+      "A",
+      "B",
+      "D",
+      "C"
+     ],
+     "B → C → D → A": [
+      "B",
+      "C",
+      "D",
+      "A"
+     ]
+    }
+   },
+   "options": [
+    "A → D → C → B",
+    "D → B → A → C",
+    "A → B → D → C",
+    "B → C → D → A"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-deadlines-L5-0",
+   "category": "critical",
+   "subtype": "ct-deadlines",
+   "difficulty": 5,
+   "question": "One machine does these jobs one at a time, starting at hour 0. A takes 3 h, due by hour 12; B takes 4 h, due by hour 9; C takes 1 h, due by hour 6; D takes 4 h, due by hour 4. Which order finishes every job on time?",
+   "correctAnswer": "D → C → B → A",
+   "explanation": [
+    {
+     "text": "So the answer is: D → C → B → A.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "deadlines",
+        "jobs": [
+         {
+          "name": "A",
+          "dur": 3,
+          "due": 12
+         },
+         {
+          "name": "B",
+          "dur": 4,
+          "due": 9
+         },
+         {
+          "name": "C",
+          "dur": 1,
+          "due": 6
+         },
+         {
+          "name": "D",
+          "dur": 4,
+          "due": 4
+         }
+        ],
+        "orders": {
+         "B → A → D → C": [
+          "B",
+          "A",
+          "D",
+          "C"
+         ],
+         "D → B → A → C": [
+          "D",
+          "B",
+          "A",
+          "C"
+         ],
+         "C → B → A → D": [
+          "C",
+          "B",
+          "A",
+          "D"
+         ],
+         "D → C → B → A": [
+          "D",
+          "C",
+          "B",
+          "A"
+         ]
+        }
+       },
+       "options": [
+        "B → A → D → C",
+        "D → B → A → C",
+        "C → B → A → D",
+        "D → C → B → A"
+       ]
+      },
+      "expected": "D → C → B → A"
+     }
+    }
+   ],
+   "solvingMethod": "Simulate each order and track the running clock; an order fails at the first late job. Doing the earliest deadline first is a good first guess.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:deadlines",
+   "data": {
+    "kind": "deadlines",
+    "jobs": [
+     {
+      "name": "A",
+      "dur": 3,
+      "due": 12
+     },
+     {
+      "name": "B",
+      "dur": 4,
+      "due": 9
+     },
+     {
+      "name": "C",
+      "dur": 1,
+      "due": 6
+     },
+     {
+      "name": "D",
+      "dur": 4,
+      "due": 4
+     }
+    ],
+    "orders": {
+     "B → A → D → C": [
+      "B",
+      "A",
+      "D",
+      "C"
+     ],
+     "D → B → A → C": [
+      "D",
+      "B",
+      "A",
+      "C"
+     ],
+     "C → B → A → D": [
+      "C",
+      "B",
+      "A",
+      "D"
+     ],
+     "D → C → B → A": [
+      "D",
+      "C",
+      "B",
+      "A"
+     ]
+    }
+   },
+   "options": [
+    "B → A → D → C",
+    "D → B → A → C",
+    "C → B → A → D",
+    "D → C → B → A"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-decision-dominated-L4-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 4,
+   "question": "Higher scores are better on every criterion (quality, price score, battery score). Which laptop should never be chosen, because another laptop is at least as good on every criterion and better on at least one? Laptop A: 8/8/8; Laptop B: 2/6/9; Laptop C: 9/8/2; Laptop D: 1/4/8; Laptop E: 4/9/2",
+   "correctAnswer": "Laptop D",
+   "explanation": [
+    {
+     "text": "So the answer is: Laptop D.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "quality": 8,
+           "price score": 8,
+           "battery score": 8
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "quality": 2,
+           "price score": 6,
+           "battery score": 9
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "quality": 9,
+           "price score": 8,
+           "battery score": 2
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "quality": 1,
+           "price score": 4,
+           "battery score": 8
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "quality": 4,
+           "price score": 9,
+           "battery score": 2
+          }
+         }
+        ],
+        "rule": {
+         "q": "dominated"
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop D"
+     }
+    }
+   ],
+   "solvingMethod": "Compare options in pairs; an option that loses or ties on every criterion to one other option is dominated.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:decision:dominated",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "quality": 8,
+       "price score": 8,
+       "battery score": 8
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "quality": 2,
+       "price score": 6,
+       "battery score": 9
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "quality": 9,
+       "price score": 8,
+       "battery score": 2
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "quality": 1,
+       "price score": 4,
+       "battery score": 8
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "quality": 4,
+       "price score": 9,
+       "battery score": 2
+      }
+     }
+    ],
+    "rule": {
+     "q": "dominated"
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-decision-dominated-L5-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 5,
+   "question": "Higher scores are better on every criterion (quality, price score, battery score). Which laptop should never be chosen, because another laptop is at least as good on every criterion and better on at least one? Laptop A: 1/7/4; Laptop B: 8/9/1; Laptop C: 7/6/5; Laptop D: 1/6/1; Laptop E: 2/8/2",
+   "correctAnswer": "Laptop D",
+   "explanation": [
+    {
+     "text": "So the answer is: Laptop D.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "quality": 1,
+           "price score": 7,
+           "battery score": 4
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "quality": 8,
+           "price score": 9,
+           "battery score": 1
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "quality": 7,
+           "price score": 6,
+           "battery score": 5
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "quality": 1,
+           "price score": 6,
+           "battery score": 1
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "quality": 2,
+           "price score": 8,
+           "battery score": 2
+          }
+         }
+        ],
+        "rule": {
+         "q": "dominated"
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop D"
+     }
+    }
+   ],
+   "solvingMethod": "Compare options in pairs; an option that loses or ties on every criterion to one other option is dominated.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:decision:dominated",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "quality": 1,
+       "price score": 7,
+       "battery score": 4
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "quality": 8,
+       "price score": 9,
+       "battery score": 1
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "quality": 7,
+       "price score": 6,
+       "battery score": 5
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "quality": 1,
+       "price score": 6,
+       "battery score": 1
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "quality": 2,
+       "price score": 8,
+       "battery score": 2
+      }
+     }
+    ],
+    "rule": {
+     "q": "dominated"
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-decision-filter-max-L1-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 1,
+   "question": "You need a laptop costing at most ₹54000 and weighing at most 2.4 kg. Among those, you want the highest rating. Which do you choose? Laptop A: ₹34000, 2.1 kg, rated 4.7; Laptop B: ₹49000, 3 kg, rated 4.8; Laptop C: ₹37000, 1.6 kg, rated 3; Laptop D: ₹50000, 2.1 kg, rated 3.6",
+   "correctAnswer": "Laptop A",
+   "explanation": [
+    {
+     "text": "Within both limits: Laptop A, Laptop C, Laptop D."
+    },
+    {
+     "text": "So the answer is: Laptop A.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "price": 34000,
+           "weight": 2.1,
+           "rating": 4.7
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "price": 49000,
+           "weight": 3,
+           "rating": 4.8
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "price": 37000,
+           "weight": 1.6,
+           "rating": 3
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "price": 50000,
+           "weight": 2.1,
+           "rating": 3.6
+          }
+         }
+        ],
+        "rule": {
+         "q": "filter-best",
+         "need": [
+          {
+           "attr": "price",
+           "op": "at-most",
+           "value": 54000
+          },
+          {
+           "attr": "weight",
+           "op": "at-most",
+           "value": 2.4
+          }
+         ],
+         "goal": {
+          "attr": "rating",
+          "best": "highest"
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D"
+       ]
+      },
+      "expected": "Laptop A"
+     }
+    }
+   ],
+   "solvingMethod": "First remove every option that breaks a hard limit; only then compare on the goal.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "critical:decision:filter-highest",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "price": 34000,
+       "weight": 2.1,
+       "rating": 4.7
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "price": 49000,
+       "weight": 3,
+       "rating": 4.8
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "price": 37000,
+       "weight": 1.6,
+       "rating": 3
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "price": 50000,
+       "weight": 2.1,
+       "rating": 3.6
+      }
+     }
+    ],
+    "rule": {
+     "q": "filter-best",
+     "need": [
+      {
+       "attr": "price",
+       "op": "at-most",
+       "value": 54000
+      },
+      {
+       "attr": "weight",
+       "op": "at-most",
+       "value": 2.4
+      }
+     ],
+     "goal": {
+      "attr": "rating",
+      "best": "highest"
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "critical-decision-filter-max-L2-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 2,
+   "question": "You need a laptop costing at most ₹63000 and weighing at most 2.2 kg. Among those, you want the highest rating. Which do you choose? Laptop A: ₹35000, 1.1 kg, rated 3.2; Laptop B: ₹36000, 2 kg, rated 3; Laptop C: ₹57000, 2.5 kg, rated 3.8; Laptop D: ₹73000, 1.8 kg, rated 4.8",
+   "correctAnswer": "Laptop A",
+   "explanation": [
+    {
+     "text": "Within both limits: Laptop A, Laptop B."
+    },
+    {
+     "text": "So the answer is: Laptop A.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "price": 35000,
+           "weight": 1.1,
+           "rating": 3.2
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "price": 36000,
+           "weight": 2,
+           "rating": 3
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "price": 57000,
+           "weight": 2.5,
+           "rating": 3.8
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "price": 73000,
+           "weight": 1.8,
+           "rating": 4.8
+          }
+         }
+        ],
+        "rule": {
+         "q": "filter-best",
+         "need": [
+          {
+           "attr": "price",
+           "op": "at-most",
+           "value": 63000
+          },
+          {
+           "attr": "weight",
+           "op": "at-most",
+           "value": 2.2
+          }
+         ],
+         "goal": {
+          "attr": "rating",
+          "best": "highest"
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D"
+       ]
+      },
+      "expected": "Laptop A"
+     }
+    }
+   ],
+   "solvingMethod": "First remove every option that breaks a hard limit; only then compare on the goal.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:decision:filter-highest",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "price": 35000,
+       "weight": 1.1,
+       "rating": 3.2
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "price": 36000,
+       "weight": 2,
+       "rating": 3
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "price": 57000,
+       "weight": 2.5,
+       "rating": 3.8
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "price": 73000,
+       "weight": 1.8,
+       "rating": 4.8
+      }
+     }
+    ],
+    "rule": {
+     "q": "filter-best",
+     "need": [
+      {
+       "attr": "price",
+       "op": "at-most",
+       "value": 63000
+      },
+      {
+       "attr": "weight",
+       "op": "at-most",
+       "value": 2.2
+      }
+     ],
+     "goal": {
+      "attr": "rating",
+      "best": "highest"
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-decision-filter-max-L3-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 3,
+   "question": "You need a laptop costing at most ₹67000 and weighing at most 1.6 kg. Among those, you want the highest rating. Which do you choose? Laptop A: ₹35000, 1.4 kg, rated 3; Laptop B: ₹86000, 2.3 kg, rated 3.9; Laptop C: ₹52000, 1.7 kg, rated 4.3; Laptop D: ₹79000, 2.4 kg, rated 4.4; Laptop E: ₹63000, 1.1 kg, rated 3.5",
+   "correctAnswer": "Laptop E",
+   "explanation": [
+    {
+     "text": "Within both limits: Laptop A, Laptop E."
+    },
+    {
+     "text": "So the answer is: Laptop E.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "price": 35000,
+           "weight": 1.4,
+           "rating": 3
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "price": 86000,
+           "weight": 2.3,
+           "rating": 3.9
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "price": 52000,
+           "weight": 1.7,
+           "rating": 4.3
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "price": 79000,
+           "weight": 2.4,
+           "rating": 4.4
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "price": 63000,
+           "weight": 1.1,
+           "rating": 3.5
+          }
+         }
+        ],
+        "rule": {
+         "q": "filter-best",
+         "need": [
+          {
+           "attr": "price",
+           "op": "at-most",
+           "value": 67000
+          },
+          {
+           "attr": "weight",
+           "op": "at-most",
+           "value": 1.6
+          }
+         ],
+         "goal": {
+          "attr": "rating",
+          "best": "highest"
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop E"
+     }
+    }
+   ],
+   "solvingMethod": "First remove every option that breaks a hard limit; only then compare on the goal.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:decision:filter-highest",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "price": 35000,
+       "weight": 1.4,
+       "rating": 3
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "price": 86000,
+       "weight": 2.3,
+       "rating": 3.9
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "price": 52000,
+       "weight": 1.7,
+       "rating": 4.3
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "price": 79000,
+       "weight": 2.4,
+       "rating": 4.4
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "price": 63000,
+       "weight": 1.1,
+       "rating": 3.5
+      }
+     }
+    ],
+    "rule": {
+     "q": "filter-best",
+     "need": [
+      {
+       "attr": "price",
+       "op": "at-most",
+       "value": 67000
+      },
+      {
+       "attr": "weight",
+       "op": "at-most",
+       "value": 1.6
+      }
+     ],
+     "goal": {
+      "attr": "rating",
+      "best": "highest"
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-decision-filter-min-L2-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 2,
+   "question": "You need a laptop rated at least 4 and weighing at most 2.4 kg, as cheaply as possible. Which do you choose? Laptop A: ₹33000, 1.3 kg, rated 3.6; Laptop B: ₹40000, 2 kg, rated 5; Laptop C: ₹88000, 1.1 kg, rated 3.6; Laptop D: ₹50000, 1.5 kg, rated 4.7",
+   "correctAnswer": "Laptop B",
+   "explanation": [
+    {
+     "text": "Meeting both requirements: Laptop B, Laptop D."
+    },
+    {
+     "text": "So the answer is: Laptop B.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "price": 33000,
+           "weight": 1.3,
+           "rating": 3.6
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "price": 40000,
+           "weight": 2,
+           "rating": 5
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "price": 88000,
+           "weight": 1.1,
+           "rating": 3.6
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "price": 50000,
+           "weight": 1.5,
+           "rating": 4.7
+          }
+         }
+        ],
+        "rule": {
+         "q": "filter-best",
+         "need": [
+          {
+           "attr": "rating",
+           "op": "at-least",
+           "value": 4
+          },
+          {
+           "attr": "weight",
+           "op": "at-most",
+           "value": 2.4
+          }
+         ],
+         "goal": {
+          "attr": "price",
+          "best": "lowest"
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D"
+       ]
+      },
+      "expected": "Laptop B"
+     }
+    }
+   ],
+   "solvingMethod": "Apply both requirements first; the cheapest option overall may not qualify.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:decision:filter-lowest",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "price": 33000,
+       "weight": 1.3,
+       "rating": 3.6
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "price": 40000,
+       "weight": 2,
+       "rating": 5
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "price": 88000,
+       "weight": 1.1,
+       "rating": 3.6
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "price": 50000,
+       "weight": 1.5,
+       "rating": 4.7
+      }
+     }
+    ],
+    "rule": {
+     "q": "filter-best",
+     "need": [
+      {
+       "attr": "rating",
+       "op": "at-least",
+       "value": 4
+      },
+      {
+       "attr": "weight",
+       "op": "at-most",
+       "value": 2.4
+      }
+     ],
+     "goal": {
+      "attr": "price",
+      "best": "lowest"
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-decision-filter-min-L3-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 3,
+   "question": "You need a laptop rated at least 3.8 and weighing at most 2.5 kg, as cheaply as possible. Which do you choose? Laptop A: ₹78000, 2.2 kg, rated 4.8; Laptop B: ₹58000, 1 kg, rated 3.3; Laptop C: ₹73000, 1.7 kg, rated 4.8; Laptop D: ₹41000, 2.3 kg, rated 3.7; Laptop E: ₹62000, 1.6 kg, rated 4.6",
+   "correctAnswer": "Laptop E",
+   "explanation": [
+    {
+     "text": "Meeting both requirements: Laptop A, Laptop C, Laptop E."
+    },
+    {
+     "text": "So the answer is: Laptop E.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "price": 78000,
+           "weight": 2.2,
+           "rating": 4.8
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "price": 58000,
+           "weight": 1,
+           "rating": 3.3
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "price": 73000,
+           "weight": 1.7,
+           "rating": 4.8
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "price": 41000,
+           "weight": 2.3,
+           "rating": 3.7
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "price": 62000,
+           "weight": 1.6,
+           "rating": 4.6
+          }
+         }
+        ],
+        "rule": {
+         "q": "filter-best",
+         "need": [
+          {
+           "attr": "rating",
+           "op": "at-least",
+           "value": 3.8
+          },
+          {
+           "attr": "weight",
+           "op": "at-most",
+           "value": 2.5
+          }
+         ],
+         "goal": {
+          "attr": "price",
+          "best": "lowest"
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop E"
+     }
+    }
+   ],
+   "solvingMethod": "Apply both requirements first; the cheapest option overall may not qualify.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:decision:filter-lowest",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "price": 78000,
+       "weight": 2.2,
+       "rating": 4.8
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "price": 58000,
+       "weight": 1,
+       "rating": 3.3
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "price": 73000,
+       "weight": 1.7,
+       "rating": 4.8
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "price": 41000,
+       "weight": 2.3,
+       "rating": 3.7
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "price": 62000,
+       "weight": 1.6,
+       "rating": 4.6
+      }
+     }
+    ],
+    "rule": {
+     "q": "filter-best",
+     "need": [
+      {
+       "attr": "rating",
+       "op": "at-least",
+       "value": 3.8
+      },
+      {
+       "attr": "weight",
+       "op": "at-most",
+       "value": 2.5
+      }
+     ],
+     "goal": {
+      "attr": "price",
+      "best": "lowest"
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-decision-filter-min-L4-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 4,
+   "question": "You need a laptop rated at least 3.8 and weighing at most 1.8 kg, as cheaply as possible. Which do you choose? Laptop A: ₹40000, 1.6 kg, rated 3.5; Laptop B: ₹73000, 1.7 kg, rated 4.1; Laptop C: ₹59000, 2.7 kg, rated 5; Laptop D: ₹87000, 1.5 kg, rated 4.2; Laptop E: ₹31000, 2.4 kg, rated 3.1",
+   "correctAnswer": "Laptop B",
+   "explanation": [
+    {
+     "text": "Meeting both requirements: Laptop B, Laptop D."
+    },
+    {
+     "text": "So the answer is: Laptop B.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "price": 40000,
+           "weight": 1.6,
+           "rating": 3.5
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "price": 73000,
+           "weight": 1.7,
+           "rating": 4.1
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "price": 59000,
+           "weight": 2.7,
+           "rating": 5
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "price": 87000,
+           "weight": 1.5,
+           "rating": 4.2
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "price": 31000,
+           "weight": 2.4,
+           "rating": 3.1
+          }
+         }
+        ],
+        "rule": {
+         "q": "filter-best",
+         "need": [
+          {
+           "attr": "rating",
+           "op": "at-least",
+           "value": 3.8
+          },
+          {
+           "attr": "weight",
+           "op": "at-most",
+           "value": 1.8
+          }
+         ],
+         "goal": {
+          "attr": "price",
+          "best": "lowest"
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop B"
+     }
+    }
+   ],
+   "solvingMethod": "Apply both requirements first; the cheapest option overall may not qualify.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:decision:filter-lowest",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "price": 40000,
+       "weight": 1.6,
+       "rating": 3.5
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "price": 73000,
+       "weight": 1.7,
+       "rating": 4.1
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "price": 59000,
+       "weight": 2.7,
+       "rating": 5
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "price": 87000,
+       "weight": 1.5,
+       "rating": 4.2
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "price": 31000,
+       "weight": 2.4,
+       "rating": 3.1
+      }
+     }
+    ],
+    "rule": {
+     "q": "filter-best",
+     "need": [
+      {
+       "attr": "rating",
+       "op": "at-least",
+       "value": 3.8
+      },
+      {
+       "attr": "weight",
+       "op": "at-most",
+       "value": 1.8
+      }
+     ],
+     "goal": {
+      "attr": "price",
+      "best": "lowest"
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-decision-weighted-L3-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 3,
+   "question": "Each laptop is scored 1–9 on quality, price score, battery score. The weights are quality ×3, price score ×4, battery score ×3. Which laptop has the highest weighted total? Laptop A: 9/1/3; Laptop B: 1/3/9; Laptop C: 3/4/8; Laptop D: 5/4/9; Laptop E: 8/4/4",
+   "correctAnswer": "Laptop D",
+   "explanation": [
+    {
+     "text": "Weighted totals: Laptop A 40, Laptop B 42, Laptop C 49, Laptop D 58, Laptop E 52."
+    },
+    {
+     "text": "So the answer is: Laptop D.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "quality": 9,
+           "price score": 1,
+           "battery score": 3
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "quality": 1,
+           "price score": 3,
+           "battery score": 9
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "quality": 3,
+           "price score": 4,
+           "battery score": 8
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "quality": 5,
+           "price score": 4,
+           "battery score": 9
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "quality": 8,
+           "price score": 4,
+           "battery score": 4
+          }
+         }
+        ],
+        "rule": {
+         "q": "weighted",
+         "weights": {
+          "quality": 3,
+          "price score": 4,
+          "battery score": 3
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop D"
+     }
+    }
+   ],
+   "solvingMethod": "Multiply each score by its weight and add; compare totals rather than eyeballing single scores.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:decision:weighted",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "quality": 9,
+       "price score": 1,
+       "battery score": 3
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "quality": 1,
+       "price score": 3,
+       "battery score": 9
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "quality": 3,
+       "price score": 4,
+       "battery score": 8
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "quality": 5,
+       "price score": 4,
+       "battery score": 9
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "quality": 8,
+       "price score": 4,
+       "battery score": 4
+      }
+     }
+    ],
+    "rule": {
+     "q": "weighted",
+     "weights": {
+      "quality": 3,
+      "price score": 4,
+      "battery score": 3
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-decision-weighted-L4-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 4,
+   "question": "Each laptop is scored 1–9 on quality, price score, battery score. The weights are quality ×4, price score ×2, battery score ×1. Which laptop has the highest weighted total? Laptop A: 9/3/3; Laptop B: 3/1/7; Laptop C: 7/1/4; Laptop D: 6/6/8; Laptop E: 8/4/3",
+   "correctAnswer": "Laptop A",
+   "explanation": [
+    {
+     "text": "Weighted totals: Laptop A 45, Laptop B 21, Laptop C 34, Laptop D 44, Laptop E 43."
+    },
+    {
+     "text": "So the answer is: Laptop A.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "quality": 9,
+           "price score": 3,
+           "battery score": 3
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "quality": 3,
+           "price score": 1,
+           "battery score": 7
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "quality": 7,
+           "price score": 1,
+           "battery score": 4
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "quality": 6,
+           "price score": 6,
+           "battery score": 8
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "quality": 8,
+           "price score": 4,
+           "battery score": 3
+          }
+         }
+        ],
+        "rule": {
+         "q": "weighted",
+         "weights": {
+          "quality": 4,
+          "price score": 2,
+          "battery score": 1
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop A"
+     }
+    }
+   ],
+   "solvingMethod": "Multiply each score by its weight and add; compare totals rather than eyeballing single scores.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:decision:weighted",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "quality": 9,
+       "price score": 3,
+       "battery score": 3
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "quality": 3,
+       "price score": 1,
+       "battery score": 7
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "quality": 7,
+       "price score": 1,
+       "battery score": 4
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "quality": 6,
+       "price score": 6,
+       "battery score": 8
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "quality": 8,
+       "price score": 4,
+       "battery score": 3
+      }
+     }
+    ],
+    "rule": {
+     "q": "weighted",
+     "weights": {
+      "quality": 4,
+      "price score": 2,
+      "battery score": 1
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-decision-weighted-L5-0",
+   "category": "critical",
+   "subtype": "ct-decision",
+   "difficulty": 5,
+   "question": "Each laptop is scored 1–9 on quality, price score, battery score. The weights are quality ×4, price score ×3, battery score ×2. Which laptop has the highest weighted total? Laptop A: 1/5/6; Laptop B: 6/5/4; Laptop C: 6/1/9; Laptop D: 4/1/2; Laptop E: 4/6/4",
+   "correctAnswer": "Laptop B",
+   "explanation": [
+    {
+     "text": "Weighted totals: Laptop A 31, Laptop B 47, Laptop C 45, Laptop D 23, Laptop E 42."
+    },
+    {
+     "text": "So the answer is: Laptop B.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "decision",
+        "items": [
+         {
+          "name": "Laptop A",
+          "attrs": {
+           "quality": 1,
+           "price score": 5,
+           "battery score": 6
+          }
+         },
+         {
+          "name": "Laptop B",
+          "attrs": {
+           "quality": 6,
+           "price score": 5,
+           "battery score": 4
+          }
+         },
+         {
+          "name": "Laptop C",
+          "attrs": {
+           "quality": 6,
+           "price score": 1,
+           "battery score": 9
+          }
+         },
+         {
+          "name": "Laptop D",
+          "attrs": {
+           "quality": 4,
+           "price score": 1,
+           "battery score": 2
+          }
+         },
+         {
+          "name": "Laptop E",
+          "attrs": {
+           "quality": 4,
+           "price score": 6,
+           "battery score": 4
+          }
+         }
+        ],
+        "rule": {
+         "q": "weighted",
+         "weights": {
+          "quality": 4,
+          "price score": 3,
+          "battery score": 2
+         }
+        }
+       },
+       "options": [
+        "Laptop A",
+        "Laptop B",
+        "Laptop C",
+        "Laptop D",
+        "Laptop E"
+       ]
+      },
+      "expected": "Laptop B"
+     }
+    }
+   ],
+   "solvingMethod": "Multiply each score by its weight and add; compare totals rather than eyeballing single scores.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:decision:weighted",
+   "data": {
+    "kind": "decision",
+    "items": [
+     {
+      "name": "Laptop A",
+      "attrs": {
+       "quality": 1,
+       "price score": 5,
+       "battery score": 6
+      }
+     },
+     {
+      "name": "Laptop B",
+      "attrs": {
+       "quality": 6,
+       "price score": 5,
+       "battery score": 4
+      }
+     },
+     {
+      "name": "Laptop C",
+      "attrs": {
+       "quality": 6,
+       "price score": 1,
+       "battery score": 9
+      }
+     },
+     {
+      "name": "Laptop D",
+      "attrs": {
+       "quality": 4,
+       "price score": 1,
+       "battery score": 2
+      }
+     },
+     {
+      "name": "Laptop E",
+      "attrs": {
+       "quality": 4,
+       "price score": 6,
+       "battery score": 4
+      }
+     }
+    ],
+    "rule": {
+     "q": "weighted",
+     "weights": {
+      "quality": 4,
+      "price score": 3,
+      "battery score": 2
+     }
+    }
+   },
+   "options": [
+    "Laptop A",
+    "Laptop B",
+    "Laptop C",
+    "Laptop D",
+    "Laptop E"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-diagnose-L2-0",
+   "category": "critical",
+   "subtype": "ct-diagnose",
+   "difficulty": 2,
+   "question": "After a lunch, some people felt ill. Asha ate curry, rice, salad and was ill; Ben ate fish, rice, salad and was ill; Chen ate curry, salad and was fine; Dara ate rice and was ill. Assuming one food caused it, which one?",
+   "correctAnswer": "rice",
+   "explanation": [
+    {
+     "text": "So the answer is: rice.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "diagnose",
+        "factors": [
+         "salad",
+         "fish",
+         "rice",
+         "curry"
+        ],
+        "cases": [
+         {
+          "name": "Asha",
+          "present": [
+           "curry",
+           "rice",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Ben",
+          "present": [
+           "fish",
+           "rice",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Chen",
+          "present": [
+           "curry",
+           "salad"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Dara",
+          "present": [
+           "rice"
+          ],
+          "affected": true
+         }
+        ]
+       },
+       "options": [
+        "salad",
+        "fish",
+        "rice",
+        "curry"
+       ]
+      },
+      "expected": "rice"
+     }
+    }
+   ],
+   "solvingMethod": "The cause must appear in every ill case and be missing from every fine case.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:diagnose",
+   "data": {
+    "kind": "diagnose",
+    "factors": [
+     "salad",
+     "fish",
+     "rice",
+     "curry"
+    ],
+    "cases": [
+     {
+      "name": "Asha",
+      "present": [
+       "curry",
+       "rice",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Ben",
+      "present": [
+       "fish",
+       "rice",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Chen",
+      "present": [
+       "curry",
+       "salad"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Dara",
+      "present": [
+       "rice"
+      ],
+      "affected": true
+     }
+    ]
+   },
+   "options": [
+    "salad",
+    "fish",
+    "rice",
+    "curry"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-diagnose-L3-0",
+   "category": "critical",
+   "subtype": "ct-diagnose",
+   "difficulty": 3,
+   "question": "After a lunch, some people felt ill. Asha ate cake, fish and was fine; Ben ate curry, rice, salad and was ill; Chen ate curry, fish, rice and was ill; Dara ate cake, curry, fish, salad and was ill; Eli ate fish, rice, salad and was fine. Assuming one food caused it, which one?",
+   "correctAnswer": "curry",
+   "explanation": [
+    {
+     "text": "So the answer is: curry.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "diagnose",
+        "factors": [
+         "salad",
+         "fish",
+         "rice",
+         "curry",
+         "cake"
+        ],
+        "cases": [
+         {
+          "name": "Asha",
+          "present": [
+           "cake",
+           "fish"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Ben",
+          "present": [
+           "curry",
+           "rice",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Chen",
+          "present": [
+           "curry",
+           "fish",
+           "rice"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Dara",
+          "present": [
+           "cake",
+           "curry",
+           "fish",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Eli",
+          "present": [
+           "fish",
+           "rice",
+           "salad"
+          ],
+          "affected": false
+         }
+        ]
+       },
+       "options": [
+        "salad",
+        "fish",
+        "rice",
+        "curry",
+        "cake"
+       ]
+      },
+      "expected": "curry"
+     }
+    }
+   ],
+   "solvingMethod": "The cause must appear in every ill case and be missing from every fine case.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:diagnose",
+   "data": {
+    "kind": "diagnose",
+    "factors": [
+     "salad",
+     "fish",
+     "rice",
+     "curry",
+     "cake"
+    ],
+    "cases": [
+     {
+      "name": "Asha",
+      "present": [
+       "cake",
+       "fish"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Ben",
+      "present": [
+       "curry",
+       "rice",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Chen",
+      "present": [
+       "curry",
+       "fish",
+       "rice"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Dara",
+      "present": [
+       "cake",
+       "curry",
+       "fish",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Eli",
+      "present": [
+       "fish",
+       "rice",
+       "salad"
+      ],
+      "affected": false
+     }
+    ]
+   },
+   "options": [
+    "salad",
+    "fish",
+    "rice",
+    "curry",
+    "cake"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-diagnose-L4-0",
+   "category": "critical",
+   "subtype": "ct-diagnose",
+   "difficulty": 4,
+   "question": "After a lunch, some people felt ill. Asha ate cake, curry, juice, salad and was ill; Ben ate juice and was fine; Chen ate juice and was fine; Dara ate cake, fish, salad and was ill; Eli ate cake, curry and was fine; Farah ate juice, salad and was ill. Assuming one food caused it, which one?",
+   "correctAnswer": "salad",
+   "explanation": [
+    {
+     "text": "So the answer is: salad.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "diagnose",
+        "factors": [
+         "salad",
+         "fish",
+         "rice",
+         "curry",
+         "cake",
+         "juice"
+        ],
+        "cases": [
+         {
+          "name": "Asha",
+          "present": [
+           "cake",
+           "curry",
+           "juice",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Ben",
+          "present": [
+           "juice"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Chen",
+          "present": [
+           "juice"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Dara",
+          "present": [
+           "cake",
+           "fish",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Eli",
+          "present": [
+           "cake",
+           "curry"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Farah",
+          "present": [
+           "juice",
+           "salad"
+          ],
+          "affected": true
+         }
+        ]
+       },
+       "options": [
+        "salad",
+        "fish",
+        "rice",
+        "curry",
+        "cake",
+        "juice"
+       ]
+      },
+      "expected": "salad"
+     }
+    }
+   ],
+   "solvingMethod": "The cause must appear in every ill case and be missing from every fine case.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:diagnose",
+   "data": {
+    "kind": "diagnose",
+    "factors": [
+     "salad",
+     "fish",
+     "rice",
+     "curry",
+     "cake",
+     "juice"
+    ],
+    "cases": [
+     {
+      "name": "Asha",
+      "present": [
+       "cake",
+       "curry",
+       "juice",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Ben",
+      "present": [
+       "juice"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Chen",
+      "present": [
+       "juice"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Dara",
+      "present": [
+       "cake",
+       "fish",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Eli",
+      "present": [
+       "cake",
+       "curry"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Farah",
+      "present": [
+       "juice",
+       "salad"
+      ],
+      "affected": true
+     }
+    ]
+   },
+   "options": [
+    "salad",
+    "fish",
+    "rice",
+    "curry",
+    "cake",
+    "juice"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-diagnose-L5-0",
+   "category": "critical",
+   "subtype": "ct-diagnose",
+   "difficulty": 5,
+   "question": "After a lunch, some people felt ill. Asha ate cake, fish, juice and was ill; Ben ate curry, salad and was fine; Chen ate juice, salad and was fine; Dara ate cake, curry, fish, juice, salad and was ill; Eli ate cake, curry, juice, rice, salad and was fine; Farah ate salad and was fine; Gita ate curry, salad and was fine. Assuming one food caused it, which one?",
+   "correctAnswer": "fish",
+   "explanation": [
+    {
+     "text": "So the answer is: fish.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "diagnose",
+        "factors": [
+         "salad",
+         "fish",
+         "rice",
+         "curry",
+         "cake",
+         "juice"
+        ],
+        "cases": [
+         {
+          "name": "Asha",
+          "present": [
+           "cake",
+           "fish",
+           "juice"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Ben",
+          "present": [
+           "curry",
+           "salad"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Chen",
+          "present": [
+           "juice",
+           "salad"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Dara",
+          "present": [
+           "cake",
+           "curry",
+           "fish",
+           "juice",
+           "salad"
+          ],
+          "affected": true
+         },
+         {
+          "name": "Eli",
+          "present": [
+           "cake",
+           "curry",
+           "juice",
+           "rice",
+           "salad"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Farah",
+          "present": [
+           "salad"
+          ],
+          "affected": false
+         },
+         {
+          "name": "Gita",
+          "present": [
+           "curry",
+           "salad"
+          ],
+          "affected": false
+         }
+        ]
+       },
+       "options": [
+        "salad",
+        "fish",
+        "rice",
+        "curry",
+        "cake",
+        "juice"
+       ]
+      },
+      "expected": "fish"
+     }
+    }
+   ],
+   "solvingMethod": "The cause must appear in every ill case and be missing from every fine case.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:diagnose",
+   "data": {
+    "kind": "diagnose",
+    "factors": [
+     "salad",
+     "fish",
+     "rice",
+     "curry",
+     "cake",
+     "juice"
+    ],
+    "cases": [
+     {
+      "name": "Asha",
+      "present": [
+       "cake",
+       "fish",
+       "juice"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Ben",
+      "present": [
+       "curry",
+       "salad"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Chen",
+      "present": [
+       "juice",
+       "salad"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Dara",
+      "present": [
+       "cake",
+       "curry",
+       "fish",
+       "juice",
+       "salad"
+      ],
+      "affected": true
+     },
+     {
+      "name": "Eli",
+      "present": [
+       "cake",
+       "curry",
+       "juice",
+       "rice",
+       "salad"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Farah",
+      "present": [
+       "salad"
+      ],
+      "affected": false
+     },
+     {
+      "name": "Gita",
+      "present": [
+       "curry",
+       "salad"
+      ],
+      "affected": false
+     }
+    ]
+   },
+   "options": [
+    "salad",
+    "fish",
+    "rice",
+    "curry",
+    "cake",
+    "juice"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-eligibility-count-L3-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 3,
+   "question": "A reward goes to anyone who (is a member OR has spent at least ₹2000) AND is aged at least 21. Asha: age 55, not a member, spent ₹2300, 15 visits; Ben: age 40, member, spent ₹2300, 9 visits; Chen: age 28, member, spent ₹700, 16 visits; Dara: age 55, member, spent ₹1700, 9 visits; Eli: age 40, not a member, spent ₹2300, 6 visits; Farah: age 28, not a member, spent ₹1400, 14 visits. How many of them get the reward?",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "Eligible: Asha, Ben, Chen, Dara, Eli."
+    },
+    {
+     "text": "So the answer is: 5.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 55,
+           "member": 0,
+           "spent": 2300,
+           "visits": 15
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 40,
+           "member": 1,
+           "spent": 2300,
+           "visits": 9
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 28,
+           "member": 1,
+           "spent": 700,
+           "visits": 16
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 55,
+           "member": 1,
+           "spent": 1700,
+           "visits": 9
+          }
+         },
+         {
+          "name": "Eli",
+          "attrs": {
+           "age": 40,
+           "member": 0,
+           "spent": 2300,
+           "visits": 6
+          }
+         },
+         {
+          "name": "Farah",
+          "attrs": {
+           "age": 28,
+           "member": 0,
+           "spent": 1400,
+           "visits": 14
+          }
+         }
+        ],
+        "rule": {
+         "op": "and",
+         "args": [
+          {
+           "op": "or",
+           "args": [
+            {
+             "op": "is",
+             "attr": "member"
+            },
+            {
+             "op": "ge",
+             "attr": "spent",
+             "value": 2000
+            }
+           ]
+          },
+          {
+           "op": "ge",
+           "attr": "age",
+           "value": 21
+          }
+         ]
+        },
+        "q": "count"
+       },
+       "options": [
+        "7",
+        "10",
+        "4",
+        "5"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Go through the people one by one and keep a tally.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:count",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 55,
+       "member": 0,
+       "spent": 2300,
+       "visits": 15
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 40,
+       "member": 1,
+       "spent": 2300,
+       "visits": 9
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 28,
+       "member": 1,
+       "spent": 700,
+       "visits": 16
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 55,
+       "member": 1,
+       "spent": 1700,
+       "visits": 9
+      }
+     },
+     {
+      "name": "Eli",
+      "attrs": {
+       "age": 40,
+       "member": 0,
+       "spent": 2300,
+       "visits": 6
+      }
+     },
+     {
+      "name": "Farah",
+      "attrs": {
+       "age": 28,
+       "member": 0,
+       "spent": 1400,
+       "visits": 14
+      }
+     }
+    ],
+    "rule": {
+     "op": "and",
+     "args": [
+      {
+       "op": "or",
+       "args": [
+        {
+         "op": "is",
+         "attr": "member"
+        },
+        {
+         "op": "ge",
+         "attr": "spent",
+         "value": 2000
+        }
+       ]
+      },
+      {
+       "op": "ge",
+       "attr": "age",
+       "value": 21
+      }
+     ]
+    },
+    "q": "count"
+   },
+   "options": [
+    "7",
+    "10",
+    "4",
+    "5"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-eligibility-count-L4-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 4,
+   "question": "A reward goes to anyone who (NOT (is a member) AND has made at least 12 visits) OR has spent at least ₹500. Asha: age 61, member, spent ₹200, 12 visits; Ben: age 49, member, spent ₹200, 8 visits; Chen: age 67, member, spent ₹2900, 4 visits; Dara: age 34, not a member, spent ₹500, 7 visits; Eli: age 57, member, spent ₹1200, 15 visits; Farah: age 66, not a member, spent ₹2100, 12 visits. How many of them get the reward?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "Eligible: Chen, Dara, Eli, Farah."
+    },
+    {
+     "text": "So the answer is: 4.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 61,
+           "member": 1,
+           "spent": 200,
+           "visits": 12
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 49,
+           "member": 1,
+           "spent": 200,
+           "visits": 8
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 67,
+           "member": 1,
+           "spent": 2900,
+           "visits": 4
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 34,
+           "member": 0,
+           "spent": 500,
+           "visits": 7
+          }
+         },
+         {
+          "name": "Eli",
+          "attrs": {
+           "age": 57,
+           "member": 1,
+           "spent": 1200,
+           "visits": 15
+          }
+         },
+         {
+          "name": "Farah",
+          "attrs": {
+           "age": 66,
+           "member": 0,
+           "spent": 2100,
+           "visits": 12
+          }
+         }
+        ],
+        "rule": {
+         "op": "or",
+         "args": [
+          {
+           "op": "and",
+           "args": [
+            {
+             "op": "not",
+             "arg": {
+              "op": "is",
+              "attr": "member"
+             }
+            },
+            {
+             "op": "ge",
+             "attr": "visits",
+             "value": 12
+            }
+           ]
+          },
+          {
+           "op": "ge",
+           "attr": "spent",
+           "value": 500
+          }
+         ]
+        },
+        "q": "count"
+       },
+       "options": [
+        "4",
+        "6",
+        "2",
+        "3"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Go through the people one by one and keep a tally.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:count",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 61,
+       "member": 1,
+       "spent": 200,
+       "visits": 12
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 49,
+       "member": 1,
+       "spent": 200,
+       "visits": 8
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 67,
+       "member": 1,
+       "spent": 2900,
+       "visits": 4
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 34,
+       "member": 0,
+       "spent": 500,
+       "visits": 7
+      }
+     },
+     {
+      "name": "Eli",
+      "attrs": {
+       "age": 57,
+       "member": 1,
+       "spent": 1200,
+       "visits": 15
+      }
+     },
+     {
+      "name": "Farah",
+      "attrs": {
+       "age": 66,
+       "member": 0,
+       "spent": 2100,
+       "visits": 12
+      }
+     }
+    ],
+    "rule": {
+     "op": "or",
+     "args": [
+      {
+       "op": "and",
+       "args": [
+        {
+         "op": "not",
+         "arg": {
+          "op": "is",
+          "attr": "member"
+         }
+        },
+        {
+         "op": "ge",
+         "attr": "visits",
+         "value": 12
+        }
+       ]
+      },
+      {
+       "op": "ge",
+       "attr": "spent",
+       "value": 500
+      }
+     ]
+    },
+    "q": "count"
+   },
+   "options": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-eligibility-count-L5-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 5,
+   "question": "A reward goes to anyone who is aged at least 21 AND (is a member OR has made at least 12 visits) AND NOT (has spent under ₹1000). Asha: age 47, member, spent ₹1200, 19 visits; Ben: age 68, not a member, spent ₹2900, 1 visit; Chen: age 25, member, spent ₹600, 4 visits; Dara: age 67, member, spent ₹1400, 16 visits; Eli: age 32, not a member, spent ₹2400, 5 visits; Farah: age 33, not a member, spent ₹200, 10 visits. How many of them get the reward?",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "Eligible: Asha, Dara."
+    },
+    {
+     "text": "So the answer is: 2.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 47,
+           "member": 1,
+           "spent": 1200,
+           "visits": 19
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 68,
+           "member": 0,
+           "spent": 2900,
+           "visits": 1
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 25,
+           "member": 1,
+           "spent": 600,
+           "visits": 4
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 67,
+           "member": 1,
+           "spent": 1400,
+           "visits": 16
+          }
+         },
+         {
+          "name": "Eli",
+          "attrs": {
+           "age": 32,
+           "member": 0,
+           "spent": 2400,
+           "visits": 5
+          }
+         },
+         {
+          "name": "Farah",
+          "attrs": {
+           "age": 33,
+           "member": 0,
+           "spent": 200,
+           "visits": 10
+          }
+         }
+        ],
+        "rule": {
+         "op": "and",
+         "args": [
+          {
+           "op": "ge",
+           "attr": "age",
+           "value": 21
+          },
+          {
+           "op": "or",
+           "args": [
+            {
+             "op": "is",
+             "attr": "member"
+            },
+            {
+             "op": "ge",
+             "attr": "visits",
+             "value": 12
+            }
+           ]
+          },
+          {
+           "op": "not",
+           "arg": {
+            "op": "lt",
+            "attr": "spent",
+            "value": 1000
+           }
+          }
+         ]
+        },
+        "q": "count"
+       },
+       "options": [
+        "4",
+        "7",
+        "2",
+        "3"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "Go through the people one by one and keep a tally.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:count",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 47,
+       "member": 1,
+       "spent": 1200,
+       "visits": 19
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 68,
+       "member": 0,
+       "spent": 2900,
+       "visits": 1
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 25,
+       "member": 1,
+       "spent": 600,
+       "visits": 4
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 67,
+       "member": 1,
+       "spent": 1400,
+       "visits": 16
+      }
+     },
+     {
+      "name": "Eli",
+      "attrs": {
+       "age": 32,
+       "member": 0,
+       "spent": 2400,
+       "visits": 5
+      }
+     },
+     {
+      "name": "Farah",
+      "attrs": {
+       "age": 33,
+       "member": 0,
+       "spent": 200,
+       "visits": 10
+      }
+     }
+    ],
+    "rule": {
+     "op": "and",
+     "args": [
+      {
+       "op": "ge",
+       "attr": "age",
+       "value": 21
+      },
+      {
+       "op": "or",
+       "args": [
+        {
+         "op": "is",
+         "attr": "member"
+        },
+        {
+         "op": "ge",
+         "attr": "visits",
+         "value": 12
+        }
+       ]
+      },
+      {
+       "op": "not",
+       "arg": {
+        "op": "lt",
+        "attr": "spent",
+        "value": 1000
+       }
+      }
+     ]
+    },
+    "q": "count"
+   },
+   "options": [
+    "4",
+    "7",
+    "2",
+    "3"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-eligibility-who-L1-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 1,
+   "question": "A reward goes to anyone who is aged at least 18 AND is a member. Asha: age 40, not a member, spent ₹2700, 18 visits; Ben: age 37, not a member, spent ₹100, 18 visits; Chen: age 32, member, spent ₹2900, 6 visits; Dara: age 21, not a member, spent ₹2400, 8 visits. Who gets the reward?",
+   "correctAnswer": "Chen",
+   "explanation": [
+    {
+     "text": "So the answer is: Chen.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 40,
+           "member": 0,
+           "spent": 2700,
+           "visits": 18
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 37,
+           "member": 0,
+           "spent": 100,
+           "visits": 18
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 32,
+           "member": 1,
+           "spent": 2900,
+           "visits": 6
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 21,
+           "member": 0,
+           "spent": 2400,
+           "visits": 8
+          }
+         }
+        ],
+        "rule": {
+         "op": "and",
+         "args": [
+          {
+           "op": "ge",
+           "attr": "age",
+           "value": 18
+          },
+          {
+           "op": "is",
+           "attr": "member"
+          }
+         ]
+        },
+        "q": "who"
+       },
+       "options": [
+        "Asha",
+        "Ben",
+        "Chen",
+        "Dara"
+       ]
+      },
+      "expected": "Chen"
+     }
+    }
+   ],
+   "solvingMethod": "Test each person against every part of the rule; AND needs all parts, OR needs at least one.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:who",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 40,
+       "member": 0,
+       "spent": 2700,
+       "visits": 18
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 37,
+       "member": 0,
+       "spent": 100,
+       "visits": 18
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 32,
+       "member": 1,
+       "spent": 2900,
+       "visits": 6
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 21,
+       "member": 0,
+       "spent": 2400,
+       "visits": 8
+      }
+     }
+    ],
+    "rule": {
+     "op": "and",
+     "args": [
+      {
+       "op": "ge",
+       "attr": "age",
+       "value": 18
+      },
+      {
+       "op": "is",
+       "attr": "member"
+      }
+     ]
+    },
+    "q": "who"
+   },
+   "options": [
+    "Asha",
+    "Ben",
+    "Chen",
+    "Dara"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "critical-eligibility-who-L2-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 2,
+   "question": "A reward goes to anyone who is aged at least 21 AND is a member. Asha: age 27, not a member, spent ₹100, 11 visits; Ben: age 36, not a member, spent ₹500, 1 visit; Chen: age 49, not a member, spent ₹2800, 12 visits; Dara: age 70, member, spent ₹2100, 8 visits. Who gets the reward?",
+   "correctAnswer": "Dara",
+   "explanation": [
+    {
+     "text": "So the answer is: Dara.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 27,
+           "member": 0,
+           "spent": 100,
+           "visits": 11
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 36,
+           "member": 0,
+           "spent": 500,
+           "visits": 1
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 49,
+           "member": 0,
+           "spent": 2800,
+           "visits": 12
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 70,
+           "member": 1,
+           "spent": 2100,
+           "visits": 8
+          }
+         }
+        ],
+        "rule": {
+         "op": "and",
+         "args": [
+          {
+           "op": "ge",
+           "attr": "age",
+           "value": 21
+          },
+          {
+           "op": "is",
+           "attr": "member"
+          }
+         ]
+        },
+        "q": "who"
+       },
+       "options": [
+        "Asha",
+        "Ben",
+        "Chen",
+        "Dara"
+       ]
+      },
+      "expected": "Dara"
+     }
+    }
+   ],
+   "solvingMethod": "Test each person against every part of the rule; AND needs all parts, OR needs at least one.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:who",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 27,
+       "member": 0,
+       "spent": 100,
+       "visits": 11
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 36,
+       "member": 0,
+       "spent": 500,
+       "visits": 1
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 49,
+       "member": 0,
+       "spent": 2800,
+       "visits": 12
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 70,
+       "member": 1,
+       "spent": 2100,
+       "visits": 8
+      }
+     }
+    ],
+    "rule": {
+     "op": "and",
+     "args": [
+      {
+       "op": "ge",
+       "attr": "age",
+       "value": 21
+      },
+      {
+       "op": "is",
+       "attr": "member"
+      }
+     ]
+    },
+    "q": "who"
+   },
+   "options": [
+    "Asha",
+    "Ben",
+    "Chen",
+    "Dara"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-eligibility-who-L3-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 3,
+   "question": "A reward goes to anyone who (is a member OR has spent at least ₹500) AND is aged at least 60. Asha: age 36, member, spent ₹500, 1 visit; Ben: age 62, not a member, spent ₹1500, 17 visits; Chen: age 47, not a member, spent ₹600, 20 visits; Dara: age 36, not a member, spent ₹1700, 11 visits. Who gets the reward?",
+   "correctAnswer": "Ben",
+   "explanation": [
+    {
+     "text": "So the answer is: Ben.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 36,
+           "member": 1,
+           "spent": 500,
+           "visits": 1
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 62,
+           "member": 0,
+           "spent": 1500,
+           "visits": 17
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 47,
+           "member": 0,
+           "spent": 600,
+           "visits": 20
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 36,
+           "member": 0,
+           "spent": 1700,
+           "visits": 11
+          }
+         }
+        ],
+        "rule": {
+         "op": "and",
+         "args": [
+          {
+           "op": "or",
+           "args": [
+            {
+             "op": "is",
+             "attr": "member"
+            },
+            {
+             "op": "ge",
+             "attr": "spent",
+             "value": 500
+            }
+           ]
+          },
+          {
+           "op": "ge",
+           "attr": "age",
+           "value": 60
+          }
+         ]
+        },
+        "q": "who"
+       },
+       "options": [
+        "Asha",
+        "Ben",
+        "Chen",
+        "Dara"
+       ]
+      },
+      "expected": "Ben"
+     }
+    }
+   ],
+   "solvingMethod": "Test each person against every part of the rule; AND needs all parts, OR needs at least one.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:who",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 36,
+       "member": 1,
+       "spent": 500,
+       "visits": 1
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 62,
+       "member": 0,
+       "spent": 1500,
+       "visits": 17
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 47,
+       "member": 0,
+       "spent": 600,
+       "visits": 20
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 36,
+       "member": 0,
+       "spent": 1700,
+       "visits": 11
+      }
+     }
+    ],
+    "rule": {
+     "op": "and",
+     "args": [
+      {
+       "op": "or",
+       "args": [
+        {
+         "op": "is",
+         "attr": "member"
+        },
+        {
+         "op": "ge",
+         "attr": "spent",
+         "value": 500
+        }
+       ]
+      },
+      {
+       "op": "ge",
+       "attr": "age",
+       "value": 60
+      }
+     ]
+    },
+    "q": "who"
+   },
+   "options": [
+    "Asha",
+    "Ben",
+    "Chen",
+    "Dara"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-eligibility-who-L4-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 4,
+   "question": "A reward goes to anyone who (NOT (is a member) AND has made at least 10 visits) OR has spent at least ₹1000. Asha: age 24, not a member, spent ₹400, 7 visits; Ben: age 31, member, spent ₹600, 8 visits; Chen: age 15, member, spent ₹600, 8 visits; Dara: age 29, not a member, spent ₹2700, 11 visits. Who gets the reward?",
+   "correctAnswer": "Dara",
+   "explanation": [
+    {
+     "text": "So the answer is: Dara.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 24,
+           "member": 0,
+           "spent": 400,
+           "visits": 7
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 31,
+           "member": 1,
+           "spent": 600,
+           "visits": 8
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 15,
+           "member": 1,
+           "spent": 600,
+           "visits": 8
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 29,
+           "member": 0,
+           "spent": 2700,
+           "visits": 11
+          }
+         }
+        ],
+        "rule": {
+         "op": "or",
+         "args": [
+          {
+           "op": "and",
+           "args": [
+            {
+             "op": "not",
+             "arg": {
+              "op": "is",
+              "attr": "member"
+             }
+            },
+            {
+             "op": "ge",
+             "attr": "visits",
+             "value": 10
+            }
+           ]
+          },
+          {
+           "op": "ge",
+           "attr": "spent",
+           "value": 1000
+          }
+         ]
+        },
+        "q": "who"
+       },
+       "options": [
+        "Asha",
+        "Ben",
+        "Chen",
+        "Dara"
+       ]
+      },
+      "expected": "Dara"
+     }
+    }
+   ],
+   "solvingMethod": "Test each person against every part of the rule; AND needs all parts, OR needs at least one.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:who",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 24,
+       "member": 0,
+       "spent": 400,
+       "visits": 7
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 31,
+       "member": 1,
+       "spent": 600,
+       "visits": 8
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 15,
+       "member": 1,
+       "spent": 600,
+       "visits": 8
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 29,
+       "member": 0,
+       "spent": 2700,
+       "visits": 11
+      }
+     }
+    ],
+    "rule": {
+     "op": "or",
+     "args": [
+      {
+       "op": "and",
+       "args": [
+        {
+         "op": "not",
+         "arg": {
+          "op": "is",
+          "attr": "member"
+         }
+        },
+        {
+         "op": "ge",
+         "attr": "visits",
+         "value": 10
+        }
+       ]
+      },
+      {
+       "op": "ge",
+       "attr": "spent",
+       "value": 1000
+      }
+     ]
+    },
+    "q": "who"
+   },
+   "options": [
+    "Asha",
+    "Ben",
+    "Chen",
+    "Dara"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-eligibility-who-L5-0",
+   "category": "critical",
+   "subtype": "ct-eligibility",
+   "difficulty": 5,
+   "question": "A reward goes to anyone who is aged at least 60 AND (is a member OR has made at least 10 visits) AND NOT (has spent under ₹1000). Asha: age 63, not a member, spent ₹1800, 5 visits; Ben: age 61, member, spent ₹2400, 10 visits; Chen: age 69, member, spent ₹100, 17 visits; Dara: age 31, not a member, spent ₹1400, 15 visits. Who gets the reward?",
+   "correctAnswer": "Ben",
+   "explanation": [
+    {
+     "text": "So the answer is: Ben.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "eligibility",
+        "people": [
+         {
+          "name": "Asha",
+          "attrs": {
+           "age": 63,
+           "member": 0,
+           "spent": 1800,
+           "visits": 5
+          }
+         },
+         {
+          "name": "Ben",
+          "attrs": {
+           "age": 61,
+           "member": 1,
+           "spent": 2400,
+           "visits": 10
+          }
+         },
+         {
+          "name": "Chen",
+          "attrs": {
+           "age": 69,
+           "member": 1,
+           "spent": 100,
+           "visits": 17
+          }
+         },
+         {
+          "name": "Dara",
+          "attrs": {
+           "age": 31,
+           "member": 0,
+           "spent": 1400,
+           "visits": 15
+          }
+         }
+        ],
+        "rule": {
+         "op": "and",
+         "args": [
+          {
+           "op": "ge",
+           "attr": "age",
+           "value": 60
+          },
+          {
+           "op": "or",
+           "args": [
+            {
+             "op": "is",
+             "attr": "member"
+            },
+            {
+             "op": "ge",
+             "attr": "visits",
+             "value": 10
+            }
+           ]
+          },
+          {
+           "op": "not",
+           "arg": {
+            "op": "lt",
+            "attr": "spent",
+            "value": 1000
+           }
+          }
+         ]
+        },
+        "q": "who"
+       },
+       "options": [
+        "Asha",
+        "Ben",
+        "Chen",
+        "Dara"
+       ]
+      },
+      "expected": "Ben"
+     }
+    }
+   ],
+   "solvingMethod": "Test each person against every part of the rule; AND needs all parts, OR needs at least one.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:eligibility:who",
+   "data": {
+    "kind": "eligibility",
+    "people": [
+     {
+      "name": "Asha",
+      "attrs": {
+       "age": 63,
+       "member": 0,
+       "spent": 1800,
+       "visits": 5
+      }
+     },
+     {
+      "name": "Ben",
+      "attrs": {
+       "age": 61,
+       "member": 1,
+       "spent": 2400,
+       "visits": 10
+      }
+     },
+     {
+      "name": "Chen",
+      "attrs": {
+       "age": 69,
+       "member": 1,
+       "spent": 100,
+       "visits": 17
+      }
+     },
+     {
+      "name": "Dara",
+      "attrs": {
+       "age": 31,
+       "member": 0,
+       "spent": 1400,
+       "visits": 15
+      }
+     }
+    ],
+    "rule": {
+     "op": "and",
+     "args": [
+      {
+       "op": "ge",
+       "attr": "age",
+       "value": 60
+      },
+      {
+       "op": "or",
+       "args": [
+        {
+         "op": "is",
+         "attr": "member"
+        },
+        {
+         "op": "ge",
+         "attr": "visits",
+         "value": 10
+        }
+       ]
+      },
+      {
+       "op": "not",
+       "arg": {
+        "op": "lt",
+        "attr": "spent",
+        "value": 1000
+       }
+      }
+     ]
+    },
+    "q": "who"
+   },
+   "options": [
+    "Asha",
+    "Ben",
+    "Chen",
+    "Dara"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-route-shortest-L2-0",
+   "category": "critical",
+   "subtype": "ct-route",
+   "difficulty": 2,
+   "question": "Roads (km): A–C 7, A–D 1, B–D 2. What is the shortest distance from A to D?",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "So the answer is: 1.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "route",
+        "edges": [
+         [
+          "A",
+          "C",
+          7
+         ],
+         [
+          "A",
+          "D",
+          1
+         ],
+         [
+          "B",
+          "D",
+          2
+         ]
+        ],
+        "from": "A",
+        "to": "D"
+       },
+       "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Build up the shortest known distance to each town in turn, always extending the closest unfinished town first.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:route:shortest",
+   "data": {
+    "kind": "route",
+    "edges": [
+     [
+      "A",
+      "C",
+      7
+     ],
+     [
+      "A",
+      "D",
+      1
+     ],
+     [
+      "B",
+      "D",
+      2
+     ]
+    ],
+    "from": "A",
+    "to": "D"
+   },
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-route-shortest-L3-0",
+   "category": "critical",
+   "subtype": "ct-route",
+   "difficulty": 3,
+   "question": "Roads (km): A–C 6, A–D 5, B–D 5, C–E 9, D–E 6. What is the shortest distance from A to E?",
+   "correctAnswer": "11",
+   "explanation": [
+    {
+     "text": "So the answer is: 11.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "route",
+        "edges": [
+         [
+          "A",
+          "C",
+          6
+         ],
+         [
+          "A",
+          "D",
+          5
+         ],
+         [
+          "B",
+          "D",
+          5
+         ],
+         [
+          "C",
+          "E",
+          9
+         ],
+         [
+          "D",
+          "E",
+          6
+         ]
+        ],
+        "from": "A",
+        "to": "E"
+       },
+       "options": [
+        "12",
+        "11",
+        "16",
+        "13"
+       ]
+      },
+      "expected": "11"
+     }
+    }
+   ],
+   "solvingMethod": "Build up the shortest known distance to each town in turn, always extending the closest unfinished town first.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:route:shortest",
+   "data": {
+    "kind": "route",
+    "edges": [
+     [
+      "A",
+      "C",
+      6
+     ],
+     [
+      "A",
+      "D",
+      5
+     ],
+     [
+      "B",
+      "D",
+      5
+     ],
+     [
+      "C",
+      "E",
+      9
+     ],
+     [
+      "D",
+      "E",
+      6
+     ]
+    ],
+    "from": "A",
+    "to": "E"
+   },
+   "options": [
+    "12",
+    "11",
+    "16",
+    "13"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-route-shortest-L4-0",
+   "category": "critical",
+   "subtype": "ct-route",
+   "difficulty": 4,
+   "question": "Roads (km): A–B 6, A–C 2, A–F 5, B–C 5, B–E 4, B–F 6, C–D 6, C–E 3, C–F 9. What is the shortest distance from A to F?",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "So the answer is: 5.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "route",
+        "edges": [
+         [
+          "A",
+          "B",
+          6
+         ],
+         [
+          "A",
+          "C",
+          2
+         ],
+         [
+          "A",
+          "F",
+          5
+         ],
+         [
+          "B",
+          "C",
+          5
+         ],
+         [
+          "B",
+          "E",
+          4
+         ],
+         [
+          "B",
+          "F",
+          6
+         ],
+         [
+          "C",
+          "D",
+          6
+         ],
+         [
+          "C",
+          "E",
+          3
+         ],
+         [
+          "C",
+          "F",
+          9
+         ]
+        ],
+        "from": "A",
+        "to": "F"
+       },
+       "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Build up the shortest known distance to each town in turn, always extending the closest unfinished town first.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:route:shortest",
+   "data": {
+    "kind": "route",
+    "edges": [
+     [
+      "A",
+      "B",
+      6
+     ],
+     [
+      "A",
+      "C",
+      2
+     ],
+     [
+      "A",
+      "F",
+      5
+     ],
+     [
+      "B",
+      "C",
+      5
+     ],
+     [
+      "B",
+      "E",
+      4
+     ],
+     [
+      "B",
+      "F",
+      6
+     ],
+     [
+      "C",
+      "D",
+      6
+     ],
+     [
+      "C",
+      "E",
+      3
+     ],
+     [
+      "C",
+      "F",
+      9
+     ]
+    ],
+    "from": "A",
+    "to": "F"
+   },
+   "options": [
+    "7",
+    "5",
+    "6",
+    "4"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-route-via-L4-0",
+   "category": "critical",
+   "subtype": "ct-route",
+   "difficulty": 4,
+   "question": "Roads (km): A–B 3, A–C 1, A–E 2, A–F 9, B–C 4, B–E 2, C–E 5, C–F 7, D–E 3, D–F 9. What is the shortest distance from A to F, if you must pass through D?",
+   "correctAnswer": "14",
+   "explanation": [
+    {
+     "text": "So the answer is: 14.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "route",
+        "edges": [
+         [
+          "A",
+          "B",
+          3
+         ],
+         [
+          "A",
+          "C",
+          1
+         ],
+         [
+          "A",
+          "E",
+          2
+         ],
+         [
+          "A",
+          "F",
+          9
+         ],
+         [
+          "B",
+          "C",
+          4
+         ],
+         [
+          "B",
+          "E",
+          2
+         ],
+         [
+          "C",
+          "E",
+          5
+         ],
+         [
+          "C",
+          "F",
+          7
+         ],
+         [
+          "D",
+          "E",
+          3
+         ],
+         [
+          "D",
+          "F",
+          9
+         ]
+        ],
+        "from": "A",
+        "to": "F",
+        "via": "D"
+       },
+       "options": [
+        "13",
+        "14",
+        "16",
+        "19"
+       ]
+      },
+      "expected": "14"
+     }
+    }
+   ],
+   "solvingMethod": "Build up the shortest known distance to each town in turn, always extending the closest unfinished town first.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:route:via",
+   "data": {
+    "kind": "route",
+    "edges": [
+     [
+      "A",
+      "B",
+      3
+     ],
+     [
+      "A",
+      "C",
+      1
+     ],
+     [
+      "A",
+      "E",
+      2
+     ],
+     [
+      "A",
+      "F",
+      9
+     ],
+     [
+      "B",
+      "C",
+      4
+     ],
+     [
+      "B",
+      "E",
+      2
+     ],
+     [
+      "C",
+      "E",
+      5
+     ],
+     [
+      "C",
+      "F",
+      7
+     ],
+     [
+      "D",
+      "E",
+      3
+     ],
+     [
+      "D",
+      "F",
+      9
+     ]
+    ],
+    "from": "A",
+    "to": "F",
+    "via": "D"
+   },
+   "options": [
+    "13",
+    "14",
+    "16",
+    "19"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-route-via-L5-0",
+   "category": "critical",
+   "subtype": "ct-route",
+   "difficulty": 5,
+   "question": "Roads (km): A–C 4, A–D 3, B–C 3, B–D 8, B–F 2, C–D 1, C–F 4, D–E 5. What is the shortest distance from A to F, if you must pass through D?",
+   "correctAnswer": "8",
+   "explanation": [
+    {
+     "text": "So the answer is: 8.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "route",
+        "edges": [
+         [
+          "A",
+          "C",
+          4
+         ],
+         [
+          "A",
+          "D",
+          3
+         ],
+         [
+          "B",
+          "C",
+          3
+         ],
+         [
+          "B",
+          "D",
+          8
+         ],
+         [
+          "B",
+          "F",
+          2
+         ],
+         [
+          "C",
+          "D",
+          1
+         ],
+         [
+          "C",
+          "F",
+          4
+         ],
+         [
+          "D",
+          "E",
+          5
+         ]
+        ],
+        "from": "A",
+        "to": "F",
+        "via": "D"
+       },
+       "options": [
+        "13",
+        "8",
+        "6",
+        "9"
+       ]
+      },
+      "expected": "8"
+     }
+    }
+   ],
+   "solvingMethod": "Build up the shortest known distance to each town in turn, always extending the closest unfinished town first.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:route:via",
+   "data": {
+    "kind": "route",
+    "edges": [
+     [
+      "A",
+      "C",
+      4
+     ],
+     [
+      "A",
+      "D",
+      3
+     ],
+     [
+      "B",
+      "C",
+      3
+     ],
+     [
+      "B",
+      "D",
+      8
+     ],
+     [
+      "B",
+      "F",
+      2
+     ],
+     [
+      "C",
+      "D",
+      1
+     ],
+     [
+      "C",
+      "F",
+      4
+     ],
+     [
+      "D",
+      "E",
+      5
+     ]
+    ],
+    "from": "A",
+    "to": "F",
+    "via": "D"
+   },
+   "options": [
+    "13",
+    "8",
+    "6",
+    "9"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-schedule-earliest-start-L3-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 3,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 6 days; B takes 6 days and needs A finished first; C takes 2 days; D takes 6 days; E takes 1 day and needs D and B finished first. Starting at day 0, what is the earliest day task E can start?",
+   "correctAnswer": "12",
+   "explanation": [
+    {
+     "text": "Its prerequisites finish at: D day 6, B day 12."
+    },
+    {
+     "text": "So the answer is: 12.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 6,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 6,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 2,
+          "after": []
+         },
+         {
+          "name": "D",
+          "dur": 6,
+          "after": []
+         },
+         {
+          "name": "E",
+          "dur": 1,
+          "after": [
+           "D",
+           "B"
+          ]
+         }
+        ],
+        "q": {
+         "q": "earliest-start",
+         "task": "E"
+        }
+       },
+       "options": [
+        "12",
+        "17",
+        "10",
+        "7"
+       ]
+      },
+      "expected": "12"
+     }
+    }
+   ],
+   "solvingMethod": "A task can start only when ALL its prerequisites are finished: take the latest of their finish times.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:earliest-start",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 6,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 6,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 2,
+      "after": []
+     },
+     {
+      "name": "D",
+      "dur": 6,
+      "after": []
+     },
+     {
+      "name": "E",
+      "dur": 1,
+      "after": [
+       "D",
+       "B"
+      ]
+     }
+    ],
+    "q": {
+     "q": "earliest-start",
+     "task": "E"
+    }
+   },
+   "options": [
+    "12",
+    "17",
+    "10",
+    "7"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-schedule-earliest-start-L4-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 4,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 2 days; B takes 5 days and needs A finished first; C takes 1 day; D takes 1 day and needs A and C finished first; E takes 5 days and needs A and C finished first; F takes 2 days and needs C finished first. Starting at day 0, what is the earliest day task E can start?",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "Its prerequisites finish at: A day 2, C day 1."
+    },
+    {
+     "text": "So the answer is: 2.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 2,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 5,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 1,
+          "after": []
+         },
+         {
+          "name": "D",
+          "dur": 1,
+          "after": [
+           "A",
+           "C"
+          ]
+         },
+         {
+          "name": "E",
+          "dur": 5,
+          "after": [
+           "A",
+           "C"
+          ]
+         },
+         {
+          "name": "F",
+          "dur": 2,
+          "after": [
+           "C"
+          ]
+         }
+        ],
+        "q": {
+         "q": "earliest-start",
+         "task": "E"
+        }
+       },
+       "options": [
+        "2",
+        "7",
+        "3",
+        "0"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "A task can start only when ALL its prerequisites are finished: take the latest of their finish times.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:earliest-start",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 2,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 5,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 1,
+      "after": []
+     },
+     {
+      "name": "D",
+      "dur": 1,
+      "after": [
+       "A",
+       "C"
+      ]
+     },
+     {
+      "name": "E",
+      "dur": 5,
+      "after": [
+       "A",
+       "C"
+      ]
+     },
+     {
+      "name": "F",
+      "dur": 2,
+      "after": [
+       "C"
+      ]
+     }
+    ],
+    "q": {
+     "q": "earliest-start",
+     "task": "E"
+    }
+   },
+   "options": [
+    "2",
+    "7",
+    "3",
+    "0"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-schedule-earliest-start-L5-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 5,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 6 days; B takes 2 days and needs A finished first; C takes 3 days and needs B and A finished first; D takes 3 days and needs B and A finished first; E takes 3 days; F takes 3 days and needs B finished first. Starting at day 0, what is the earliest day task B can start?",
+   "correctAnswer": "6",
+   "explanation": [
+    {
+     "text": "Its prerequisites finish at: A day 6."
+    },
+    {
+     "text": "So the answer is: 6.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 6,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 2,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 3,
+          "after": [
+           "B",
+           "A"
+          ]
+         },
+         {
+          "name": "D",
+          "dur": 3,
+          "after": [
+           "B",
+           "A"
+          ]
+         },
+         {
+          "name": "E",
+          "dur": 3,
+          "after": []
+         },
+         {
+          "name": "F",
+          "dur": 3,
+          "after": [
+           "B"
+          ]
+         }
+        ],
+        "q": {
+         "q": "earliest-start",
+         "task": "B"
+        }
+       },
+       "options": [
+        "1",
+        "7",
+        "6",
+        "5"
+       ]
+      },
+      "expected": "6"
+     }
+    }
+   ],
+   "solvingMethod": "A task can start only when ALL its prerequisites are finished: take the latest of their finish times.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:earliest-start",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 6,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 2,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 3,
+      "after": [
+       "B",
+       "A"
+      ]
+     },
+     {
+      "name": "D",
+      "dur": 3,
+      "after": [
+       "B",
+       "A"
+      ]
+     },
+     {
+      "name": "E",
+      "dur": 3,
+      "after": []
+     },
+     {
+      "name": "F",
+      "dur": 3,
+      "after": [
+       "B"
+      ]
+     }
+    ],
+    "q": {
+     "q": "earliest-start",
+     "task": "B"
+    }
+   },
+   "options": [
+    "1",
+    "7",
+    "6",
+    "5"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-schedule-total-L2-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 2,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 5 days; B takes 3 days and needs A finished first; C takes 5 days; D takes 4 days. What is the shortest time to finish everything, in days?",
+   "correctAnswer": "8",
+   "explanation": [
+    {
+     "text": "Earliest finish times: A 5, B 8, C 5, D 4."
+    },
+    {
+     "text": "So the answer is: 8.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 5,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 3,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 5,
+          "after": []
+         },
+         {
+          "name": "D",
+          "dur": 4,
+          "after": []
+         }
+        ],
+        "q": {
+         "q": "total"
+        }
+       },
+       "options": [
+        "9",
+        "13",
+        "8",
+        "6"
+       ]
+      },
+      "expected": "8"
+     }
+    }
+   ],
+   "solvingMethod": "Find the longest chain of tasks that must happen one after another (the critical path).",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:total",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 5,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 3,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 5,
+      "after": []
+     },
+     {
+      "name": "D",
+      "dur": 4,
+      "after": []
+     }
+    ],
+    "q": {
+     "q": "total"
+    }
+   },
+   "options": [
+    "9",
+    "13",
+    "8",
+    "6"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-schedule-total-L3-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 3,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 1 day; B takes 6 days and needs A finished first; C takes 3 days and needs B and A finished first; D takes 4 days; E takes 6 days and needs D and C finished first. What is the shortest time to finish everything, in days?",
+   "correctAnswer": "16",
+   "explanation": [
+    {
+     "text": "Earliest finish times: A 1, B 7, C 10, D 4, E 16."
+    },
+    {
+     "text": "So the answer is: 16.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 1,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 6,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 3,
+          "after": [
+           "B",
+           "A"
+          ]
+         },
+         {
+          "name": "D",
+          "dur": 4,
+          "after": []
+         },
+         {
+          "name": "E",
+          "dur": 6,
+          "after": [
+           "D",
+           "C"
+          ]
+         }
+        ],
+        "q": {
+         "q": "total"
+        }
+       },
+       "options": [
+        "16",
+        "17",
+        "14",
+        "21"
+       ]
+      },
+      "expected": "16"
+     }
+    }
+   ],
+   "solvingMethod": "Find the longest chain of tasks that must happen one after another (the critical path).",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:total",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 1,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 6,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 3,
+      "after": [
+       "B",
+       "A"
+      ]
+     },
+     {
+      "name": "D",
+      "dur": 4,
+      "after": []
+     },
+     {
+      "name": "E",
+      "dur": 6,
+      "after": [
+       "D",
+       "C"
+      ]
+     }
+    ],
+    "q": {
+     "q": "total"
+    }
+   },
+   "options": [
+    "16",
+    "17",
+    "14",
+    "21"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-schedule-total-L4-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 4,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 6 days; B takes 6 days and needs A finished first; C takes 1 day and needs B and A finished first; D takes 3 days and needs C finished first; E takes 5 days and needs A and D finished first; F takes 1 day and needs B finished first. What is the shortest time to finish everything, in days?",
+   "correctAnswer": "21",
+   "explanation": [
+    {
+     "text": "Earliest finish times: A 6, B 12, C 13, D 16, E 21, F 13."
+    },
+    {
+     "text": "So the answer is: 21.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 6,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 6,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 1,
+          "after": [
+           "B",
+           "A"
+          ]
+         },
+         {
+          "name": "D",
+          "dur": 3,
+          "after": [
+           "C"
+          ]
+         },
+         {
+          "name": "E",
+          "dur": 5,
+          "after": [
+           "A",
+           "D"
+          ]
+         },
+         {
+          "name": "F",
+          "dur": 1,
+          "after": [
+           "B"
+          ]
+         }
+        ],
+        "q": {
+         "q": "total"
+        }
+       },
+       "options": [
+        "22",
+        "21",
+        "20",
+        "19"
+       ]
+      },
+      "expected": "21"
+     }
+    }
+   ],
+   "solvingMethod": "Find the longest chain of tasks that must happen one after another (the critical path).",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:total",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 6,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 6,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 1,
+      "after": [
+       "B",
+       "A"
+      ]
+     },
+     {
+      "name": "D",
+      "dur": 3,
+      "after": [
+       "C"
+      ]
+     },
+     {
+      "name": "E",
+      "dur": 5,
+      "after": [
+       "A",
+       "D"
+      ]
+     },
+     {
+      "name": "F",
+      "dur": 1,
+      "after": [
+       "B"
+      ]
+     }
+    ],
+    "q": {
+     "q": "total"
+    }
+   },
+   "options": [
+    "22",
+    "21",
+    "20",
+    "19"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-schedule-total-L5-0",
+   "category": "critical",
+   "subtype": "ct-schedule",
+   "difficulty": 5,
+   "question": "Tasks can run at the same time unless one must wait for another. A takes 2 days; B takes 3 days and needs A finished first; C takes 1 day and needs B and A finished first; D takes 4 days and needs A and C finished first; E takes 6 days and needs D and A finished first; F takes 3 days. What is the shortest time to finish everything, in days?",
+   "correctAnswer": "16",
+   "explanation": [
+    {
+     "text": "Earliest finish times: A 2, B 5, C 6, D 10, E 16, F 3."
+    },
+    {
+     "text": "So the answer is: 16.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "schedule",
+        "tasks": [
+         {
+          "name": "A",
+          "dur": 2,
+          "after": []
+         },
+         {
+          "name": "B",
+          "dur": 3,
+          "after": [
+           "A"
+          ]
+         },
+         {
+          "name": "C",
+          "dur": 1,
+          "after": [
+           "B",
+           "A"
+          ]
+         },
+         {
+          "name": "D",
+          "dur": 4,
+          "after": [
+           "A",
+           "C"
+          ]
+         },
+         {
+          "name": "E",
+          "dur": 6,
+          "after": [
+           "D",
+           "A"
+          ]
+         },
+         {
+          "name": "F",
+          "dur": 3,
+          "after": []
+         }
+        ],
+        "q": {
+         "q": "total"
+        }
+       },
+       "options": [
+        "14",
+        "21",
+        "19",
+        "16"
+       ]
+      },
+      "expected": "16"
+     }
+    }
+   ],
+   "solvingMethod": "Find the longest chain of tasks that must happen one after another (the critical path).",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:schedule:total",
+   "data": {
+    "kind": "schedule",
+    "tasks": [
+     {
+      "name": "A",
+      "dur": 2,
+      "after": []
+     },
+     {
+      "name": "B",
+      "dur": 3,
+      "after": [
+       "A"
+      ]
+     },
+     {
+      "name": "C",
+      "dur": 1,
+      "after": [
+       "B",
+       "A"
+      ]
+     },
+     {
+      "name": "D",
+      "dur": 4,
+      "after": [
+       "A",
+       "C"
+      ]
+     },
+     {
+      "name": "E",
+      "dur": 6,
+      "after": [
+       "D",
+       "A"
+      ]
+     },
+     {
+      "name": "F",
+      "dur": 3,
+      "after": []
+     }
+    ],
+    "q": {
+     "q": "total"
+    }
+   },
+   "options": [
+    "14",
+    "21",
+    "19",
+    "16"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-sets-neither-L1-0",
+   "category": "critical",
+   "subtype": "ct-sets",
+   "difficulty": 1,
+   "question": "In a group of 111 people, 7 drink tea, 17 drink coffee and 3 drink both. How many drink neither?",
+   "correctAnswer": "90",
+   "explanation": [
+    {
+     "text": "Only tea: 4; only coffee: 14; both: 3."
+    },
+    {
+     "text": "So the answer is: 90.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sets",
+        "total": 111,
+        "a": 7,
+        "b": 17,
+        "both": 3,
+        "labels": [
+         "tea",
+         "coffee"
+        ],
+        "q": "neither"
+       },
+       "options": [
+        "90",
+        "92",
+        "95",
+        "88"
+       ]
+      },
+      "expected": "90"
+     }
+    }
+   ],
+   "solvingMethod": "People who drink both are inside both counts; subtract them so nobody is counted twice.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "critical:sets:neither",
+   "data": {
+    "kind": "sets",
+    "total": 111,
+    "a": 7,
+    "b": 17,
+    "both": 3,
+    "labels": [
+     "tea",
+     "coffee"
+    ],
+    "q": "neither"
+   },
+   "options": [
+    "90",
+    "92",
+    "95",
+    "88"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "critical-sets-neither-L2-0",
+   "category": "critical",
+   "subtype": "ct-sets",
+   "difficulty": 2,
+   "question": "In a group of 82 people, 41 drink tea, 42 drink coffee and 14 drink both. How many drink neither?",
+   "correctAnswer": "13",
+   "explanation": [
+    {
+     "text": "Only tea: 27; only coffee: 28; both: 14."
+    },
+    {
+     "text": "So the answer is: 13.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sets",
+        "total": 82,
+        "a": 41,
+        "b": 42,
+        "both": 14,
+        "labels": [
+         "tea",
+         "coffee"
+        ],
+        "q": "neither"
+       },
+       "options": [
+        "15",
+        "14",
+        "18",
+        "13"
+       ]
+      },
+      "expected": "13"
+     }
+    }
+   ],
+   "solvingMethod": "People who drink both are inside both counts; subtract them so nobody is counted twice.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:sets:neither",
+   "data": {
+    "kind": "sets",
+    "total": 82,
+    "a": 41,
+    "b": 42,
+    "both": 14,
+    "labels": [
+     "tea",
+     "coffee"
+    ],
+    "q": "neither"
+   },
+   "options": [
+    "15",
+    "14",
+    "18",
+    "13"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-sets-neither-L3-0",
+   "category": "critical",
+   "subtype": "ct-sets",
+   "difficulty": 3,
+   "question": "In a group of 117 people, 19 drink tea, 34 drink coffee and 8 drink both. How many drink neither?",
+   "correctAnswer": "72",
+   "explanation": [
+    {
+     "text": "Only tea: 11; only coffee: 26; both: 8."
+    },
+    {
+     "text": "So the answer is: 72.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sets",
+        "total": 117,
+        "a": 19,
+        "b": 34,
+        "both": 8,
+        "labels": [
+         "tea",
+         "coffee"
+        ],
+        "q": "neither"
+       },
+       "options": [
+        "77",
+        "72",
+        "73",
+        "64"
+       ]
+      },
+      "expected": "72"
+     }
+    }
+   ],
+   "solvingMethod": "People who drink both are inside both counts; subtract them so nobody is counted twice.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:sets:neither",
+   "data": {
+    "kind": "sets",
+    "total": 117,
+    "a": 19,
+    "b": 34,
+    "both": 8,
+    "labels": [
+     "tea",
+     "coffee"
+    ],
+    "q": "neither"
+   },
+   "options": [
+    "77",
+    "72",
+    "73",
+    "64"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-sets-only-one-L2-0",
+   "category": "critical",
+   "subtype": "ct-sets",
+   "difficulty": 2,
+   "question": "In a group of 59 people, 44 drink tea, 23 drink coffee and 15 drink both. How many drink exactly one of the two?",
+   "correctAnswer": "37",
+   "explanation": [
+    {
+     "text": "Only tea: 29; only coffee: 8; both: 15."
+    },
+    {
+     "text": "So the answer is: 37.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sets",
+        "total": 59,
+        "a": 44,
+        "b": 23,
+        "both": 15,
+        "labels": [
+         "tea",
+         "coffee"
+        ],
+        "q": "only-one"
+       },
+       "options": [
+        "37",
+        "42",
+        "39",
+        "32"
+       ]
+      },
+      "expected": "37"
+     }
+    }
+   ],
+   "solvingMethod": "People who drink both are inside both counts; subtract them so nobody is counted twice.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:sets:only-one",
+   "data": {
+    "kind": "sets",
+    "total": 59,
+    "a": 44,
+    "b": 23,
+    "both": 15,
+    "labels": [
+     "tea",
+     "coffee"
+    ],
+    "q": "only-one"
+   },
+   "options": [
+    "37",
+    "42",
+    "39",
+    "32"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-sets-only-one-L3-0",
+   "category": "critical",
+   "subtype": "ct-sets",
+   "difficulty": 3,
+   "question": "In a group of 115 people, 41 drink tea, 24 drink coffee and 19 drink both. How many drink exactly one of the two?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "Only tea: 22; only coffee: 5; both: 19."
+    },
+    {
+     "text": "So the answer is: 27.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sets",
+        "total": 115,
+        "a": 41,
+        "b": 24,
+        "both": 19,
+        "labels": [
+         "tea",
+         "coffee"
+        ],
+        "q": "only-one"
+       },
+       "options": [
+        "26",
+        "28",
+        "29",
+        "27"
+       ]
+      },
+      "expected": "27"
+     }
+    }
+   ],
+   "solvingMethod": "People who drink both are inside both counts; subtract them so nobody is counted twice.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:sets:only-one",
+   "data": {
+    "kind": "sets",
+    "total": 115,
+    "a": 41,
+    "b": 24,
+    "both": 19,
+    "labels": [
+     "tea",
+     "coffee"
+    ],
+    "q": "only-one"
+   },
+   "options": [
+    "26",
+    "28",
+    "29",
+    "27"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-sets-only-one-L4-0",
+   "category": "critical",
+   "subtype": "ct-sets",
+   "difficulty": 4,
+   "question": "In a group of 112 people, 22 drink tea, 29 drink coffee and 5 drink both. How many drink exactly one of the two?",
+   "correctAnswer": "41",
+   "explanation": [
+    {
+     "text": "Only tea: 17; only coffee: 24; both: 5."
+    },
+    {
+     "text": "So the answer is: 41.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sets",
+        "total": 112,
+        "a": 22,
+        "b": 29,
+        "both": 5,
+        "labels": [
+         "tea",
+         "coffee"
+        ],
+        "q": "only-one"
+       },
+       "options": [
+        "41",
+        "51",
+        "40",
+        "36"
+       ]
+      },
+      "expected": "41"
+     }
+    }
+   ],
+   "solvingMethod": "People who drink both are inside both counts; subtract them so nobody is counted twice.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:sets:only-one",
+   "data": {
+    "kind": "sets",
+    "total": 112,
+    "a": 22,
+    "b": 29,
+    "both": 5,
+    "labels": [
+     "tea",
+     "coffee"
+    ],
+    "q": "only-one"
+   },
+   "options": [
+    "41",
+    "51",
+    "40",
+    "36"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-sufficiency-L3-0",
+   "category": "critical",
+   "subtype": "ct-sufficiency",
+   "difficulty": 3,
+   "question": "x is a whole number from 1 to 20. Statement 1: x is less than 9. Statement 2: x is less than 8. Which is true about finding the exact value of x?",
+   "correctAnswer": "Even both statements together are not enough",
+   "explanation": [
+    {
+     "text": "Statement 1 allows 8 values, statement 2 allows 7, together 7."
+    },
+    {
+     "text": "So the answer is: Even both statements together are not enough.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sufficiency",
+        "lo": 1,
+        "hi": 20,
+        "s1": {
+         "t": "lt",
+         "v": 9
+        },
+        "s2": {
+         "t": "lt",
+         "v": 8
+        }
+       },
+       "options": [
+        "Statement 1 alone is enough, but statement 2 alone is not",
+        "Statement 2 alone is enough, but statement 1 alone is not",
+        "Both statements together are enough, but neither alone is",
+        "Each statement alone is enough",
+        "Even both statements together are not enough"
+       ]
+      },
+      "expected": "Even both statements together are not enough"
+     }
+    }
+   ],
+   "solvingMethod": "List the values each statement allows on its own, then the values both allow together; \"enough\" means exactly one value is left.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:sufficiency",
+   "data": {
+    "kind": "sufficiency",
+    "lo": 1,
+    "hi": 20,
+    "s1": {
+     "t": "lt",
+     "v": 9
+    },
+    "s2": {
+     "t": "lt",
+     "v": 8
+    }
+   },
+   "options": [
+    "Statement 1 alone is enough, but statement 2 alone is not",
+    "Statement 2 alone is enough, but statement 1 alone is not",
+    "Both statements together are enough, but neither alone is",
+    "Each statement alone is enough",
+    "Even both statements together are not enough"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-sufficiency-L4-0",
+   "category": "critical",
+   "subtype": "ct-sufficiency",
+   "difficulty": 4,
+   "question": "x is a whole number from 1 to 40. Statement 1: The digits of x add up to 11. Statement 2: x is odd. Which is true about finding the exact value of x?",
+   "correctAnswer": "Both statements together are enough, but neither alone is",
+   "explanation": [
+    {
+     "text": "Statement 1 allows 2 values, statement 2 allows 20, together 1."
+    },
+    {
+     "text": "So the answer is: Both statements together are enough, but neither alone is.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sufficiency",
+        "lo": 1,
+        "hi": 40,
+        "s1": {
+         "t": "digit-sum",
+         "s": 11
+        },
+        "s2": {
+         "t": "odd"
+        }
+       },
+       "options": [
+        "Statement 1 alone is enough, but statement 2 alone is not",
+        "Statement 2 alone is enough, but statement 1 alone is not",
+        "Both statements together are enough, but neither alone is",
+        "Each statement alone is enough",
+        "Even both statements together are not enough"
+       ]
+      },
+      "expected": "Both statements together are enough, but neither alone is"
+     }
+    }
+   ],
+   "solvingMethod": "List the values each statement allows on its own, then the values both allow together; \"enough\" means exactly one value is left.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:sufficiency",
+   "data": {
+    "kind": "sufficiency",
+    "lo": 1,
+    "hi": 40,
+    "s1": {
+     "t": "digit-sum",
+     "s": 11
+    },
+    "s2": {
+     "t": "odd"
+    }
+   },
+   "options": [
+    "Statement 1 alone is enough, but statement 2 alone is not",
+    "Statement 2 alone is enough, but statement 1 alone is not",
+    "Both statements together are enough, but neither alone is",
+    "Each statement alone is enough",
+    "Even both statements together are not enough"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-sufficiency-L5-0",
+   "category": "critical",
+   "subtype": "ct-sufficiency",
+   "difficulty": 5,
+   "question": "x is a whole number from 1 to 60. Statement 1: x leaves a remainder of 3 when divided by 5. Statement 2: The digits of x add up to 6. Which is true about finding the exact value of x?",
+   "correctAnswer": "Both statements together are enough, but neither alone is",
+   "explanation": [
+    {
+     "text": "Statement 1 allows 12 values, statement 2 allows 7, together 1."
+    },
+    {
+     "text": "So the answer is: Both statements together are enough, but neither alone is.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "sufficiency",
+        "lo": 1,
+        "hi": 60,
+        "s1": {
+         "t": "remainder",
+         "m": 5,
+         "r": 3
+        },
+        "s2": {
+         "t": "digit-sum",
+         "s": 6
+        }
+       },
+       "options": [
+        "Statement 1 alone is enough, but statement 2 alone is not",
+        "Statement 2 alone is enough, but statement 1 alone is not",
+        "Both statements together are enough, but neither alone is",
+        "Each statement alone is enough",
+        "Even both statements together are not enough"
+       ]
+      },
+      "expected": "Both statements together are enough, but neither alone is"
+     }
+    }
+   ],
+   "solvingMethod": "List the values each statement allows on its own, then the values both allow together; \"enough\" means exactly one value is left.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:sufficiency",
+   "data": {
+    "kind": "sufficiency",
+    "lo": 1,
+    "hi": 60,
+    "s1": {
+     "t": "remainder",
+     "m": 5,
+     "r": 3
+    },
+    "s2": {
+     "t": "digit-sum",
+     "s": 6
+    }
+   },
+   "options": [
+    "Statement 1 alone is enough, but statement 2 alone is not",
+    "Statement 2 alone is enough, but statement 1 alone is not",
+    "Both statements together are enough, but neither alone is",
+    "Each statement alone is enough",
+    "Even both statements together are not enough"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "critical-table-average-max-L2-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 2,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 34 | 41 | 10 / Coffee | 25 | 37 | 29 / Juice | 18 | 45 | 16. Which product had the highest average monthly sales?",
+   "correctAnswer": "Coffee",
+   "explanation": [
+    {
+     "text": "Totals: Tea 85, Coffee 91, Juice 79."
+    },
+    {
+     "text": "So the answer is: Coffee.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           34,
+           41,
+           10
+          ],
+          [
+           25,
+           37,
+           29
+          ],
+          [
+           18,
+           45,
+           16
+          ]
+         ]
+        },
+        "q": {
+         "q": "average-max"
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice"
+       ]
+      },
+      "expected": "Coffee"
+     }
+    }
+   ],
+   "solvingMethod": "With the same number of months for each product, the highest total gives the highest average.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:table:average-max",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       34,
+       41,
+       10
+      ],
+      [
+       25,
+       37,
+       29
+      ],
+      [
+       18,
+       45,
+       16
+      ]
+     ]
+    },
+    "q": {
+     "q": "average-max"
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-table-average-max-L3-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 3,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 58 | 58 | 31 / Coffee | 35 | 28 | 59 / Juice | 24 | 19 | 58 / Soup | 24 | 27 | 31. Which product had the highest average monthly sales?",
+   "correctAnswer": "Tea",
+   "explanation": [
+    {
+     "text": "Totals: Tea 147, Coffee 122, Juice 101, Soup 82."
+    },
+    {
+     "text": "So the answer is: Tea.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           58,
+           58,
+           31
+          ],
+          [
+           35,
+           28,
+           59
+          ],
+          [
+           24,
+           19,
+           58
+          ],
+          [
+           24,
+           27,
+           31
+          ]
+         ]
+        },
+        "q": {
+         "q": "average-max"
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice",
+        "Soup"
+       ]
+      },
+      "expected": "Tea"
+     }
+    }
+   ],
+   "solvingMethod": "With the same number of months for each product, the highest total gives the highest average.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:table:average-max",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       58,
+       58,
+       31
+      ],
+      [
+       35,
+       28,
+       59
+      ],
+      [
+       24,
+       19,
+       58
+      ],
+      [
+       24,
+       27,
+       31
+      ]
+     ]
+    },
+    "q": {
+     "q": "average-max"
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice",
+    "Soup"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-table-average-max-L4-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 4,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar | Apr / Tea | 59 | 22 | 28 | 24 / Coffee | 14 | 21 | 42 | 55 / Juice | 47 | 11 | 33 | 43 / Soup | 59 | 34 | 53 | 52. Which product had the highest average monthly sales?",
+   "correctAnswer": "Soup",
+   "explanation": [
+    {
+     "text": "Totals: Tea 133, Coffee 132, Juice 134, Soup 198."
+    },
+    {
+     "text": "So the answer is: Soup.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+         ],
+         "values": [
+          [
+           59,
+           22,
+           28,
+           24
+          ],
+          [
+           14,
+           21,
+           42,
+           55
+          ],
+          [
+           47,
+           11,
+           33,
+           43
+          ],
+          [
+           59,
+           34,
+           53,
+           52
+          ]
+         ]
+        },
+        "q": {
+         "q": "average-max"
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice",
+        "Soup"
+       ]
+      },
+      "expected": "Soup"
+     }
+    }
+   ],
+   "solvingMethod": "With the same number of months for each product, the highest total gives the highest average.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:table:average-max",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+     ],
+     "values": [
+      [
+       59,
+       22,
+       28,
+       24
+      ],
+      [
+       14,
+       21,
+       42,
+       55
+      ],
+      [
+       47,
+       11,
+       33,
+       43
+      ],
+      [
+       59,
+       34,
+       53,
+       52
+      ]
+     ]
+    },
+    "q": {
+     "q": "average-max"
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice",
+    "Soup"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-table-consistent-L1-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 1,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 10 | 60 | 46 / Coffee | 44 | 33 | 49 / Juice | 14 | 30 | 16. Which product sold more than 26 units in every month?",
+   "correctAnswer": "Coffee",
+   "explanation": [
+    {
+     "text": "So the answer is: Coffee.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           10,
+           60,
+           46
+          ],
+          [
+           44,
+           33,
+           49
+          ],
+          [
+           14,
+           30,
+           16
+          ]
+         ]
+        },
+        "q": {
+         "q": "consistent",
+         "min": 26
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice"
+       ]
+      },
+      "expected": "Coffee"
+     }
+    }
+   ],
+   "solvingMethod": "Check every month for each product; one low month rules it out.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "critical:table:consistent",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       10,
+       60,
+       46
+      ],
+      [
+       44,
+       33,
+       49
+      ],
+      [
+       14,
+       30,
+       16
+      ]
+     ]
+    },
+    "q": {
+     "q": "consistent",
+     "min": 26
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "critical-table-consistent-L2-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 2,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 29 | 48 | 30 / Coffee | 24 | 60 | 44 / Juice | 57 | 24 | 54. Which product sold more than 26 units in every month?",
+   "correctAnswer": "Tea",
+   "explanation": [
+    {
+     "text": "So the answer is: Tea.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           29,
+           48,
+           30
+          ],
+          [
+           24,
+           60,
+           44
+          ],
+          [
+           57,
+           24,
+           54
+          ]
+         ]
+        },
+        "q": {
+         "q": "consistent",
+         "min": 26
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice"
+       ]
+      },
+      "expected": "Tea"
+     }
+    }
+   ],
+   "solvingMethod": "Check every month for each product; one low month rules it out.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:table:consistent",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       29,
+       48,
+       30
+      ],
+      [
+       24,
+       60,
+       44
+      ],
+      [
+       57,
+       24,
+       54
+      ]
+     ]
+    },
+    "q": {
+     "q": "consistent",
+     "min": 26
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-table-consistent-L3-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 3,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 58 | 30 | 24 / Coffee | 10 | 56 | 52 / Juice | 24 | 56 | 28 / Soup | 43 | 53 | 39. Which product sold more than 30 units in every month?",
+   "correctAnswer": "Soup",
+   "explanation": [
+    {
+     "text": "So the answer is: Soup.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           58,
+           30,
+           24
+          ],
+          [
+           10,
+           56,
+           52
+          ],
+          [
+           24,
+           56,
+           28
+          ],
+          [
+           43,
+           53,
+           39
+          ]
+         ]
+        },
+        "q": {
+         "q": "consistent",
+         "min": 30
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice",
+        "Soup"
+       ]
+      },
+      "expected": "Soup"
+     }
+    }
+   ],
+   "solvingMethod": "Check every month for each product; one low month rules it out.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:table:consistent",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       58,
+       30,
+       24
+      ],
+      [
+       10,
+       56,
+       52
+      ],
+      [
+       24,
+       56,
+       28
+      ],
+      [
+       43,
+       53,
+       39
+      ]
+     ]
+    },
+    "q": {
+     "q": "consistent",
+     "min": 30
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice",
+    "Soup"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-table-max-change-L2-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 2,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 46 | 39 | 30 / Coffee | 30 | 44 | 36 / Juice | 50 | 44 | 20. Which product's sales grew the most from Jan to Mar?",
+   "correctAnswer": "Coffee",
+   "explanation": [
+    {
+     "text": "Changes: Tea -16, Coffee +6, Juice -30."
+    },
+    {
+     "text": "So the answer is: Coffee.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           46,
+           39,
+           30
+          ],
+          [
+           30,
+           44,
+           36
+          ],
+          [
+           50,
+           44,
+           20
+          ]
+         ]
+        },
+        "q": {
+         "q": "max-change"
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice"
+       ]
+      },
+      "expected": "Coffee"
+     }
+    }
+   ],
+   "solvingMethod": "Compare last month minus first month for each product, not the largest final value.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "critical:table:max-change",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       46,
+       39,
+       30
+      ],
+      [
+       30,
+       44,
+       36
+      ],
+      [
+       50,
+       44,
+       20
+      ]
+     ]
+    },
+    "q": {
+     "q": "max-change"
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "critical-table-max-change-L3-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 3,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 57 | 30 | 40 / Coffee | 42 | 24 | 18 / Juice | 39 | 15 | 38 / Soup | 32 | 17 | 51. Which product's sales grew the most from Jan to Mar?",
+   "correctAnswer": "Soup",
+   "explanation": [
+    {
+     "text": "Changes: Tea -17, Coffee -24, Juice -1, Soup +19."
+    },
+    {
+     "text": "So the answer is: Soup.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           57,
+           30,
+           40
+          ],
+          [
+           42,
+           24,
+           18
+          ],
+          [
+           39,
+           15,
+           38
+          ],
+          [
+           32,
+           17,
+           51
+          ]
+         ]
+        },
+        "q": {
+         "q": "max-change"
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice",
+        "Soup"
+       ]
+      },
+      "expected": "Soup"
+     }
+    }
+   ],
+   "solvingMethod": "Compare last month minus first month for each product, not the largest final value.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:table:max-change",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       57,
+       30,
+       40
+      ],
+      [
+       42,
+       24,
+       18
+      ],
+      [
+       39,
+       15,
+       38
+      ],
+      [
+       32,
+       17,
+       51
+      ]
+     ]
+    },
+    "q": {
+     "q": "max-change"
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice",
+    "Soup"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-table-max-change-L4-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 4,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar | Apr / Tea | 53 | 58 | 27 | 17 / Coffee | 52 | 47 | 26 | 11 / Juice | 58 | 45 | 58 | 48 / Soup | 39 | 18 | 57 | 21. Which product's sales grew the most from Jan to Apr?",
+   "correctAnswer": "Juice",
+   "explanation": [
+    {
+     "text": "Changes: Tea -36, Coffee -41, Juice -10, Soup -18."
+    },
+    {
+     "text": "So the answer is: Juice.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+         ],
+         "values": [
+          [
+           53,
+           58,
+           27,
+           17
+          ],
+          [
+           52,
+           47,
+           26,
+           11
+          ],
+          [
+           58,
+           45,
+           58,
+           48
+          ],
+          [
+           39,
+           18,
+           57,
+           21
+          ]
+         ]
+        },
+        "q": {
+         "q": "max-change"
+        }
+       },
+       "options": [
+        "Tea",
+        "Coffee",
+        "Juice",
+        "Soup"
+       ]
+      },
+      "expected": "Juice"
+     }
+    }
+   ],
+   "solvingMethod": "Compare last month minus first month for each product, not the largest final value.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:table:max-change",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+     ],
+     "values": [
+      [
+       53,
+       58,
+       27,
+       17
+      ],
+      [
+       52,
+       47,
+       26,
+       11
+      ],
+      [
+       58,
+       45,
+       58,
+       48
+      ],
+      [
+       39,
+       18,
+       57,
+       21
+      ]
+     ]
+    },
+    "q": {
+     "q": "max-change"
+    }
+   },
+   "options": [
+    "Tea",
+    "Coffee",
+    "Juice",
+    "Soup"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-table-share-L3-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 3,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar / Tea | 11 | 11 | 11 / Coffee | 32 | 8 | 18 / Juice | 26 | 28 | 23 / Soup | 10 | 15 | 7. What percentage of all units sold were Coffee?",
+   "correctAnswer": "29",
+   "explanation": [
+    {
+     "text": "Coffee sold 58 of 200 units."
+    },
+    {
+     "text": "So the answer is: 29.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar"
+         ],
+         "values": [
+          [
+           11,
+           11,
+           11
+          ],
+          [
+           32,
+           8,
+           18
+          ],
+          [
+           26,
+           28,
+           23
+          ],
+          [
+           10,
+           15,
+           7
+          ]
+         ]
+        },
+        "q": {
+         "q": "share",
+         "row": "Coffee"
+        }
+       },
+       "options": [
+        "34",
+        "28",
+        "27",
+        "29"
+       ]
+      },
+      "expected": "29"
+     }
+    }
+   ],
+   "solvingMethod": "Add the product row and the whole table, then divide.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "critical:table:share",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar"
+     ],
+     "values": [
+      [
+       11,
+       11,
+       11
+      ],
+      [
+       32,
+       8,
+       18
+      ],
+      [
+       26,
+       28,
+       23
+      ],
+      [
+       10,
+       15,
+       7
+      ]
+     ]
+    },
+    "q": {
+     "q": "share",
+     "row": "Coffee"
+    }
+   },
+   "options": [
+    "34",
+    "28",
+    "27",
+    "29"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "critical-table-share-L4-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 4,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar | Apr / Tea | 13 | 5 | 3 | 17 / Coffee | 20 | 13 | 8 | 13 / Juice | 3 | 21 | 15 | 11 / Soup | 11 | 9 | 19 | 19. What percentage of all units sold were Soup?",
+   "correctAnswer": "29",
+   "explanation": [
+    {
+     "text": "Soup sold 58 of 200 units."
+    },
+    {
+     "text": "So the answer is: 29.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+         ],
+         "values": [
+          [
+           13,
+           5,
+           3,
+           17
+          ],
+          [
+           20,
+           13,
+           8,
+           13
+          ],
+          [
+           3,
+           21,
+           15,
+           11
+          ],
+          [
+           11,
+           9,
+           19,
+           19
+          ]
+         ]
+        },
+        "q": {
+         "q": "share",
+         "row": "Soup"
+        }
+       },
+       "options": [
+        "29",
+        "27",
+        "15",
+        "30"
+       ]
+      },
+      "expected": "29"
+     }
+    }
+   ],
+   "solvingMethod": "Add the product row and the whole table, then divide.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "critical:table:share",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+     ],
+     "values": [
+      [
+       13,
+       5,
+       3,
+       17
+      ],
+      [
+       20,
+       13,
+       8,
+       13
+      ],
+      [
+       3,
+       21,
+       15,
+       11
+      ],
+      [
+       11,
+       9,
+       19,
+       19
+      ]
+     ]
+    },
+    "q": {
+     "q": "share",
+     "row": "Soup"
+    }
+   },
+   "options": [
+    "29",
+    "27",
+    "15",
+    "30"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "critical-table-share-L5-0",
+   "category": "critical",
+   "subtype": "ct-table",
+   "difficulty": 5,
+   "question": "Monthly sales (units):  | Jan | Feb | Mar | Apr / Tea | 16 | 21 | 16 | 16 / Coffee | 6 | 16 | 8 | 8 / Juice | 12 | 8 | 13 | 8 / Soup | 13 | 6 | 21 | 12. What percentage of all units sold were Coffee?",
+   "correctAnswer": "19",
+   "explanation": [
+    {
+     "text": "Coffee sold 38 of 200 units."
+    },
+    {
+     "text": "So the answer is: 19.",
+     "check": {
+      "kind": "critical-solve",
+      "input": {
+       "spec": {
+        "kind": "table",
+        "table": {
+         "rows": [
+          "Tea",
+          "Coffee",
+          "Juice",
+          "Soup"
+         ],
+         "cols": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+         ],
+         "values": [
+          [
+           16,
+           21,
+           16,
+           16
+          ],
+          [
+           6,
+           16,
+           8,
+           8
+          ],
+          [
+           12,
+           8,
+           13,
+           8
+          ],
+          [
+           13,
+           6,
+           21,
+           12
+          ]
+         ]
+        },
+        "q": {
+         "q": "share",
+         "row": "Coffee"
+        }
+       },
+       "options": [
+        "24",
+        "19",
+        "20",
+        "14"
+       ]
+      },
+      "expected": "19"
+     }
+    }
+   ],
+   "solvingMethod": "Add the product row and the whole table, then divide.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "critical:table:share",
+   "data": {
+    "kind": "table",
+    "table": {
+     "rows": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Soup"
+     ],
+     "cols": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+     ],
+     "values": [
+      [
+       16,
+       21,
+       16,
+       16
+      ],
+      [
+       6,
+       16,
+       8,
+       8
+      ],
+      [
+       12,
+       8,
+       13,
+       8
+      ],
+      [
+       13,
+       6,
+       21,
+       12
+      ]
+     ]
+    },
+    "q": {
+     "q": "share",
+     "row": "Coffee"
+    }
+   },
+   "options": [
+    "24",
+    "19",
+    "20",
+    "14"
+   ],
+   "timeLimit": 150
+  }
+ ]
+}

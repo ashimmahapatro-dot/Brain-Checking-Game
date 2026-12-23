@@ -1,0 +1,4168 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "verbal",
+ "puzzles": [
+  {
+   "id": "verbal-alpha-order-L1-0",
+   "category": "verbal",
+   "subtype": "alpha-order",
+   "difficulty": 1,
+   "question": "Put these words in alphabetical order. Which word is fourth? stingy, croak, friend, scale, lens",
+   "correctAnswer": "scale",
+   "explanation": [
+    {
+     "text": "In alphabetical order: croak, friend, lens, scale, stingy."
+    },
+    {
+     "text": "The fourth word is scale.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "alpha-order",
+        "words": [
+         "stingy",
+         "croak",
+         "friend",
+         "scale",
+         "lens"
+        ],
+        "position": 3
+       },
+       "options": [
+        "stingy",
+        "croak",
+        "friend",
+        "scale",
+        "lens"
+       ]
+      },
+      "expected": "scale"
+     }
+    }
+   ],
+   "solvingMethod": "Compare first letters; where they match, compare the next letter, and so on.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:alpha-order",
+   "data": {
+    "kind": "alpha-order",
+    "words": [
+     "stingy",
+     "croak",
+     "friend",
+     "scale",
+     "lens"
+    ],
+    "position": 3
+   },
+   "options": [
+    "stingy",
+    "croak",
+    "friend",
+    "scale",
+    "lens"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-alpha-order-L2-0",
+   "category": "verbal",
+   "subtype": "alpha-order",
+   "difficulty": 2,
+   "question": "Put these words in alphabetical order. Which word is second? needy, shovel, piano, depart, hide",
+   "correctAnswer": "hide",
+   "explanation": [
+    {
+     "text": "In alphabetical order: depart, hide, needy, piano, shovel."
+    },
+    {
+     "text": "The second word is hide.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "alpha-order",
+        "words": [
+         "needy",
+         "shovel",
+         "piano",
+         "depart",
+         "hide"
+        ],
+        "position": 1
+       },
+       "options": [
+        "needy",
+        "shovel",
+        "piano",
+        "depart",
+        "hide"
+       ]
+      },
+      "expected": "hide"
+     }
+    }
+   ],
+   "solvingMethod": "Compare first letters; where they match, compare the next letter, and so on.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:alpha-order",
+   "data": {
+    "kind": "alpha-order",
+    "words": [
+     "needy",
+     "shovel",
+     "piano",
+     "depart",
+     "hide"
+    ],
+    "position": 1
+   },
+   "options": [
+    "needy",
+    "shovel",
+    "piano",
+    "depart",
+    "hide"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-alpha-order-L3-0",
+   "category": "verbal",
+   "subtype": "alpha-order",
+   "difficulty": 3,
+   "question": "Put these words in alphabetical order. Which word is second? poor, puppy, piano, permit, page",
+   "correctAnswer": "permit",
+   "explanation": [
+    {
+     "text": "In alphabetical order: page, permit, piano, poor, puppy."
+    },
+    {
+     "text": "The second word is permit.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "alpha-order",
+        "words": [
+         "poor",
+         "puppy",
+         "piano",
+         "permit",
+         "page"
+        ],
+        "position": 1
+       },
+       "options": [
+        "poor",
+        "puppy",
+        "piano",
+        "permit",
+        "page"
+       ]
+      },
+      "expected": "permit"
+     }
+    }
+   ],
+   "solvingMethod": "Compare first letters; where they match, compare the next letter, and so on.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:alpha-order",
+   "data": {
+    "kind": "alpha-order",
+    "words": [
+     "poor",
+     "puppy",
+     "piano",
+     "permit",
+     "page"
+    ],
+    "position": 1
+   },
+   "options": [
+    "poor",
+    "puppy",
+    "piano",
+    "permit",
+    "page"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-alpha-order-L4-0",
+   "category": "verbal",
+   "subtype": "alpha-order",
+   "difficulty": 4,
+   "question": "Put these words in alphabetical order. Which word is third? nest, neigh, neck, needle, needy",
+   "correctAnswer": "needy",
+   "explanation": [
+    {
+     "text": "In alphabetical order: neck, needle, needy, neigh, nest."
+    },
+    {
+     "text": "The third word is needy.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "alpha-order",
+        "words": [
+         "nest",
+         "neigh",
+         "neck",
+         "needle",
+         "needy"
+        ],
+        "position": 2
+       },
+       "options": [
+        "nest",
+        "neigh",
+        "neck",
+        "needle",
+        "needy"
+       ]
+      },
+      "expected": "needy"
+     }
+    }
+   ],
+   "solvingMethod": "Compare first letters; where they match, compare the next letter, and so on.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:alpha-order",
+   "data": {
+    "kind": "alpha-order",
+    "words": [
+     "nest",
+     "neigh",
+     "neck",
+     "needle",
+     "needy"
+    ],
+    "position": 2
+   },
+   "options": [
+    "nest",
+    "neigh",
+    "neck",
+    "needle",
+    "needy"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-anagram-L2-0",
+   "category": "verbal",
+   "subtype": "anagram",
+   "difficulty": 2,
+   "question": "Rearrange the letters CERICL to make a shape.",
+   "correctAnswer": "circle",
+   "explanation": [
+    {
+     "text": "circle uses exactly the letters CERICL, and it is a shape.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "anagram",
+        "scrambled": "CERICL",
+        "category": "shape"
+       },
+       "options": [
+        "circle",
+        "square",
+        "hexagon",
+        "triangle"
+       ]
+      },
+      "expected": "circle"
+     }
+    }
+   ],
+   "solvingMethod": "Check each option letter by letter against the scrambled letters.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:anagram",
+   "data": {
+    "kind": "anagram",
+    "scrambled": "CERICL",
+    "category": "shape"
+   },
+   "options": [
+    "circle",
+    "square",
+    "hexagon",
+    "triangle"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-anagram-L3-0",
+   "category": "verbal",
+   "subtype": "anagram",
+   "difficulty": 3,
+   "question": "Rearrange the letters SNAEK to make a reptile.",
+   "correctAnswer": "snake",
+   "explanation": [
+    {
+     "text": "snake uses exactly the letters SNAEK, and it is a reptile.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "anagram",
+        "scrambled": "SNAEK",
+        "category": "reptile"
+       },
+       "options": [
+        "turtle",
+        "lizard",
+        "crocodile",
+        "snake"
+       ]
+      },
+      "expected": "snake"
+     }
+    }
+   ],
+   "solvingMethod": "Check each option letter by letter against the scrambled letters.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:anagram",
+   "data": {
+    "kind": "anagram",
+    "scrambled": "SNAEK",
+    "category": "reptile"
+   },
+   "options": [
+    "turtle",
+    "lizard",
+    "crocodile",
+    "snake"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-anagram-L4-0",
+   "category": "verbal",
+   "subtype": "anagram",
+   "difficulty": 4,
+   "question": "Rearrange the letters ERCYEL to make a vegetable.",
+   "correctAnswer": "celery",
+   "explanation": [
+    {
+     "text": "celery uses exactly the letters ERCYEL, and it is a vegetable.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "anagram",
+        "scrambled": "ERCYEL",
+        "category": "vegetable"
+       },
+       "options": [
+        "carrot",
+        "celery",
+        "spinach",
+        "lettuce",
+        "onion"
+       ]
+      },
+      "expected": "celery"
+     }
+    }
+   ],
+   "solvingMethod": "Check each option letter by letter against the scrambled letters.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:anagram",
+   "data": {
+    "kind": "anagram",
+    "scrambled": "ERCYEL",
+    "category": "vegetable"
+   },
+   "options": [
+    "carrot",
+    "celery",
+    "spinach",
+    "lettuce",
+    "onion"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-anagram-L5-0",
+   "category": "verbal",
+   "subtype": "anagram",
+   "difficulty": 5,
+   "question": "Rearrange the letters IMLMUAIUN to make a metal.",
+   "correctAnswer": "aluminium",
+   "explanation": [
+    {
+     "text": "aluminium uses exactly the letters IMLMUAIUN, and it is a metal.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "anagram",
+        "scrambled": "IMLMUAIUN",
+        "category": "metal"
+       },
+       "options": [
+        "silver",
+        "gold",
+        "aluminium",
+        "copper",
+        "zinc"
+       ]
+      },
+      "expected": "aluminium"
+     }
+    }
+   ],
+   "solvingMethod": "Check each option letter by letter against the scrambled letters.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:anagram",
+   "data": {
+    "kind": "anagram",
+    "scrambled": "IMLMUAIUN",
+    "category": "metal"
+   },
+   "options": [
+    "silver",
+    "gold",
+    "aluminium",
+    "copper",
+    "zinc"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-antonym-L1-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 1,
+   "question": "permit is to prohibit as collect is to …?",
+   "correctAnswer": "scatter",
+   "explanation": [
+    {
+     "text": "The link between the first pair: permit and prohibit are opposites.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "permit",
+       "b": "prohibit"
+      },
+      "expected": [
+       "antonym"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to collect: collect and scatter are opposites.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "permit",
+        "b": "prohibit",
+        "c": "collect"
+       },
+       "options": [
+        "feeble",
+        "foot",
+        "agitated",
+        "scatter"
+       ]
+      },
+      "expected": "scatter"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:antonym",
+   "data": {
+    "kind": "analogy",
+    "a": "permit",
+    "b": "prohibit",
+    "c": "collect"
+   },
+   "options": [
+    "feeble",
+    "foot",
+    "agitated",
+    "scatter"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-analogy-antonym-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "simple is to difficult as friend is to …?",
+   "correctAnswer": "foe",
+   "explanation": [
+    {
+     "text": "The link between the first pair: simple and difficult are opposites.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "simple",
+       "b": "difficult"
+      },
+      "expected": [
+       "antonym"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to friend: friend and foe are opposites.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "simple",
+        "b": "difficult",
+        "c": "friend"
+       },
+       "options": [
+        "silent",
+        "butter",
+        "foe",
+        "little"
+       ]
+      },
+      "expected": "foe"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:antonym",
+   "data": {
+    "kind": "analogy",
+    "a": "simple",
+    "b": "difficult",
+    "c": "friend"
+   },
+   "options": [
+    "silent",
+    "butter",
+    "foe",
+    "little"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-antonym-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "loud is to hushed as wealthy is to …?",
+   "correctAnswer": "poor",
+   "explanation": [
+    {
+     "text": "The link between the first pair: loud and hushed are opposites.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "loud",
+       "b": "hushed"
+      },
+      "expected": [
+       "antonym"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to wealthy: wealthy and poor are opposites.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "loud",
+        "b": "hushed",
+        "c": "wealthy"
+       },
+       "options": [
+        "poor",
+        "rich",
+        "affluent",
+        "frail"
+       ]
+      },
+      "expected": "poor"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:antonym",
+   "data": {
+    "kind": "analogy",
+    "a": "loud",
+    "b": "hushed",
+    "c": "wealthy"
+   },
+   "options": [
+    "poor",
+    "rich",
+    "affluent",
+    "frail"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-category-L1-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 1,
+   "question": "yogurt is to dairy food as bicycle is to …?",
+   "correctAnswer": "vehicle",
+   "explanation": [
+    {
+     "text": "The link between the first pair: yogurt is a kind of dairy food.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "yogurt",
+       "b": "dairy food"
+      },
+      "expected": [
+       "category"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to bicycle: bicycle is a kind of vehicle.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "yogurt",
+        "b": "dairy food",
+        "c": "bicycle"
+       },
+       "options": [
+        "write",
+        "body part",
+        "vehicle",
+        "tool"
+       ]
+      },
+      "expected": "vehicle"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:category",
+   "data": {
+    "kind": "analogy",
+    "a": "yogurt",
+    "b": "dairy food",
+    "c": "bicycle"
+   },
+   "options": [
+    "write",
+    "body part",
+    "vehicle",
+    "tool"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-analogy-category-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "lettuce is to vegetable as lion is to …?",
+   "correctAnswer": "mammal",
+   "explanation": [
+    {
+     "text": "The link between the first pair: lettuce is a kind of vegetable.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "lettuce",
+       "b": "vegetable"
+      },
+      "expected": [
+       "category"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to lion: lion is a kind of mammal.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "lettuce",
+        "b": "vegetable",
+        "c": "lion"
+       },
+       "options": [
+        "mammal",
+        "pentagon",
+        "insect",
+        "vehicle"
+       ]
+      },
+      "expected": "mammal"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:category",
+   "data": {
+    "kind": "analogy",
+    "a": "lettuce",
+    "b": "vegetable",
+    "c": "lion"
+   },
+   "options": [
+    "mammal",
+    "pentagon",
+    "insect",
+    "vehicle"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-degree-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "scared is to terrified as breeze is to …?",
+   "correctAnswer": "gale",
+   "explanation": [
+    {
+     "text": "The link between the first pair: terrified is a stronger form of scared.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "scared",
+       "b": "terrified"
+      },
+      "expected": [
+       "degree"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to breeze: gale is a stronger form of breeze.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "scared",
+        "b": "terrified",
+        "c": "breeze"
+       },
+       "options": [
+        "gale",
+        "delighted",
+        "adore",
+        "soaked",
+        "downpour"
+       ]
+      },
+      "expected": "gale"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:degree",
+   "data": {
+    "kind": "analogy",
+    "a": "scared",
+    "b": "terrified",
+    "c": "breeze"
+   },
+   "options": [
+    "gale",
+    "delighted",
+    "adore",
+    "soaked",
+    "downpour"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-degree-L5-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 5,
+   "question": "warm is to scorching as surprised is to …?",
+   "correctAnswer": "astonished",
+   "explanation": [
+    {
+     "text": "The link between the first pair: scorching is a stronger form of warm.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "warm",
+       "b": "scorching"
+      },
+      "expected": [
+       "degree"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to surprised: astonished is a stronger form of surprised.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "warm",
+        "b": "scorching",
+        "c": "surprised"
+       },
+       "options": [
+        "terrified",
+        "delighted",
+        "fascinated",
+        "gale",
+        "astonished"
+       ]
+      },
+      "expected": "astonished"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:degree",
+   "data": {
+    "kind": "analogy",
+    "a": "warm",
+    "b": "scorching",
+    "c": "surprised"
+   },
+   "options": [
+    "terrified",
+    "delighted",
+    "fascinated",
+    "gale",
+    "astonished"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-function-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "eraser is to erase as ladder is to …?",
+   "correctAnswer": "climb",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a eraser is used to erase.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "eraser",
+       "b": "erase"
+      },
+      "expected": [
+       "function"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to ladder: a ladder is used to climb.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "eraser",
+        "b": "erase",
+        "c": "ladder"
+       },
+       "options": [
+        "boil",
+        "affluent",
+        "snow",
+        "climb"
+       ]
+      },
+      "expected": "climb"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:function",
+   "data": {
+    "kind": "analogy",
+    "a": "eraser",
+    "b": "erase",
+    "c": "ladder"
+   },
+   "options": [
+    "boil",
+    "affluent",
+    "snow",
+    "climb"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-function-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "sponge is to absorb as eraser is to …?",
+   "correctAnswer": "erase",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a sponge is used to absorb.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "sponge",
+       "b": "absorb"
+      },
+      "expected": [
+       "function"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to eraser: a eraser is used to erase.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "sponge",
+        "b": "absorb",
+        "c": "eraser"
+       },
+       "options": [
+        "erase",
+        "cut",
+        "unlock",
+        "sew"
+       ]
+      },
+      "expected": "erase"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:function",
+   "data": {
+    "kind": "analogy",
+    "a": "sponge",
+    "b": "absorb",
+    "c": "eraser"
+   },
+   "options": [
+    "erase",
+    "cut",
+    "unlock",
+    "sew"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-function-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "scissors is to cut as pen is to …?",
+   "correctAnswer": "write",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a scissors is used to cut.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "scissors",
+       "b": "cut"
+      },
+      "expected": [
+       "function"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to pen: a pen is used to write.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "scissors",
+        "b": "cut",
+        "c": "pen"
+       },
+       "options": [
+        "erase",
+        "climb",
+        "sweep",
+        "write",
+        "sew"
+       ]
+      },
+      "expected": "write"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:function",
+   "data": {
+    "kind": "analogy",
+    "a": "scissors",
+    "b": "cut",
+    "c": "pen"
+   },
+   "options": [
+    "erase",
+    "climb",
+    "sweep",
+    "write",
+    "sew"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-group-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "bee is to swarm as cow is to …?",
+   "correctAnswer": "herd",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a group of bees is called a swarm.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "bee",
+       "b": "swarm"
+      },
+      "expected": [
+       "group"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to cow: a group of cows is called a herd.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "bee",
+        "b": "swarm",
+        "c": "cow"
+       },
+       "options": [
+        "calf",
+        "school",
+        "mammal",
+        "herd"
+       ]
+      },
+      "expected": "herd"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:group",
+   "data": {
+    "kind": "analogy",
+    "a": "bee",
+    "b": "swarm",
+    "c": "cow"
+   },
+   "options": [
+    "calf",
+    "school",
+    "mammal",
+    "herd"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-group-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "cow is to herd as bee is to …?",
+   "correctAnswer": "swarm",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a group of cows is called a herd.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "cow",
+       "b": "herd"
+      },
+      "expected": [
+       "group"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to bee: a group of bees is called a swarm.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "cow",
+        "b": "herd",
+        "c": "bee"
+       },
+       "options": [
+        "swarm",
+        "hive",
+        "pod",
+        "pride",
+        "insect"
+       ]
+      },
+      "expected": "swarm"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:group",
+   "data": {
+    "kind": "analogy",
+    "a": "cow",
+    "b": "herd",
+    "c": "bee"
+   },
+   "options": [
+    "swarm",
+    "hive",
+    "pod",
+    "pride",
+    "insect"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-group-L5-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 5,
+   "question": "bee is to swarm as goose is to …?",
+   "correctAnswer": "gaggle",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a group of bees is called a swarm.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "bee",
+       "b": "swarm"
+      },
+      "expected": [
+       "group"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to goose: a group of gooses is called a gaggle.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "bee",
+        "b": "swarm",
+        "c": "goose"
+       },
+       "options": [
+        "herd",
+        "bird",
+        "gaggle",
+        "pod",
+        "gosling"
+       ]
+      },
+      "expected": "gaggle"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:group",
+   "data": {
+    "kind": "analogy",
+    "a": "bee",
+    "b": "swarm",
+    "c": "goose"
+   },
+   "options": [
+    "herd",
+    "bird",
+    "gaggle",
+    "pod",
+    "gosling"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-home-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "bird is to nest as spider is to …?",
+   "correctAnswer": "web",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a bird lives in a nest.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "bird",
+       "b": "nest"
+      },
+      "expected": [
+       "home"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to spider: a spider lives in a web.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "bird",
+        "b": "nest",
+        "c": "spider"
+       },
+       "options": [
+        "hexagon",
+        "burrow",
+        "library",
+        "web"
+       ]
+      },
+      "expected": "web"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:home",
+   "data": {
+    "kind": "analogy",
+    "a": "bird",
+    "b": "nest",
+    "c": "spider"
+   },
+   "options": [
+    "hexagon",
+    "burrow",
+    "library",
+    "web"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-home-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "pig is to sty as spider is to …?",
+   "correctAnswer": "web",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a pig lives in a sty.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "pig",
+       "b": "sty"
+      },
+      "expected": [
+       "home"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to spider: a spider lives in a web.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "pig",
+        "b": "sty",
+        "c": "spider"
+       },
+       "options": [
+        "web",
+        "hive",
+        "stable",
+        "anthill"
+       ]
+      },
+      "expected": "web"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:home",
+   "data": {
+    "kind": "analogy",
+    "a": "pig",
+    "b": "sty",
+    "c": "spider"
+   },
+   "options": [
+    "web",
+    "hive",
+    "stable",
+    "anthill"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-home-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "horse is to stable as bird is to …?",
+   "correctAnswer": "nest",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a horse lives in a stable.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "horse",
+       "b": "stable"
+      },
+      "expected": [
+       "home"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to bird: a bird lives in a nest.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "horse",
+        "b": "stable",
+        "c": "bird"
+       },
+       "options": [
+        "burrow",
+        "anthill",
+        "web",
+        "sty",
+        "nest"
+       ]
+      },
+      "expected": "nest"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:home",
+   "data": {
+    "kind": "analogy",
+    "a": "horse",
+    "b": "stable",
+    "c": "bird"
+   },
+   "options": [
+    "burrow",
+    "anthill",
+    "web",
+    "sty",
+    "nest"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-measure-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "compass is to direction as barometer is to …?",
+   "correctAnswer": "pressure",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a compass measures direction.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "compass",
+       "b": "direction"
+      },
+      "expected": [
+       "measure"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to barometer: a barometer measures pressure.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "compass",
+        "b": "direction",
+        "c": "barometer"
+       },
+       "options": [
+        "weight",
+        "time",
+        "length",
+        "pressure"
+       ]
+      },
+      "expected": "pressure"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:measure",
+   "data": {
+    "kind": "analogy",
+    "a": "compass",
+    "b": "direction",
+    "c": "barometer"
+   },
+   "options": [
+    "weight",
+    "time",
+    "length",
+    "pressure"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-measure-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "scale is to weight as speedometer is to …?",
+   "correctAnswer": "speed",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a scale measures weight.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "scale",
+       "b": "weight"
+      },
+      "expected": [
+       "measure"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to speedometer: a speedometer measures speed.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "scale",
+        "b": "weight",
+        "c": "speedometer"
+       },
+       "options": [
+        "speed",
+        "temperature",
+        "direction",
+        "time",
+        "length"
+       ]
+      },
+      "expected": "speed"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:measure",
+   "data": {
+    "kind": "analogy",
+    "a": "scale",
+    "b": "weight",
+    "c": "speedometer"
+   },
+   "options": [
+    "speed",
+    "temperature",
+    "direction",
+    "time",
+    "length"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-measure-L5-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 5,
+   "question": "scale is to weight as compass is to …?",
+   "correctAnswer": "direction",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a scale measures weight.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "scale",
+       "b": "weight"
+      },
+      "expected": [
+       "measure"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to compass: a compass measures direction.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "scale",
+        "b": "weight",
+        "c": "compass"
+       },
+       "options": [
+        "length",
+        "speed",
+        "time",
+        "direction",
+        "temperature"
+       ]
+      },
+      "expected": "direction"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:measure",
+   "data": {
+    "kind": "analogy",
+    "a": "scale",
+    "b": "weight",
+    "c": "compass"
+   },
+   "options": [
+    "length",
+    "speed",
+    "time",
+    "direction",
+    "temperature"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-part-whole-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "spoke is to wheel as gill is to …?",
+   "correctAnswer": "fish",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a spoke is part of a wheel.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "spoke",
+       "b": "wheel"
+      },
+      "expected": [
+       "part-whole"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to gill: a gill is part of a fish.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "spoke",
+        "b": "wheel",
+        "c": "gill"
+       },
+       "options": [
+        "flower",
+        "eye",
+        "fish",
+        "elephant"
+       ]
+      },
+      "expected": "fish"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:part-whole",
+   "data": {
+    "kind": "analogy",
+    "a": "spoke",
+    "b": "wheel",
+    "c": "gill"
+   },
+   "options": [
+    "flower",
+    "eye",
+    "fish",
+    "elephant"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-part-whole-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "chapter is to book as finger is to …?",
+   "correctAnswer": "hand",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a chapter is part of a book.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "chapter",
+       "b": "book"
+      },
+      "expected": [
+       "part-whole"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to finger: a finger is part of a hand.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "chapter",
+        "b": "book",
+        "c": "finger"
+       },
+       "options": [
+        "wheel",
+        "hand",
+        "egg",
+        "tree",
+        "bird"
+       ]
+      },
+      "expected": "hand"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:part-whole",
+   "data": {
+    "kind": "analogy",
+    "a": "chapter",
+    "b": "book",
+    "c": "finger"
+   },
+   "options": [
+    "wheel",
+    "hand",
+    "egg",
+    "tree",
+    "bird"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-part-whole-L5-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 5,
+   "question": "spoke is to wheel as gill is to …?",
+   "correctAnswer": "fish",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a spoke is part of a wheel.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "spoke",
+       "b": "wheel"
+      },
+      "expected": [
+       "part-whole"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to gill: a gill is part of a fish.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "spoke",
+        "b": "wheel",
+        "c": "gill"
+       },
+       "options": [
+        "egg",
+        "flower",
+        "eye",
+        "fish",
+        "camera"
+       ]
+      },
+      "expected": "fish"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:part-whole",
+   "data": {
+    "kind": "analogy",
+    "a": "spoke",
+    "b": "wheel",
+    "c": "gill"
+   },
+   "options": [
+    "egg",
+    "flower",
+    "eye",
+    "fish",
+    "camera"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-sound-L1-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 1,
+   "question": "sheep is to bleat as cat is to …?",
+   "correctAnswer": "meow",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a sheep makes the sound \"bleat\".",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "sheep",
+       "b": "bleat"
+      },
+      "expected": [
+       "sound"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to cat: a cat makes the sound \"meow\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "sheep",
+        "b": "bleat",
+        "c": "cat"
+       },
+       "options": [
+        "oink",
+        "roar",
+        "rice",
+        "meow"
+       ]
+      },
+      "expected": "meow"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:sound",
+   "data": {
+    "kind": "analogy",
+    "a": "sheep",
+    "b": "bleat",
+    "c": "cat"
+   },
+   "options": [
+    "oink",
+    "roar",
+    "rice",
+    "meow"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-analogy-sound-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "duck is to quack as frog is to …?",
+   "correctAnswer": "croak",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a duck makes the sound \"quack\".",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "duck",
+       "b": "quack"
+      },
+      "expected": [
+       "sound"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to frog: a frog makes the sound \"croak\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "duck",
+        "b": "quack",
+        "c": "frog"
+       },
+       "options": [
+        "croak",
+        "roar",
+        "dishonest",
+        "breeze"
+       ]
+      },
+      "expected": "croak"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:sound",
+   "data": {
+    "kind": "analogy",
+    "a": "duck",
+    "b": "quack",
+    "c": "frog"
+   },
+   "options": [
+    "croak",
+    "roar",
+    "dishonest",
+    "breeze"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-sound-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "duck is to quack as donkey is to …?",
+   "correctAnswer": "bray",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a duck makes the sound \"quack\".",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "duck",
+       "b": "quack"
+      },
+      "expected": [
+       "sound"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to donkey: a donkey makes the sound \"bray\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "duck",
+        "b": "quack",
+        "c": "donkey"
+       },
+       "options": [
+        "mammal",
+        "bleat",
+        "meow",
+        "bray"
+       ]
+      },
+      "expected": "bray"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:sound",
+   "data": {
+    "kind": "analogy",
+    "a": "duck",
+    "b": "quack",
+    "c": "donkey"
+   },
+   "options": [
+    "mammal",
+    "bleat",
+    "meow",
+    "bray"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-synonym-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "silent is to hushed as arrive is to …?",
+   "correctAnswer": "come",
+   "explanation": [
+    {
+     "text": "The link between the first pair: silent and hushed mean almost the same.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "silent",
+       "b": "hushed"
+      },
+      "expected": [
+       "synonym"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to arrive: arrive and come mean almost the same.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "silent",
+        "b": "hushed",
+        "c": "arrive"
+       },
+       "options": [
+        "companion",
+        "come",
+        "butter",
+        "big"
+       ]
+      },
+      "expected": "come"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:synonym",
+   "data": {
+    "kind": "analogy",
+    "a": "silent",
+    "b": "hushed",
+    "c": "arrive"
+   },
+   "options": [
+    "companion",
+    "come",
+    "butter",
+    "big"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-synonym-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "truthful is to sincere as reveal is to …?",
+   "correctAnswer": "expose",
+   "explanation": [
+    {
+     "text": "The link between the first pair: truthful and sincere mean almost the same.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "truthful",
+       "b": "sincere"
+      },
+      "expected": [
+       "synonym"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to reveal: reveal and expose mean almost the same.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "truthful",
+        "b": "sincere",
+        "c": "reveal"
+       },
+       "options": [
+        "dishonest",
+        "effortless",
+        "difficult",
+        "expose"
+       ]
+      },
+      "expected": "expose"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:synonym",
+   "data": {
+    "kind": "analogy",
+    "a": "truthful",
+    "b": "sincere",
+    "c": "reveal"
+   },
+   "options": [
+    "dishonest",
+    "effortless",
+    "difficult",
+    "expose"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-synonym-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "decrease is to lessen as inquire is to …?",
+   "correctAnswer": "ask",
+   "explanation": [
+    {
+     "text": "The link between the first pair: decrease and lessen mean almost the same.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "decrease",
+       "b": "lessen"
+      },
+      "expected": [
+       "synonym"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to inquire: inquire and ask mean almost the same.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "decrease",
+        "b": "lessen",
+        "c": "inquire"
+       },
+       "options": [
+        "respond",
+        "ask",
+        "answer",
+        "conceal",
+        "plentiful"
+       ]
+      },
+      "expected": "ask"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:synonym",
+   "data": {
+    "kind": "analogy",
+    "a": "decrease",
+    "b": "lessen",
+    "c": "inquire"
+   },
+   "options": [
+    "respond",
+    "ask",
+    "answer",
+    "conceal",
+    "plentiful"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-worker-place-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "librarian is to library as teacher is to …?",
+   "correctAnswer": "classroom",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a librarian works in a library.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "librarian",
+       "b": "library"
+      },
+      "expected": [
+       "worker-place"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to teacher: a teacher works in a classroom.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "librarian",
+        "b": "library",
+        "c": "teacher"
+       },
+       "options": [
+        "courtroom",
+        "cockpit",
+        "classroom",
+        "mine"
+       ]
+      },
+      "expected": "classroom"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:worker-place",
+   "data": {
+    "kind": "analogy",
+    "a": "librarian",
+    "b": "library",
+    "c": "teacher"
+   },
+   "options": [
+    "courtroom",
+    "cockpit",
+    "classroom",
+    "mine"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-analogy-worker-place-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "monk is to monastery as miner is to …?",
+   "correctAnswer": "mine",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a monk works in a monastery.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "monk",
+       "b": "monastery"
+      },
+      "expected": [
+       "worker-place"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to miner: a miner works in a mine.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "monk",
+        "b": "monastery",
+        "c": "miner"
+       },
+       "options": [
+        "kitchen",
+        "mine",
+        "ship",
+        "courtroom",
+        "cockpit"
+       ]
+      },
+      "expected": "mine"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:worker-place",
+   "data": {
+    "kind": "analogy",
+    "a": "monk",
+    "b": "monastery",
+    "c": "miner"
+   },
+   "options": [
+    "kitchen",
+    "mine",
+    "ship",
+    "courtroom",
+    "cockpit"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-worker-place-L5-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 5,
+   "question": "pilot is to cockpit as miner is to …?",
+   "correctAnswer": "mine",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a pilot works in a cockpit.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "pilot",
+       "b": "cockpit"
+      },
+      "expected": [
+       "worker-place"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to miner: a miner works in a mine.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "pilot",
+        "b": "cockpit",
+        "c": "miner"
+       },
+       "options": [
+        "classroom",
+        "courtroom",
+        "monastery",
+        "mine",
+        "library"
+       ]
+      },
+      "expected": "mine"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:worker-place",
+   "data": {
+    "kind": "analogy",
+    "a": "pilot",
+    "b": "cockpit",
+    "c": "miner"
+   },
+   "options": [
+    "classroom",
+    "courtroom",
+    "monastery",
+    "mine",
+    "library"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-worker-tool-L4-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "question": "conductor is to baton as referee is to …?",
+   "correctAnswer": "whistle",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a conductor works with a baton.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "conductor",
+       "b": "baton"
+      },
+      "expected": [
+       "worker-tool"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to referee: a referee works with a whistle.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "conductor",
+        "b": "baton",
+        "c": "referee"
+       },
+       "options": [
+        "bow",
+        "wrench",
+        "whistle",
+        "brush",
+        "telescope"
+       ]
+      },
+      "expected": "whistle"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:worker-tool",
+   "data": {
+    "kind": "analogy",
+    "a": "conductor",
+    "b": "baton",
+    "c": "referee"
+   },
+   "options": [
+    "bow",
+    "wrench",
+    "whistle",
+    "brush",
+    "telescope"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-analogy-worker-tool-L5-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 5,
+   "question": "surgeon is to scalpel as archer is to …?",
+   "correctAnswer": "bow",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a surgeon works with a scalpel.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "surgeon",
+       "b": "scalpel"
+      },
+      "expected": [
+       "worker-tool"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to archer: a archer works with a bow.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "surgeon",
+        "b": "scalpel",
+        "c": "archer"
+       },
+       "options": [
+        "wrench",
+        "bow",
+        "baton",
+        "whistle",
+        "brush"
+       ]
+      },
+      "expected": "bow"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:worker-tool",
+   "data": {
+    "kind": "analogy",
+    "a": "surgeon",
+    "b": "scalpel",
+    "c": "archer"
+   },
+   "options": [
+    "wrench",
+    "bow",
+    "baton",
+    "whistle",
+    "brush"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-analogy-young-L1-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 1,
+   "question": "sheep is to lamb as goose is to …?",
+   "correctAnswer": "gosling",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a lamb is a young sheep.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "sheep",
+       "b": "lamb"
+      },
+      "expected": [
+       "young"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to goose: a gosling is a young goose.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "sheep",
+        "b": "lamb",
+        "c": "goose"
+       },
+       "options": [
+        "beak",
+        "calf",
+        "cygnet",
+        "gosling"
+       ]
+      },
+      "expected": "gosling"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:young",
+   "data": {
+    "kind": "analogy",
+    "a": "sheep",
+    "b": "lamb",
+    "c": "goose"
+   },
+   "options": [
+    "beak",
+    "calf",
+    "cygnet",
+    "gosling"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-analogy-young-L2-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "question": "swan is to cygnet as duck is to …?",
+   "correctAnswer": "duckling",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a cygnet is a young swan.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "swan",
+       "b": "cygnet"
+      },
+      "expected": [
+       "young"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to duck: a duckling is a young duck.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "swan",
+        "b": "cygnet",
+        "c": "duck"
+       },
+       "options": [
+        "duckling",
+        "calf",
+        "lamb",
+        "eye"
+       ]
+      },
+      "expected": "duckling"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:young",
+   "data": {
+    "kind": "analogy",
+    "a": "swan",
+    "b": "cygnet",
+    "c": "duck"
+   },
+   "options": [
+    "duckling",
+    "calf",
+    "lamb",
+    "eye"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-analogy-young-L3-0",
+   "category": "verbal",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "question": "cat is to kitten as horse is to …?",
+   "correctAnswer": "foal",
+   "explanation": [
+    {
+     "text": "The link between the first pair: a kitten is a young cat.",
+     "check": {
+      "kind": "verbal-relations",
+      "input": {
+       "a": "cat",
+       "b": "kitten"
+      },
+      "expected": [
+       "young"
+      ]
+     }
+    },
+    {
+     "text": "Apply the same link to horse: a foal is a young horse.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "analogy",
+        "a": "cat",
+        "b": "kitten",
+        "c": "horse"
+       },
+       "options": [
+        "chick",
+        "mammal",
+        "neigh",
+        "foal"
+       ]
+      },
+      "expected": "foal"
+     }
+    }
+   ],
+   "solvingMethod": "Name the exact relationship in the first pair, then find the option with the same relationship to the third word.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:analogy:young",
+   "data": {
+    "kind": "analogy",
+    "a": "cat",
+    "b": "kitten",
+    "c": "horse"
+   },
+   "options": [
+    "chick",
+    "mammal",
+    "neigh",
+    "foal"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-code-atbash-L4-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 4,
+   "question": "In a code, BRUSH is written as YIFHS. How is SCARCE written in the same code?",
+   "correctAnswer": "HXZIXV",
+   "explanation": [
+    {
+     "text": "Compare BRUSH with YIFHS: each letter is swapped with its mirror in the alphabet (A↔Z, B↔Y, …)."
+    },
+    {
+     "text": "Doing the same to SCARCE gives HXZIXV.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "brush",
+         "YIFHS"
+        ],
+        "word": "scarce"
+       },
+       "options": [
+        "RBZQBD",
+        "CSRAEC",
+        "TDBSDF",
+        "ECRACS",
+        "HXZIXV"
+       ]
+      },
+      "expected": "HXZIXV"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:atbash",
+   "data": {
+    "kind": "code",
+    "example": [
+     "brush",
+     "YIFHS"
+    ],
+    "word": "scarce"
+   },
+   "options": [
+    "RBZQBD",
+    "CSRAEC",
+    "TDBSDF",
+    "ECRACS",
+    "HXZIXV"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-code-atbash-L5-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 5,
+   "question": "In a code, PIANO is written as KRZML. How is LITTLE written in the same code?",
+   "correctAnswer": "ORGGOV",
+   "explanation": [
+    {
+     "text": "Compare PIANO with KRZML: each letter is swapped with its mirror in the alphabet (A↔Z, B↔Y, …)."
+    },
+    {
+     "text": "Doing the same to LITTLE gives ORGGOV.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "piano",
+         "KRZML"
+        ],
+        "word": "little"
+       },
+       "options": [
+        "ELTTIL",
+        "ILTTEL",
+        "FMUUJM",
+        "KHSSKD",
+        "ORGGOV"
+       ]
+      },
+      "expected": "ORGGOV"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:atbash",
+   "data": {
+    "kind": "code",
+    "example": [
+     "piano",
+     "KRZML"
+    ],
+    "word": "little"
+   },
+   "options": [
+    "ELTTIL",
+    "ILTTEL",
+    "FMUUJM",
+    "KHSSKD",
+    "ORGGOV"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-code-reverse-L1-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 1,
+   "question": "In a code, WEIGHT is written as THGIEW. How is PENGUIN written in the same code?",
+   "correctAnswer": "NIUGNEP",
+   "explanation": [
+    {
+     "text": "Compare WEIGHT with THGIEW: the letters are written in reverse order."
+    },
+    {
+     "text": "Doing the same to PENGUIN gives NIUGNEP.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "weight",
+         "THGIEW"
+        ],
+        "word": "penguin"
+       },
+       "options": [
+        "QFOHVJO",
+        "KVMTFRM",
+        "EPGNIUN",
+        "NIUGNEP"
+       ]
+      },
+      "expected": "NIUGNEP"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:reverse",
+   "data": {
+    "kind": "code",
+    "example": [
+     "weight",
+     "THGIEW"
+    ],
+    "word": "penguin"
+   },
+   "options": [
+    "QFOHVJO",
+    "KVMTFRM",
+    "EPGNIUN",
+    "NIUGNEP"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-code-reverse-L2-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 2,
+   "question": "In a code, KENNEL is written as LENNEK. How is RULER written in the same code?",
+   "correctAnswer": "RELUR",
+   "explanation": [
+    {
+     "text": "Compare KENNEL with LENNEK: the letters are written in reverse order."
+    },
+    {
+     "text": "Doing the same to RULER gives RELUR.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "kennel",
+         "LENNEK"
+        ],
+        "word": "ruler"
+       },
+       "options": [
+        "URELR",
+        "RELUR",
+        "QTKDQ",
+        "IFOVI"
+       ]
+      },
+      "expected": "RELUR"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:reverse",
+   "data": {
+    "kind": "code",
+    "example": [
+     "kennel",
+     "LENNEK"
+    ],
+    "word": "ruler"
+   },
+   "options": [
+    "URELR",
+    "RELUR",
+    "QTKDQ",
+    "IFOVI"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-code-reverse-shift-L4-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 4,
+   "question": "In a code, ENLARGE is written as CEPYJLC. How is HAIL written in the same code?",
+   "correctAnswer": "JGYF",
+   "explanation": [
+    {
+     "text": "Compare ENLARGE with CEPYJLC: the word is reversed and each letter moves 2 places back."
+    },
+    {
+     "text": "Doing the same to HAIL gives JGYF.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "enlarge",
+         "CEPYJLC"
+        ],
+        "word": "hail"
+       },
+       "options": [
+        "JGYF",
+        "SZRO",
+        "FYGJ",
+        "LIAH",
+        "GZHK"
+       ]
+      },
+      "expected": "JGYF"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:reverse-shift",
+   "data": {
+    "kind": "code",
+    "example": [
+     "enlarge",
+     "CEPYJLC"
+    ],
+    "word": "hail"
+   },
+   "options": [
+    "JGYF",
+    "SZRO",
+    "FYGJ",
+    "LIAH",
+    "GZHK"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-code-reverse-shift-L5-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 5,
+   "question": "In a code, CHILLY is written as BOOLKF. How is NURSE written in the same code?",
+   "correctAnswer": "HVUXQ",
+   "explanation": [
+    {
+     "text": "Compare CHILLY with BOOLKF: the word is reversed and each letter moves 3 places forward."
+    },
+    {
+     "text": "Doing the same to NURSE gives HVUXQ.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "chilly",
+         "BOOLKF"
+        ],
+        "word": "nurse"
+       },
+       "options": [
+        "HVUXQ",
+        "PWTUG",
+        "UNSRE",
+        "RYVWI",
+        "MFIHV"
+       ]
+      },
+      "expected": "HVUXQ"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:reverse-shift",
+   "data": {
+    "kind": "code",
+    "example": [
+     "chilly",
+     "BOOLKF"
+    ],
+    "word": "nurse"
+   },
+   "options": [
+    "HVUXQ",
+    "PWTUG",
+    "UNSRE",
+    "RYVWI",
+    "MFIHV"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-code-shift-L2-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 2,
+   "question": "In a code, DRIZZLE is written as ESJAAMF. How is OVAL written in the same code?",
+   "correctAnswer": "PWBM",
+   "explanation": [
+    {
+     "text": "Compare DRIZZLE with ESJAAMF: each letter moves 1 place forward in the alphabet."
+    },
+    {
+     "text": "Doing the same to OVAL gives PWBM.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "drizzle",
+         "ESJAAMF"
+        ],
+        "word": "oval"
+       },
+       "options": [
+        "VOLA",
+        "QXCN",
+        "PWBM",
+        "LAVO"
+       ]
+      },
+      "expected": "PWBM"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:shift",
+   "data": {
+    "kind": "code",
+    "example": [
+     "drizzle",
+     "ESJAAMF"
+    ],
+    "word": "oval"
+   },
+   "options": [
+    "VOLA",
+    "QXCN",
+    "PWBM",
+    "LAVO"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-code-shift-L3-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 3,
+   "question": "In a code, CIRCLE is written as FLUFOH. How is PIGLET written in the same code?",
+   "correctAnswer": "SLJOHW",
+   "explanation": [
+    {
+     "text": "Compare CIRCLE with FLUFOH: each letter moves 3 places forward in the alphabet."
+    },
+    {
+     "text": "Doing the same to PIGLET gives SLJOHW.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "circle",
+         "FLUFOH"
+        ],
+        "word": "piglet"
+       },
+       "options": [
+        "TELGIP",
+        "KRTOVG",
+        "TMKPIX",
+        "SLJOHW"
+       ]
+      },
+      "expected": "SLJOHW"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:shift",
+   "data": {
+    "kind": "code",
+    "example": [
+     "circle",
+     "FLUFOH"
+    ],
+    "word": "piglet"
+   },
+   "options": [
+    "TELGIP",
+    "KRTOVG",
+    "TMKPIX",
+    "SLJOHW"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-code-shift-L4-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 4,
+   "question": "In a code, SPARROW is written as VSDUURZ. How is FAWN written in the same code?",
+   "correctAnswer": "IDZQ",
+   "explanation": [
+    {
+     "text": "Compare SPARROW with VSDUURZ: each letter moves 3 places forward in the alphabet."
+    },
+    {
+     "text": "Doing the same to FAWN gives IDZQ.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "sparrow",
+         "VSDUURZ"
+        ],
+        "word": "fawn"
+       },
+       "options": [
+        "NWAF",
+        "IDZQ",
+        "AFNW",
+        "UZDM",
+        "JEAR"
+       ]
+      },
+      "expected": "IDZQ"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:shift",
+   "data": {
+    "kind": "code",
+    "example": [
+     "sparrow",
+     "VSDUURZ"
+    ],
+    "word": "fawn"
+   },
+   "options": [
+    "NWAF",
+    "IDZQ",
+    "AFNW",
+    "UZDM",
+    "JEAR"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-code-swap-pairs-L3-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 3,
+   "question": "In a code, APPLE is written as PALPE. How is CONCEAL written in the same code?",
+   "correctAnswer": "OCCNAEL",
+   "explanation": [
+    {
+     "text": "Compare APPLE with PALPE: each pair of neighbouring letters swaps places (1st↔2nd, 3rd↔4th, …)."
+    },
+    {
+     "text": "Doing the same to CONCEAL gives OCCNAEL.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "apple",
+         "PALPE"
+        ],
+        "word": "conceal"
+       },
+       "options": [
+        "DPODFBM",
+        "OCCNAEL",
+        "XLMXVZO",
+        "MBFDOPD"
+       ]
+      },
+      "expected": "OCCNAEL"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:swap-pairs",
+   "data": {
+    "kind": "code",
+    "example": [
+     "apple",
+     "PALPE"
+    ],
+    "word": "conceal"
+   },
+   "options": [
+    "DPODFBM",
+    "OCCNAEL",
+    "XLMXVZO",
+    "MBFDOPD"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-code-swap-pairs-L4-0",
+   "category": "verbal",
+   "subtype": "letter-code",
+   "difficulty": 4,
+   "question": "In a code, REPLY is written as ERLPY. How is PRIDE written in the same code?",
+   "correctAnswer": "RPDIE",
+   "explanation": [
+    {
+     "text": "Compare REPLY with ERLPY: each pair of neighbouring letters swaps places (1st↔2nd, 3rd↔4th, …)."
+    },
+    {
+     "text": "Doing the same to PRIDE gives RPDIE.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "code",
+        "example": [
+         "reply",
+         "ERLPY"
+        ],
+        "word": "pride"
+       },
+       "options": [
+        "FEJSQ",
+        "KIRWV",
+        "RPDIE",
+        "EDIRP",
+        "OQHCD"
+       ]
+      },
+      "expected": "RPDIE"
+     }
+    }
+   ],
+   "solvingMethod": "Line the example word up with its code letter by letter to find the rule, then apply it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:letter-code:swap-pairs",
+   "data": {
+    "kind": "code",
+    "example": [
+     "reply",
+     "ERLPY"
+    ],
+    "word": "pride"
+   },
+   "options": [
+    "FEJSQ",
+    "KIRWV",
+    "RPDIE",
+    "EDIRP",
+    "OQHCD"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-odd-word-far-L1-0",
+   "category": "verbal",
+   "subtype": "odd-word",
+   "difficulty": 1,
+   "question": "Which word does not belong to the same group as the others? screwdriver, drill, wrench, pliers, mouse",
+   "correctAnswer": "mouse",
+   "explanation": [
+    {
+     "text": "Four of the words are each a kind of tool."
+    },
+    {
+     "text": "mouse is a kind of mammal.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "odd-word",
+        "words": [
+         "screwdriver",
+         "drill",
+         "wrench",
+         "pliers",
+         "mouse"
+        ]
+       },
+       "options": [
+        "screwdriver",
+        "drill",
+        "wrench",
+        "pliers",
+        "mouse"
+       ]
+      },
+      "expected": "mouse"
+     }
+    }
+   ],
+   "solvingMethod": "Find the most specific group that four of the words share, then the word outside it.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:odd-word:far",
+   "data": {
+    "kind": "odd-word",
+    "words": [
+     "screwdriver",
+     "drill",
+     "wrench",
+     "pliers",
+     "mouse"
+    ]
+   },
+   "options": [
+    "screwdriver",
+    "drill",
+    "wrench",
+    "pliers",
+    "mouse"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-odd-word-far-L2-0",
+   "category": "verbal",
+   "subtype": "odd-word",
+   "difficulty": 2,
+   "question": "Which word does not belong to the same group as the others? beetle, bee, butterfly, table, wasp",
+   "correctAnswer": "table",
+   "explanation": [
+    {
+     "text": "Four of the words are each a kind of insect."
+    },
+    {
+     "text": "table is a kind of furniture.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "odd-word",
+        "words": [
+         "beetle",
+         "bee",
+         "butterfly",
+         "table",
+         "wasp"
+        ]
+       },
+       "options": [
+        "beetle",
+        "bee",
+        "butterfly",
+        "table",
+        "wasp"
+       ]
+      },
+      "expected": "table"
+     }
+    }
+   ],
+   "solvingMethod": "Find the most specific group that four of the words share, then the word outside it.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:odd-word:far",
+   "data": {
+    "kind": "odd-word",
+    "words": [
+     "beetle",
+     "bee",
+     "butterfly",
+     "table",
+     "wasp"
+    ]
+   },
+   "options": [
+    "beetle",
+    "bee",
+    "butterfly",
+    "table",
+    "wasp"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-odd-word-far-L3-0",
+   "category": "verbal",
+   "subtype": "odd-word",
+   "difficulty": 3,
+   "question": "Which word does not belong to the same group as the others? tuna, square, carp, cod, trout",
+   "correctAnswer": "square",
+   "explanation": [
+    {
+     "text": "Four of the words are each a kind of fish."
+    },
+    {
+     "text": "square is a kind of shape.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "odd-word",
+        "words": [
+         "tuna",
+         "square",
+         "carp",
+         "cod",
+         "trout"
+        ]
+       },
+       "options": [
+        "tuna",
+        "square",
+        "carp",
+        "cod",
+        "trout"
+       ]
+      },
+      "expected": "square"
+     }
+    }
+   ],
+   "solvingMethod": "Find the most specific group that four of the words share, then the word outside it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:odd-word:far",
+   "data": {
+    "kind": "odd-word",
+    "words": [
+     "tuna",
+     "square",
+     "carp",
+     "cod",
+     "trout"
+    ]
+   },
+   "options": [
+    "tuna",
+    "square",
+    "carp",
+    "cod",
+    "trout"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-odd-word-near-L3-0",
+   "category": "verbal",
+   "subtype": "odd-word",
+   "difficulty": 3,
+   "question": "Which word does not belong to the same group as the others? carrot, butter, yogurt, cheese, milk",
+   "correctAnswer": "carrot",
+   "explanation": [
+    {
+     "text": "Four of the words are each a kind of dairy food."
+    },
+    {
+     "text": "carrot is a kind of vegetable: close (both are kinds of food), but a different group.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "odd-word",
+        "words": [
+         "carrot",
+         "butter",
+         "yogurt",
+         "cheese",
+         "milk"
+        ]
+       },
+       "options": [
+        "carrot",
+        "butter",
+        "yogurt",
+        "cheese",
+        "milk"
+       ]
+      },
+      "expected": "carrot"
+     }
+    }
+   ],
+   "solvingMethod": "Find the most specific group that four of the words share, then the word outside it.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:odd-word:near",
+   "data": {
+    "kind": "odd-word",
+    "words": [
+     "carrot",
+     "butter",
+     "yogurt",
+     "cheese",
+     "milk"
+    ]
+   },
+   "options": [
+    "carrot",
+    "butter",
+    "yogurt",
+    "cheese",
+    "milk"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-odd-word-near-L4-0",
+   "category": "verbal",
+   "subtype": "odd-word",
+   "difficulty": 4,
+   "question": "Which word does not belong to the same group as the others? bicycle, trousers, scooter, van, truck",
+   "correctAnswer": "trousers",
+   "explanation": [
+    {
+     "text": "Four of the words are each a kind of vehicle."
+    },
+    {
+     "text": "trousers is a kind of clothing: close (both are kinds of household object), but a different group.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "odd-word",
+        "words": [
+         "bicycle",
+         "trousers",
+         "scooter",
+         "van",
+         "truck"
+        ]
+       },
+       "options": [
+        "bicycle",
+        "trousers",
+        "scooter",
+        "van",
+        "truck"
+       ]
+      },
+      "expected": "trousers"
+     }
+    }
+   ],
+   "solvingMethod": "Find the most specific group that four of the words share, then the word outside it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:odd-word:near",
+   "data": {
+    "kind": "odd-word",
+    "words": [
+     "bicycle",
+     "trousers",
+     "scooter",
+     "van",
+     "truck"
+    ]
+   },
+   "options": [
+    "bicycle",
+    "trousers",
+    "scooter",
+    "van",
+    "truck"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-odd-word-near-L5-0",
+   "category": "verbal",
+   "subtype": "odd-word",
+   "difficulty": 5,
+   "question": "Which word does not belong to the same group as the others? jacket, scarf, sofa, shirt, trousers",
+   "correctAnswer": "sofa",
+   "explanation": [
+    {
+     "text": "Four of the words are each a kind of clothing."
+    },
+    {
+     "text": "sofa is a kind of furniture: close (both are kinds of household object), but a different group.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "odd-word",
+        "words": [
+         "jacket",
+         "scarf",
+         "sofa",
+         "shirt",
+         "trousers"
+        ]
+       },
+       "options": [
+        "jacket",
+        "scarf",
+        "sofa",
+        "shirt",
+        "trousers"
+       ]
+      },
+      "expected": "sofa"
+     }
+    }
+   ],
+   "solvingMethod": "Find the most specific group that four of the words share, then the word outside it.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "verbal:odd-word:near",
+   "data": {
+    "kind": "odd-word",
+    "words": [
+     "jacket",
+     "scarf",
+     "sofa",
+     "shirt",
+     "trousers"
+    ]
+   },
+   "options": [
+    "jacket",
+    "scarf",
+    "sofa",
+    "shirt",
+    "trousers"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "verbal-relation-id-L2-0",
+   "category": "verbal",
+   "subtype": "relation-id",
+   "difficulty": 2,
+   "question": "Which statement describes how \"cat\" and \"kitten\" are related?",
+   "correctAnswer": "a kitten is a young cat",
+   "explanation": [
+    {
+     "text": "The true statement is: a kitten is a young cat.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "relation-id",
+        "a": "cat",
+        "b": "kitten"
+       },
+       "options": [
+        "a cat lives in a kitten",
+        "a kitten is a young cat",
+        "cat and kitten are opposites",
+        "a cat makes the sound \"kitten\""
+       ]
+      },
+      "expected": "a kitten is a young cat"
+     }
+    }
+   ],
+   "solvingMethod": "Test each statement against the two words; only one is true.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:relation-id",
+   "data": {
+    "kind": "relation-id",
+    "a": "cat",
+    "b": "kitten"
+   },
+   "options": [
+    "a cat lives in a kitten",
+    "a kitten is a young cat",
+    "cat and kitten are opposites",
+    "a cat makes the sound \"kitten\""
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-relation-id-L3-0",
+   "category": "verbal",
+   "subtype": "relation-id",
+   "difficulty": 3,
+   "question": "Which statement describes how \"coat\" and \"clothing\" are related?",
+   "correctAnswer": "coat is a kind of clothing",
+   "explanation": [
+    {
+     "text": "The true statement is: coat is a kind of clothing.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "relation-id",
+        "a": "coat",
+        "b": "clothing"
+       },
+       "options": [
+        "a clothing is a young coat",
+        "coat is a kind of clothing",
+        "a coat works in a clothing",
+        "a coat works with a clothing"
+       ]
+      },
+      "expected": "coat is a kind of clothing"
+     }
+    }
+   ],
+   "solvingMethod": "Test each statement against the two words; only one is true.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:relation-id",
+   "data": {
+    "kind": "relation-id",
+    "a": "coat",
+    "b": "clothing"
+   },
+   "options": [
+    "a clothing is a young coat",
+    "coat is a kind of clothing",
+    "a coat works in a clothing",
+    "a coat works with a clothing"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-relation-id-L4-0",
+   "category": "verbal",
+   "subtype": "relation-id",
+   "difficulty": 4,
+   "question": "Which statement describes how \"scared\" and \"terrified\" are related?",
+   "correctAnswer": "terrified is a stronger form of scared",
+   "explanation": [
+    {
+     "text": "The true statement is: terrified is a stronger form of scared.",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "relation-id",
+        "a": "scared",
+        "b": "terrified"
+       },
+       "options": [
+        "terrified is a stronger form of scared",
+        "a scared makes the sound \"terrified\"",
+        "a group of scareds is called a terrified",
+        "a scared works with a terrified",
+        "a scared works in a terrified"
+       ]
+      },
+      "expected": "terrified is a stronger form of scared"
+     }
+    }
+   ],
+   "solvingMethod": "Test each statement against the two words; only one is true.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:relation-id",
+   "data": {
+    "kind": "relation-id",
+    "a": "scared",
+    "b": "terrified"
+   },
+   "options": [
+    "terrified is a stronger form of scared",
+    "a scared makes the sound \"terrified\"",
+    "a group of scareds is called a terrified",
+    "a scared works with a terrified",
+    "a scared works in a terrified"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-vocab-antonym-L1-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 1,
+   "question": "Which word is most nearly opposite in meaning to \"defeat\"?",
+   "correctAnswer": "victory",
+   "explanation": [
+    {
+     "text": "\"victory\" means the opposite of \"defeat\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "antonym",
+        "word": "defeat"
+       },
+       "options": [
+        "answer",
+        "wealthy",
+        "victory",
+        "loss"
+       ]
+      },
+      "expected": "victory"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for a word with the same meaning: it is often offered as a trap.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:antonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "antonym",
+    "word": "defeat"
+   },
+   "options": [
+    "answer",
+    "wealthy",
+    "victory",
+    "loss"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-vocab-antonym-L2-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 2,
+   "question": "Which word is most nearly opposite in meaning to \"conceal\"?",
+   "correctAnswer": "expose",
+   "explanation": [
+    {
+     "text": "\"expose\" means the opposite of \"conceal\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "antonym",
+        "word": "conceal"
+       },
+       "options": [
+        "expose",
+        "tranquil",
+        "disperse",
+        "hide"
+       ]
+      },
+      "expected": "expose"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for a word with the same meaning: it is often offered as a trap.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:antonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "antonym",
+    "word": "conceal"
+   },
+   "options": [
+    "expose",
+    "tranquil",
+    "disperse",
+    "hide"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-vocab-antonym-L3-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "question": "Which word is most nearly opposite in meaning to \"needy\"?",
+   "correctAnswer": "affluent",
+   "explanation": [
+    {
+     "text": "\"affluent\" means the opposite of \"needy\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "antonym",
+        "word": "needy"
+       },
+       "options": [
+        "miserly",
+        "lessen",
+        "affluent",
+        "poor"
+       ]
+      },
+      "expected": "affluent"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for a word with the same meaning: it is often offered as a trap.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:antonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "antonym",
+    "word": "needy"
+   },
+   "options": [
+    "miserly",
+    "lessen",
+    "affluent",
+    "poor"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-vocab-antonym-L4-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 4,
+   "question": "Which word is most nearly opposite in meaning to \"impolite\"?",
+   "correctAnswer": "courteous",
+   "explanation": [
+    {
+     "text": "\"courteous\" means the opposite of \"impolite\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "antonym",
+        "word": "impolite"
+       },
+       "options": [
+        "victory",
+        "serene",
+        "rude",
+        "small",
+        "courteous"
+       ]
+      },
+      "expected": "courteous"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for a word with the same meaning: it is often offered as a trap.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:antonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "antonym",
+    "word": "impolite"
+   },
+   "options": [
+    "victory",
+    "serene",
+    "rude",
+    "small",
+    "courteous"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "verbal-vocab-synonym-L1-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 1,
+   "question": "Which word is closest in meaning to \"courteous\"?",
+   "correctAnswer": "polite",
+   "explanation": [
+    {
+     "text": "\"polite\" means almost the same as \"courteous\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "synonym",
+        "word": "courteous"
+       },
+       "options": [
+        "depart",
+        "polite",
+        "impolite",
+        "brave"
+       ]
+      },
+      "expected": "polite"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for the opposite: it is often offered as a trap.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:synonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "synonym",
+    "word": "courteous"
+   },
+   "options": [
+    "depart",
+    "polite",
+    "impolite",
+    "brave"
+   ],
+   "timeLimit": 45
+  },
+  {
+   "id": "verbal-vocab-synonym-L2-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 2,
+   "question": "Which word is closest in meaning to \"small\"?",
+   "correctAnswer": "little",
+   "explanation": [
+    {
+     "text": "\"little\" means almost the same as \"small\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "synonym",
+        "word": "small"
+       },
+       "options": [
+        "large",
+        "little",
+        "silly",
+        "defeat"
+       ]
+      },
+      "expected": "little"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for the opposite: it is often offered as a trap.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:synonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "synonym",
+    "word": "small"
+   },
+   "options": [
+    "large",
+    "little",
+    "silly",
+    "defeat"
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "verbal-vocab-synonym-L3-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "question": "Which word is closest in meaning to \"reduce\"?",
+   "correctAnswer": "decrease",
+   "explanation": [
+    {
+     "text": "\"decrease\" means almost the same as \"reduce\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "synonym",
+        "word": "reduce"
+       },
+       "options": [
+        "cheap",
+        "glad",
+        "decrease",
+        "enlarge"
+       ]
+      },
+      "expected": "decrease"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for the opposite: it is often offered as a trap.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:synonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "synonym",
+    "word": "reduce"
+   },
+   "options": [
+    "cheap",
+    "glad",
+    "decrease",
+    "enlarge"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "verbal-vocab-synonym-L4-0",
+   "category": "verbal",
+   "subtype": "vocab",
+   "difficulty": 4,
+   "question": "Which word is closest in meaning to \"big\"?",
+   "correctAnswer": "large",
+   "explanation": [
+    {
+     "text": "\"large\" means almost the same as \"big\".",
+     "check": {
+      "kind": "verbal-solve",
+      "input": {
+       "spec": {
+        "kind": "vocab",
+        "mode": "synonym",
+        "word": "big"
+       },
+       "options": [
+        "little",
+        "forbid",
+        "giving",
+        "arrive",
+        "large"
+       ]
+      },
+      "expected": "large"
+     }
+    }
+   ],
+   "solvingMethod": "Watch for the opposite: it is often offered as a trap.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "verbal:vocab:synonym",
+   "data": {
+    "kind": "vocab",
+    "mode": "synonym",
+    "word": "big"
+   },
+   "options": [
+    "little",
+    "forbid",
+    "giving",
+    "arrive",
+    "large"
+   ],
+   "timeLimit": 90
+  }
+ ]
+}

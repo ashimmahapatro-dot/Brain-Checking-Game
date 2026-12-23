@@ -1,0 +1,43 @@
+{
+  "name": "brainforge",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Personal offline-first brain-training PWA (non-commercial).",
+  "scripts": {
+    "dev": "node scripts/copy-bank.mjs && next dev",
+    "build": "node scripts/copy-bank.mjs && next build && node scripts/build-sw.mjs",
+    "serve": "serve out -l 4173",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build:e2e": "node scripts/build-e2e.mjs",
+    "test:e2e": "npm run build:e2e && playwright test",
+    "bank": "node scripts/build-bank.mjs",
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build"
+  },
+  "dependencies": {
+    "idb": "8.0.4",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@serwist/build": "9.6.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "6.2.9",
+    "postcss": "8.5.35",
+    "serve": "14.2.8",
+    "serwist": "9.6.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

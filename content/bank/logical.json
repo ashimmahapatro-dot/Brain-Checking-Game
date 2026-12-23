@@ -1,0 +1,6906 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "logical",
+ "puzzles": [
+  {
+   "id": "logical-assignment-L1-0",
+   "category": "logical",
+   "subtype": "assignment",
+   "difficulty": 1,
+   "question": "Kofi, Quinn and Ravi each have a different instrument (drum, guitar, violin). Ravi does not have the violin. Kofi does not have the violin. Kofi does not have the guitar. Who has the violin?",
+   "correctAnswer": "Quinn",
+   "explanation": [
+    {
+     "text": "Only one complete assignment satisfies every clue.",
+     "check": {
+      "kind": "assign-count",
+      "input": {
+       "n": 3,
+       "cats": 1,
+       "clues": [
+        {
+         "t": "not",
+         "p": 2,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 1
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, the answer is Quinn.",
+     "check": {
+      "kind": "assign-answer",
+      "input": {
+       "kind": "assign",
+       "people": [
+        "Kofi",
+        "Quinn",
+        "Ravi"
+       ],
+       "categories": [
+        {
+         "name": "instrument",
+         "values": [
+          "drum",
+          "guitar",
+          "violin"
+         ]
+        }
+       ],
+       "clues": [
+        {
+         "t": "not",
+         "p": 2,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 1
+        }
+       ],
+       "query": {
+        "type": "who-has",
+        "c": 0,
+        "v": 2
+       }
+      },
+      "expected": "Quinn"
+     }
+    }
+   ],
+   "solvingMethod": "Use a grid: cross out what each clue rules out, and fill a cell when only one choice is left.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "logical:assignment:3x1:not:who-has",
+   "data": {
+    "kind": "assign",
+    "people": [
+     "Kofi",
+     "Quinn",
+     "Ravi"
+    ],
+    "categories": [
+     {
+      "name": "instrument",
+      "values": [
+       "drum",
+       "guitar",
+       "violin"
+      ]
+     }
+    ],
+    "clues": [
+     {
+      "t": "not",
+      "p": 2,
+      "c": 0,
+      "v": 2
+     },
+     {
+      "t": "not",
+      "p": 0,
+      "c": 0,
+      "v": 2
+     },
+     {
+      "t": "not",
+      "p": 0,
+      "c": 0,
+      "v": 1
+     }
+    ],
+    "query": {
+     "type": "who-has",
+     "c": 0,
+     "v": 2
+    }
+   },
+   "options": [
+    "Kofi",
+    "Ravi",
+    "Quinn"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "logical-assignment-L2-0",
+   "category": "logical",
+   "subtype": "assignment",
+   "difficulty": 2,
+   "question": "Gita, Mira and Sana each have a different pet (dog, cat, rabbit) and a different instrument (drum, flute, violin). Sana has the flute. Mira has the rabbit. Whoever has the drum also has the dog. Who has the cat?",
+   "correctAnswer": "Sana",
+   "explanation": [
+    {
+     "text": "Only one complete assignment satisfies every clue.",
+     "check": {
+      "kind": "assign-count",
+      "input": {
+       "n": 3,
+       "cats": 2,
+       "clues": [
+        {
+         "t": "is",
+         "p": 2,
+         "c": 1,
+         "v": 1
+        },
+        {
+         "t": "is",
+         "p": 1,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "link",
+         "c1": 1,
+         "v1": 0,
+         "c2": 0,
+         "v2": 0
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, the answer is Sana.",
+     "check": {
+      "kind": "assign-answer",
+      "input": {
+       "kind": "assign",
+       "people": [
+        "Gita",
+        "Mira",
+        "Sana"
+       ],
+       "categories": [
+        {
+         "name": "pet",
+         "values": [
+          "dog",
+          "cat",
+          "rabbit"
+         ]
+        },
+        {
+         "name": "instrument",
+         "values": [
+          "drum",
+          "flute",
+          "violin"
+         ]
+        }
+       ],
+       "clues": [
+        {
+         "t": "is",
+         "p": 2,
+         "c": 1,
+         "v": 1
+        },
+        {
+         "t": "is",
+         "p": 1,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "link",
+         "c1": 1,
+         "v1": 0,
+         "c2": 0,
+         "v2": 0
+        }
+       ],
+       "query": {
+        "type": "who-has",
+        "c": 0,
+        "v": 1
+       }
+      },
+      "expected": "Sana"
+     }
+    }
+   ],
+   "solvingMethod": "Use a grid: cross out what each clue rules out, and fill a cell when only one choice is left.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "logical:assignment:3x2:is+link:who-has",
+   "data": {
+    "kind": "assign",
+    "people": [
+     "Gita",
+     "Mira",
+     "Sana"
+    ],
+    "categories": [
+     {
+      "name": "pet",
+      "values": [
+       "dog",
+       "cat",
+       "rabbit"
+      ]
+     },
+     {
+      "name": "instrument",
+      "values": [
+       "drum",
+       "flute",
+       "violin"
+      ]
+     }
+    ],
+    "clues": [
+     {
+      "t": "is",
+      "p": 2,
+      "c": 1,
+      "v": 1
+     },
+     {
+      "t": "is",
+      "p": 1,
+      "c": 0,
+      "v": 2
+     },
+     {
+      "t": "link",
+      "c1": 1,
+      "v1": 0,
+      "c2": 0,
+      "v2": 0
+     }
+    ],
+    "query": {
+     "type": "who-has",
+     "c": 0,
+     "v": 1
+    }
+   },
+   "options": [
+    "Gita",
+    "Mira",
+    "Sana"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "logical-assignment-L3-0",
+   "category": "logical",
+   "subtype": "assignment",
+   "difficulty": 3,
+   "question": "Uma, Lena, Tomas and Nico each have a different hat colour (yellow, green, red, blue) and a different fruit (apple, plum, banana, cherry). Uma does not have the red hat. Nico does not have the banana. Uma has the plum. Lena has the apple. Nico does not have the green hat. Uma does not have the green hat. Lena does not have the green hat. Nico does not have the blue hat. Nico does not have the red hat. Who has the banana?",
+   "correctAnswer": "Tomas",
+   "explanation": [
+    {
+     "text": "Only one complete assignment satisfies every clue.",
+     "check": {
+      "kind": "assign-count",
+      "input": {
+       "n": 4,
+       "cats": 2,
+       "clues": [
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 1,
+         "v": 2
+        },
+        {
+         "t": "is",
+         "p": 0,
+         "c": 1,
+         "v": 1
+        },
+        {
+         "t": "is",
+         "p": 1,
+         "c": 1,
+         "v": 0
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 0,
+         "v": 1
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 1
+        },
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 1
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 0,
+         "v": 3
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 0,
+         "v": 2
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, the answer is Tomas.",
+     "check": {
+      "kind": "assign-answer",
+      "input": {
+       "kind": "assign",
+       "people": [
+        "Uma",
+        "Lena",
+        "Tomas",
+        "Nico"
+       ],
+       "categories": [
+        {
+         "name": "colour",
+         "values": [
+          "yellow",
+          "green",
+          "red",
+          "blue"
+         ]
+        },
+        {
+         "name": "fruit",
+         "values": [
+          "apple",
+          "plum",
+          "banana",
+          "cherry"
+         ]
+        }
+       ],
+       "clues": [
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 1,
+         "v": 2
+        },
+        {
+         "t": "is",
+         "p": 0,
+         "c": 1,
+         "v": 1
+        },
+        {
+         "t": "is",
+         "p": 1,
+         "c": 1,
+         "v": 0
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 0,
+         "v": 1
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 1
+        },
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 1
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 0,
+         "v": 3
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 0,
+         "v": 2
+        }
+       ],
+       "query": {
+        "type": "who-has",
+        "c": 1,
+        "v": 2
+       }
+      },
+      "expected": "Tomas"
+     }
+    }
+   ],
+   "solvingMethod": "Use a grid: cross out what each clue rules out, and fill a cell when only one choice is left.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:assignment:4x2:is+not:who-has",
+   "data": {
+    "kind": "assign",
+    "people": [
+     "Uma",
+     "Lena",
+     "Tomas",
+     "Nico"
+    ],
+    "categories": [
+     {
+      "name": "colour",
+      "values": [
+       "yellow",
+       "green",
+       "red",
+       "blue"
+      ]
+     },
+     {
+      "name": "fruit",
+      "values": [
+       "apple",
+       "plum",
+       "banana",
+       "cherry"
+      ]
+     }
+    ],
+    "clues": [
+     {
+      "t": "not",
+      "p": 0,
+      "c": 0,
+      "v": 2
+     },
+     {
+      "t": "not",
+      "p": 3,
+      "c": 1,
+      "v": 2
+     },
+     {
+      "t": "is",
+      "p": 0,
+      "c": 1,
+      "v": 1
+     },
+     {
+      "t": "is",
+      "p": 1,
+      "c": 1,
+      "v": 0
+     },
+     {
+      "t": "not",
+      "p": 3,
+      "c": 0,
+      "v": 1
+     },
+     {
+      "t": "not",
+      "p": 0,
+      "c": 0,
+      "v": 1
+     },
+     {
+      "t": "not",
+      "p": 1,
+      "c": 0,
+      "v": 1
+     },
+     {
+      "t": "not",
+      "p": 3,
+      "c": 0,
+      "v": 3
+     },
+     {
+      "t": "not",
+      "p": 3,
+      "c": 0,
+      "v": 2
+     }
+    ],
+    "query": {
+     "type": "who-has",
+     "c": 1,
+     "v": 2
+    }
+   },
+   "options": [
+    "Uma",
+    "Lena",
+    "Tomas",
+    "Nico"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "logical-assignment-L4-0",
+   "category": "logical",
+   "subtype": "assignment",
+   "difficulty": 4,
+   "question": "Tomas, Quinn, Sana and Jai each have a different pet (dog, rabbit, cat, parrot) and a different instrument (violin, drum, flute, guitar). Tomas does not have the cat. Whoever has the rabbit does not have the drum. Jai has the flute. Whoever has the violin also has the parrot. Quinn does not have the cat. Whoever has the cat also has the guitar. Quinn does not have the parrot. Which instrument does Sana have?",
+   "correctAnswer": "guitar",
+   "explanation": [
+    {
+     "text": "Only one complete assignment satisfies every clue.",
+     "check": {
+      "kind": "assign-count",
+      "input": {
+       "n": 4,
+       "cats": 2,
+       "clues": [
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "unlink",
+         "c1": 0,
+         "v1": 1,
+         "c2": 1,
+         "v2": 1
+        },
+        {
+         "t": "is",
+         "p": 3,
+         "c": 1,
+         "v": 2
+        },
+        {
+         "t": "link",
+         "c1": 1,
+         "v1": 0,
+         "c2": 0,
+         "v2": 3
+        },
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "link",
+         "c1": 0,
+         "v1": 2,
+         "c2": 1,
+         "v2": 3
+        },
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 3
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, the answer is guitar.",
+     "check": {
+      "kind": "assign-answer",
+      "input": {
+       "kind": "assign",
+       "people": [
+        "Tomas",
+        "Quinn",
+        "Sana",
+        "Jai"
+       ],
+       "categories": [
+        {
+         "name": "pet",
+         "values": [
+          "dog",
+          "rabbit",
+          "cat",
+          "parrot"
+         ]
+        },
+        {
+         "name": "instrument",
+         "values": [
+          "violin",
+          "drum",
+          "flute",
+          "guitar"
+         ]
+        }
+       ],
+       "clues": [
+        {
+         "t": "not",
+         "p": 0,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "unlink",
+         "c1": 0,
+         "v1": 1,
+         "c2": 1,
+         "v2": 1
+        },
+        {
+         "t": "is",
+         "p": 3,
+         "c": 1,
+         "v": 2
+        },
+        {
+         "t": "link",
+         "c1": 1,
+         "v1": 0,
+         "c2": 0,
+         "v2": 3
+        },
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 2
+        },
+        {
+         "t": "link",
+         "c1": 0,
+         "v1": 2,
+         "c2": 1,
+         "v2": 3
+        },
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 3
+        }
+       ],
+       "query": {
+        "type": "value-of",
+        "p": 2,
+        "c": 1
+       }
+      },
+      "expected": "guitar"
+     }
+    }
+   ],
+   "solvingMethod": "Use a grid: cross out what each clue rules out, and fill a cell when only one choice is left.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:assignment:4x2:is+link+not+unlink:value-of",
+   "data": {
+    "kind": "assign",
+    "people": [
+     "Tomas",
+     "Quinn",
+     "Sana",
+     "Jai"
+    ],
+    "categories": [
+     {
+      "name": "pet",
+      "values": [
+       "dog",
+       "rabbit",
+       "cat",
+       "parrot"
+      ]
+     },
+     {
+      "name": "instrument",
+      "values": [
+       "violin",
+       "drum",
+       "flute",
+       "guitar"
+      ]
+     }
+    ],
+    "clues": [
+     {
+      "t": "not",
+      "p": 0,
+      "c": 0,
+      "v": 2
+     },
+     {
+      "t": "unlink",
+      "c1": 0,
+      "v1": 1,
+      "c2": 1,
+      "v2": 1
+     },
+     {
+      "t": "is",
+      "p": 3,
+      "c": 1,
+      "v": 2
+     },
+     {
+      "t": "link",
+      "c1": 1,
+      "v1": 0,
+      "c2": 0,
+      "v2": 3
+     },
+     {
+      "t": "not",
+      "p": 1,
+      "c": 0,
+      "v": 2
+     },
+     {
+      "t": "link",
+      "c1": 0,
+      "v1": 2,
+      "c2": 1,
+      "v2": 3
+     },
+     {
+      "t": "not",
+      "p": 1,
+      "c": 0,
+      "v": 3
+     }
+    ],
+    "query": {
+     "type": "value-of",
+     "p": 2,
+     "c": 1
+    }
+   },
+   "options": [
+    "guitar",
+    "drum",
+    "violin",
+    "flute"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "logical-assignment-L5-0",
+   "category": "logical",
+   "subtype": "assignment",
+   "difficulty": 5,
+   "question": "Asha, Priya, Farah and Ben each have a different instrument (drum, guitar, violin, flute) and a different hat colour (blue, green, yellow, red) and a different pet (rabbit, cat, parrot, dog). Priya does not have the drum. Asha has the parrot. Whoever has the red hat does not have the cat. Farah has the flute. Whoever has the green hat also has the dog. Whoever has the red hat does not have the guitar. Asha does not have the red hat. Ben does not have the red hat. Whoever has the flute also has the dog. Whoever has the blue hat does not have the drum. Ben does not have the yellow hat. Which colour does Asha have?",
+   "correctAnswer": "yellow",
+   "explanation": [
+    {
+     "text": "Only one complete assignment satisfies every clue.",
+     "check": {
+      "kind": "assign-count",
+      "input": {
+       "n": 4,
+       "cats": 3,
+       "clues": [
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 0
+        },
+        {
+         "t": "is",
+         "p": 0,
+         "c": 2,
+         "v": 2
+        },
+        {
+         "t": "unlink",
+         "c1": 1,
+         "v1": 3,
+         "c2": 2,
+         "v2": 1
+        },
+        {
+         "t": "is",
+         "p": 2,
+         "c": 0,
+         "v": 3
+        },
+        {
+         "t": "link",
+         "c1": 1,
+         "v1": 1,
+         "c2": 2,
+         "v2": 3
+        },
+        {
+         "t": "unlink",
+         "c1": 1,
+         "v1": 3,
+         "c2": 0,
+         "v2": 1
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 1,
+         "v": 3
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 1,
+         "v": 3
+        },
+        {
+         "t": "link",
+         "c1": 0,
+         "v1": 3,
+         "c2": 2,
+         "v2": 3
+        },
+        {
+         "t": "unlink",
+         "c1": 1,
+         "v1": 0,
+         "c2": 0,
+         "v2": 0
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 1,
+         "v": 2
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, the answer is yellow.",
+     "check": {
+      "kind": "assign-answer",
+      "input": {
+       "kind": "assign",
+       "people": [
+        "Asha",
+        "Priya",
+        "Farah",
+        "Ben"
+       ],
+       "categories": [
+        {
+         "name": "instrument",
+         "values": [
+          "drum",
+          "guitar",
+          "violin",
+          "flute"
+         ]
+        },
+        {
+         "name": "colour",
+         "values": [
+          "blue",
+          "green",
+          "yellow",
+          "red"
+         ]
+        },
+        {
+         "name": "pet",
+         "values": [
+          "rabbit",
+          "cat",
+          "parrot",
+          "dog"
+         ]
+        }
+       ],
+       "clues": [
+        {
+         "t": "not",
+         "p": 1,
+         "c": 0,
+         "v": 0
+        },
+        {
+         "t": "is",
+         "p": 0,
+         "c": 2,
+         "v": 2
+        },
+        {
+         "t": "unlink",
+         "c1": 1,
+         "v1": 3,
+         "c2": 2,
+         "v2": 1
+        },
+        {
+         "t": "is",
+         "p": 2,
+         "c": 0,
+         "v": 3
+        },
+        {
+         "t": "link",
+         "c1": 1,
+         "v1": 1,
+         "c2": 2,
+         "v2": 3
+        },
+        {
+         "t": "unlink",
+         "c1": 1,
+         "v1": 3,
+         "c2": 0,
+         "v2": 1
+        },
+        {
+         "t": "not",
+         "p": 0,
+         "c": 1,
+         "v": 3
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 1,
+         "v": 3
+        },
+        {
+         "t": "link",
+         "c1": 0,
+         "v1": 3,
+         "c2": 2,
+         "v2": 3
+        },
+        {
+         "t": "unlink",
+         "c1": 1,
+         "v1": 0,
+         "c2": 0,
+         "v2": 0
+        },
+        {
+         "t": "not",
+         "p": 3,
+         "c": 1,
+         "v": 2
+        }
+       ],
+       "query": {
+        "type": "value-of",
+        "p": 0,
+        "c": 1
+       }
+      },
+      "expected": "yellow"
+     }
+    }
+   ],
+   "solvingMethod": "Use a grid: cross out what each clue rules out, and fill a cell when only one choice is left.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:assignment:4x3:is+link+not+unlink:value-of",
+   "data": {
+    "kind": "assign",
+    "people": [
+     "Asha",
+     "Priya",
+     "Farah",
+     "Ben"
+    ],
+    "categories": [
+     {
+      "name": "instrument",
+      "values": [
+       "drum",
+       "guitar",
+       "violin",
+       "flute"
+      ]
+     },
+     {
+      "name": "colour",
+      "values": [
+       "blue",
+       "green",
+       "yellow",
+       "red"
+      ]
+     },
+     {
+      "name": "pet",
+      "values": [
+       "rabbit",
+       "cat",
+       "parrot",
+       "dog"
+      ]
+     }
+    ],
+    "clues": [
+     {
+      "t": "not",
+      "p": 1,
+      "c": 0,
+      "v": 0
+     },
+     {
+      "t": "is",
+      "p": 0,
+      "c": 2,
+      "v": 2
+     },
+     {
+      "t": "unlink",
+      "c1": 1,
+      "v1": 3,
+      "c2": 2,
+      "v2": 1
+     },
+     {
+      "t": "is",
+      "p": 2,
+      "c": 0,
+      "v": 3
+     },
+     {
+      "t": "link",
+      "c1": 1,
+      "v1": 1,
+      "c2": 2,
+      "v2": 3
+     },
+     {
+      "t": "unlink",
+      "c1": 1,
+      "v1": 3,
+      "c2": 0,
+      "v2": 1
+     },
+     {
+      "t": "not",
+      "p": 0,
+      "c": 1,
+      "v": 3
+     },
+     {
+      "t": "not",
+      "p": 3,
+      "c": 1,
+      "v": 3
+     },
+     {
+      "t": "link",
+      "c1": 0,
+      "v1": 3,
+      "c2": 2,
+      "v2": 3
+     },
+     {
+      "t": "unlink",
+      "c1": 1,
+      "v1": 0,
+      "c2": 0,
+      "v2": 0
+     },
+     {
+      "t": "not",
+      "p": 3,
+      "c": 1,
+      "v": 2
+     }
+    ],
+    "query": {
+     "type": "value-of",
+     "p": 0,
+     "c": 1
+    }
+   },
+   "options": [
+    "blue",
+    "yellow",
+    "green",
+    "red"
+   ],
+   "timeLimit": 180
+  },
+  {
+   "id": "logical-circle-L2-0",
+   "category": "logical",
+   "subtype": "circular-seating",
+   "difficulty": 2,
+   "question": "Lena, Farah, Eli and Dara sit evenly spaced around a round table, all facing the centre. Eli sits next to Farah. Dara sits immediately to Farah's left. Who sits immediately to Lena's left?",
+   "correctAnswer": "Eli",
+   "explanation": [
+    {
+     "text": "Fix Lena's seat (turning the whole table changes nothing) and try the others around it. Every seating that fits the clues puts the same person in the asked-for seat.",
+     "check": {
+      "kind": "circle-answer",
+      "input": {
+       "kind": "circle",
+       "people": [
+        "Lena",
+        "Farah",
+        "Eli",
+        "Dara"
+       ],
+       "clues": [
+        {
+         "t": "next",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "left",
+         "a": 3,
+         "b": 1
+        }
+       ],
+       "query": {
+        "type": "left-of",
+        "p": 0
+       }
+      },
+      "expected": "Eli"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the table, fix one person, and remember: facing the centre, your left is the next seat clockwise.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "logical:circular-seating:4:left+next:left-of",
+   "data": {
+    "kind": "circle",
+    "people": [
+     "Lena",
+     "Farah",
+     "Eli",
+     "Dara"
+    ],
+    "clues": [
+     {
+      "t": "next",
+      "a": 2,
+      "b": 1
+     },
+     {
+      "t": "left",
+      "a": 3,
+      "b": 1
+     }
+    ],
+    "query": {
+     "type": "left-of",
+     "p": 0
+    }
+   },
+   "options": [
+    "Dara",
+    "Farah",
+    "Eli"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "logical-circle-L3-0",
+   "category": "logical",
+   "subtype": "circular-seating",
+   "difficulty": 3,
+   "question": "Asha, Priya, Farah and Nico sit evenly spaced around a round table, all facing the centre. Asha sits immediately to Nico's left. Priya sits immediately to Asha's left. Who sits directly opposite Nico?",
+   "correctAnswer": "Priya",
+   "explanation": [
+    {
+     "text": "Fix Asha's seat (turning the whole table changes nothing) and try the others around it. Every seating that fits the clues puts the same person in the asked-for seat.",
+     "check": {
+      "kind": "circle-answer",
+      "input": {
+       "kind": "circle",
+       "people": [
+        "Asha",
+        "Priya",
+        "Farah",
+        "Nico"
+       ],
+       "clues": [
+        {
+         "t": "left",
+         "a": 0,
+         "b": 3
+        },
+        {
+         "t": "left",
+         "a": 1,
+         "b": 0
+        }
+       ],
+       "query": {
+        "type": "opposite-of",
+        "p": 3
+       }
+      },
+      "expected": "Priya"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the table, fix one person, and remember: facing the centre, your left is the next seat clockwise.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:circular-seating:4:left:opposite-of",
+   "data": {
+    "kind": "circle",
+    "people": [
+     "Asha",
+     "Priya",
+     "Farah",
+     "Nico"
+    ],
+    "clues": [
+     {
+      "t": "left",
+      "a": 0,
+      "b": 3
+     },
+     {
+      "t": "left",
+      "a": 1,
+      "b": 0
+     }
+    ],
+    "query": {
+     "type": "opposite-of",
+     "p": 3
+    }
+   },
+   "options": [
+    "Farah",
+    "Priya",
+    "Asha"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "logical-circle-L4-0",
+   "category": "logical",
+   "subtype": "circular-seating",
+   "difficulty": 4,
+   "question": "Jai, Hugo, Wen, Eli and Omar sit evenly spaced around a round table, all facing the centre. Hugo sits immediately to Omar's left. Wen does not sit next to Jai. Jai sits immediately to Hugo's left. Who sits immediately to Wen's left?",
+   "correctAnswer": "Omar",
+   "explanation": [
+    {
+     "text": "Fix Jai's seat (turning the whole table changes nothing) and try the others around it. Every seating that fits the clues puts the same person in the asked-for seat.",
+     "check": {
+      "kind": "circle-answer",
+      "input": {
+       "kind": "circle",
+       "people": [
+        "Jai",
+        "Hugo",
+        "Wen",
+        "Eli",
+        "Omar"
+       ],
+       "clues": [
+        {
+         "t": "left",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "not-next",
+         "a": 2,
+         "b": 0
+        },
+        {
+         "t": "left",
+         "a": 0,
+         "b": 1
+        }
+       ],
+       "query": {
+        "type": "left-of",
+        "p": 2
+       }
+      },
+      "expected": "Omar"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the table, fix one person, and remember: facing the centre, your left is the next seat clockwise.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:circular-seating:5:left+not-next:left-of",
+   "data": {
+    "kind": "circle",
+    "people": [
+     "Jai",
+     "Hugo",
+     "Wen",
+     "Eli",
+     "Omar"
+    ],
+    "clues": [
+     {
+      "t": "left",
+      "a": 1,
+      "b": 4
+     },
+     {
+      "t": "not-next",
+      "a": 2,
+      "b": 0
+     },
+     {
+      "t": "left",
+      "a": 0,
+      "b": 1
+     }
+    ],
+    "query": {
+     "type": "left-of",
+     "p": 2
+    }
+   },
+   "options": [
+    "Omar",
+    "Eli",
+    "Hugo",
+    "Jai"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "logical-circle-L5-0",
+   "category": "logical",
+   "subtype": "circular-seating",
+   "difficulty": 5,
+   "question": "Ravi, Ines, Gita, Asha, Lena and Uma sit evenly spaced around a round table, all facing the centre. Uma does not sit next to Ines. Gita does not sit next to Lena. Uma sits directly opposite Gita. Asha sits immediately to Ines's left. Who sits immediately to Ravi's left?",
+   "correctAnswer": "Gita",
+   "explanation": [
+    {
+     "text": "Fix Ravi's seat (turning the whole table changes nothing) and try the others around it. Every seating that fits the clues puts the same person in the asked-for seat.",
+     "check": {
+      "kind": "circle-answer",
+      "input": {
+       "kind": "circle",
+       "people": [
+        "Ravi",
+        "Ines",
+        "Gita",
+        "Asha",
+        "Lena",
+        "Uma"
+       ],
+       "clues": [
+        {
+         "t": "not-next",
+         "a": 5,
+         "b": 1
+        },
+        {
+         "t": "not-next",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "opposite",
+         "a": 5,
+         "b": 2
+        },
+        {
+         "t": "left",
+         "a": 3,
+         "b": 1
+        }
+       ],
+       "query": {
+        "type": "left-of",
+        "p": 0
+       }
+      },
+      "expected": "Gita"
+     }
+    }
+   ],
+   "solvingMethod": "Sketch the table, fix one person, and remember: facing the centre, your left is the next seat clockwise.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:circular-seating:6:left+not-next+opposite:left-of",
+   "data": {
+    "kind": "circle",
+    "people": [
+     "Ravi",
+     "Ines",
+     "Gita",
+     "Asha",
+     "Lena",
+     "Uma"
+    ],
+    "clues": [
+     {
+      "t": "not-next",
+      "a": 5,
+      "b": 1
+     },
+     {
+      "t": "not-next",
+      "a": 2,
+      "b": 4
+     },
+     {
+      "t": "opposite",
+      "a": 5,
+      "b": 2
+     },
+     {
+      "t": "left",
+      "a": 3,
+      "b": 1
+     }
+    ],
+    "query": {
+     "type": "left-of",
+     "p": 0
+    }
+   },
+   "options": [
+    "Gita",
+    "Uma",
+    "Lena",
+    "Asha"
+   ],
+   "timeLimit": 165
+  },
+  {
+   "id": "logical-knights-knaves-L2-0",
+   "category": "logical",
+   "subtype": "knights-knaves",
+   "difficulty": 2,
+   "question": "On an island, knights always tell the truth and knaves always lie. Everyone is one or the other. Sana says: \"Lena is a knave.\" Lena says: \"Sana and I are the same type.\" Who is what?",
+   "correctAnswer": "Sana is a knight, Lena is a knave",
+   "explanation": [
+    {
+     "text": "If Sana is a knave, Lena is a knave, then Sana's statement would be true, which a knave cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Sana is a knave, Lena is a knight, then Lena's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        true
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Sana is a knight, Lena is a knight, then Sana's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "assignment": [
+        true,
+        true
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "With Sana is a knight, Lena is a knave, every statement matches its speaker, and no other assignment does.",
+     "check": {
+      "kind": "kk-unique",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "options": {
+        "Sana is a knight, Lena is a knave": [
+         true,
+         false
+        ],
+        "Sana is a knave, Lena is a knave": [
+         false,
+         false
+        ],
+        "Sana is a knave, Lena is a knight": [
+         false,
+         true
+        ],
+        "Sana is a knight, Lena is a knight": [
+         true,
+         true
+        ]
+       }
+      },
+      "expected": "Sana is a knight, Lena is a knave"
+     }
+    }
+   ],
+   "solvingMethod": "Assume one person is a knight, follow the consequences, and look for a contradiction.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "logical:knights-knaves:2:knave(other)|same(self)",
+   "data": {
+    "kind": "kk",
+    "people": [
+     "Sana",
+     "Lena"
+    ],
+    "statements": [
+     {
+      "speaker": 0,
+      "claim": {
+       "t": "knave",
+       "p": 1
+      }
+     },
+     {
+      "speaker": 1,
+      "claim": {
+       "t": "same",
+       "a": 0,
+       "b": 1
+      }
+     }
+    ],
+    "options": {
+     "Sana is a knight, Lena is a knave": [
+      true,
+      false
+     ],
+     "Sana is a knave, Lena is a knave": [
+      false,
+      false
+     ],
+     "Sana is a knave, Lena is a knight": [
+      false,
+      true
+     ],
+     "Sana is a knight, Lena is a knight": [
+      true,
+      true
+     ]
+    }
+   },
+   "options": [
+    "Sana is a knight, Lena is a knight",
+    "Sana is a knave, Lena is a knight",
+    "Sana is a knight, Lena is a knave",
+    "Sana is a knave, Lena is a knave"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "logical-knights-knaves-L3-0",
+   "category": "logical",
+   "subtype": "knights-knaves",
+   "difficulty": 3,
+   "question": "On an island, knights always tell the truth and knaves always lie. Everyone is one or the other. Quinn says: \"Lena is a knight.\" Lena says: \"Quinn and I are the same type.\" Who is what?",
+   "correctAnswer": "Quinn is a knight, Lena is a knight",
+   "explanation": [
+    {
+     "text": "If Quinn is a knave, Lena is a knave, then Lena's statement would be true, which a knave cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knight",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Quinn is a knave, Lena is a knight, then Quinn's statement would be true, which a knave cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knight",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        true
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Quinn is a knight, Lena is a knave, then Quinn's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knight",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "assignment": [
+        true,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "With Quinn is a knight, Lena is a knight, every statement matches its speaker, and no other assignment does.",
+     "check": {
+      "kind": "kk-unique",
+      "input": {
+       "n": 2,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knight",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "same",
+          "a": 0,
+          "b": 1
+         }
+        }
+       ],
+       "options": {
+        "Quinn is a knight, Lena is a knight": [
+         true,
+         true
+        ],
+        "Quinn is a knave, Lena is a knave": [
+         false,
+         false
+        ],
+        "Quinn is a knave, Lena is a knight": [
+         false,
+         true
+        ],
+        "Quinn is a knight, Lena is a knave": [
+         true,
+         false
+        ]
+       }
+      },
+      "expected": "Quinn is a knight, Lena is a knight"
+     }
+    }
+   ],
+   "solvingMethod": "Assume one person is a knight, follow the consequences, and look for a contradiction.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:knights-knaves:2:knight(other)|same(self)",
+   "data": {
+    "kind": "kk",
+    "people": [
+     "Quinn",
+     "Lena"
+    ],
+    "statements": [
+     {
+      "speaker": 0,
+      "claim": {
+       "t": "knight",
+       "p": 1
+      }
+     },
+     {
+      "speaker": 1,
+      "claim": {
+       "t": "same",
+       "a": 0,
+       "b": 1
+      }
+     }
+    ],
+    "options": {
+     "Quinn is a knight, Lena is a knight": [
+      true,
+      true
+     ],
+     "Quinn is a knave, Lena is a knave": [
+      false,
+      false
+     ],
+     "Quinn is a knave, Lena is a knight": [
+      false,
+      true
+     ],
+     "Quinn is a knight, Lena is a knave": [
+      true,
+      false
+     ]
+    }
+   },
+   "options": [
+    "Quinn is a knave, Lena is a knave",
+    "Quinn is a knave, Lena is a knight",
+    "Quinn is a knight, Lena is a knave",
+    "Quinn is a knight, Lena is a knight"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "logical-knights-knaves-L4-0",
+   "category": "logical",
+   "subtype": "knights-knaves",
+   "difficulty": 4,
+   "question": "On an island, knights always tell the truth and knaves always lie. Everyone is one or the other. Ines says: \"Dara is a knave.\" Dara says: \"Ines is a knight and exactly none of us are knights.\" Uma says: \"Ines is a knave or Dara is a knave.\" Who is what?",
+   "correctAnswer": "Ines is a knight, Dara is a knave, Uma is a knight",
+   "explanation": [
+    {
+     "text": "If Ines is a knight, Dara is a knave, Uma is a knave, then Uma's statement would be true, which a knave cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "and",
+          "a": {
+           "t": "knight",
+           "p": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 0
+          }
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "knave",
+           "p": 0
+          },
+          "b": {
+           "t": "knave",
+           "p": 1
+          }
+         }
+        }
+       ],
+       "assignment": [
+        true,
+        false,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Ines is a knave, Dara is a knight, Uma is a knave, then Dara's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "and",
+          "a": {
+           "t": "knight",
+           "p": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 0
+          }
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "knave",
+           "p": 0
+          },
+          "b": {
+           "t": "knave",
+           "p": 1
+          }
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        true,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Ines is a knave, Dara is a knight, Uma is a knight, then Dara's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "and",
+          "a": {
+           "t": "knight",
+           "p": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 0
+          }
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "knave",
+           "p": 0
+          },
+          "b": {
+           "t": "knave",
+           "p": 1
+          }
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        true,
+        true
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "With Ines is a knight, Dara is a knave, Uma is a knight, every statement matches its speaker, and no other assignment does.",
+     "check": {
+      "kind": "kk-unique",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "knave",
+          "p": 1
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "and",
+          "a": {
+           "t": "knight",
+           "p": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 0
+          }
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "knave",
+           "p": 0
+          },
+          "b": {
+           "t": "knave",
+           "p": 1
+          }
+         }
+        }
+       ],
+       "options": {
+        "Ines is a knight, Dara is a knave, Uma is a knight": [
+         true,
+         false,
+         true
+        ],
+        "Ines is a knight, Dara is a knave, Uma is a knave": [
+         true,
+         false,
+         false
+        ],
+        "Ines is a knave, Dara is a knight, Uma is a knave": [
+         false,
+         true,
+         false
+        ],
+        "Ines is a knave, Dara is a knight, Uma is a knight": [
+         false,
+         true,
+         true
+        ]
+       }
+      },
+      "expected": "Ines is a knight, Dara is a knave, Uma is a knight"
+     }
+    }
+   ],
+   "solvingMethod": "Assume one person is a knight, follow the consequences, and look for a contradiction.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:knights-knaves:3:and(count0,knight(other))|knave(other)|or(knave(other),knave(other))",
+   "data": {
+    "kind": "kk",
+    "people": [
+     "Ines",
+     "Dara",
+     "Uma"
+    ],
+    "statements": [
+     {
+      "speaker": 0,
+      "claim": {
+       "t": "knave",
+       "p": 1
+      }
+     },
+     {
+      "speaker": 1,
+      "claim": {
+       "t": "and",
+       "a": {
+        "t": "knight",
+        "p": 0
+       },
+       "b": {
+        "t": "count",
+        "n": 0
+       }
+      }
+     },
+     {
+      "speaker": 2,
+      "claim": {
+       "t": "or",
+       "a": {
+        "t": "knave",
+        "p": 0
+       },
+       "b": {
+        "t": "knave",
+        "p": 1
+       }
+      }
+     }
+    ],
+    "options": {
+     "Ines is a knight, Dara is a knave, Uma is a knight": [
+      true,
+      false,
+      true
+     ],
+     "Ines is a knight, Dara is a knave, Uma is a knave": [
+      true,
+      false,
+      false
+     ],
+     "Ines is a knave, Dara is a knight, Uma is a knave": [
+      false,
+      true,
+      false
+     ],
+     "Ines is a knave, Dara is a knight, Uma is a knight": [
+      false,
+      true,
+      true
+     ]
+    }
+   },
+   "options": [
+    "Ines is a knight, Dara is a knave, Uma is a knave",
+    "Ines is a knave, Dara is a knight, Uma is a knave",
+    "Ines is a knight, Dara is a knave, Uma is a knight",
+    "Ines is a knave, Dara is a knight, Uma is a knight"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "logical-knights-knaves-L5-0",
+   "category": "logical",
+   "subtype": "knights-knaves",
+   "difficulty": 5,
+   "question": "On an island, knights always tell the truth and knaves always lie. Everyone is one or the other. Sana says: \"Quinn and I are the same type or exactly two of us are knights.\" Quinn says: \"Exactly one of us is a knight.\" Eli says: \"Quinn and I are the same type.\" Who is what?",
+   "correctAnswer": "Sana is a knave, Quinn is a knight, Eli is a knave",
+   "explanation": [
+    {
+     "text": "If Sana is a knave, Quinn is a knave, Eli is a knave, then Sana's statement would be true, which a knave cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "same",
+           "a": 1,
+           "b": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 2
+          }
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "count",
+          "n": 1
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "same",
+          "a": 1,
+          "b": 2
+         }
+        }
+       ],
+       "assignment": [
+        false,
+        false,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Sana is a knight, Quinn is a knight, Eli is a knight, then Quinn's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "same",
+           "a": 1,
+           "b": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 2
+          }
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "count",
+          "n": 1
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "same",
+          "a": 1,
+          "b": 2
+         }
+        }
+       ],
+       "assignment": [
+        true,
+        true,
+        true
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "If Sana is a knight, Quinn is a knight, Eli is a knave, then Quinn's statement would be false, which a knight cannot say.",
+     "check": {
+      "kind": "kk-consistent",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "same",
+           "a": 1,
+           "b": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 2
+          }
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "count",
+          "n": 1
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "same",
+          "a": 1,
+          "b": 2
+         }
+        }
+       ],
+       "assignment": [
+        true,
+        true,
+        false
+       ]
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "With Sana is a knave, Quinn is a knight, Eli is a knave, every statement matches its speaker, and no other assignment does.",
+     "check": {
+      "kind": "kk-unique",
+      "input": {
+       "n": 3,
+       "statements": [
+        {
+         "speaker": 0,
+         "claim": {
+          "t": "or",
+          "a": {
+           "t": "same",
+           "a": 1,
+           "b": 0
+          },
+          "b": {
+           "t": "count",
+           "n": 2
+          }
+         }
+        },
+        {
+         "speaker": 1,
+         "claim": {
+          "t": "count",
+          "n": 1
+         }
+        },
+        {
+         "speaker": 2,
+         "claim": {
+          "t": "same",
+          "a": 1,
+          "b": 2
+         }
+        }
+       ],
+       "options": {
+        "Sana is a knave, Quinn is a knight, Eli is a knave": [
+         false,
+         true,
+         false
+        ],
+        "Sana is a knave, Quinn is a knave, Eli is a knave": [
+         false,
+         false,
+         false
+        ],
+        "Sana is a knight, Quinn is a knight, Eli is a knight": [
+         true,
+         true,
+         true
+        ],
+        "Sana is a knight, Quinn is a knight, Eli is a knave": [
+         true,
+         true,
+         false
+        ]
+       }
+      },
+      "expected": "Sana is a knave, Quinn is a knight, Eli is a knave"
+     }
+    }
+   ],
+   "solvingMethod": "Assume one person is a knight, follow the consequences, and look for a contradiction.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:knights-knaves:3:count1|or(count2,same(self))|same(self)",
+   "data": {
+    "kind": "kk",
+    "people": [
+     "Sana",
+     "Quinn",
+     "Eli"
+    ],
+    "statements": [
+     {
+      "speaker": 0,
+      "claim": {
+       "t": "or",
+       "a": {
+        "t": "same",
+        "a": 1,
+        "b": 0
+       },
+       "b": {
+        "t": "count",
+        "n": 2
+       }
+      }
+     },
+     {
+      "speaker": 1,
+      "claim": {
+       "t": "count",
+       "n": 1
+      }
+     },
+     {
+      "speaker": 2,
+      "claim": {
+       "t": "same",
+       "a": 1,
+       "b": 2
+      }
+     }
+    ],
+    "options": {
+     "Sana is a knave, Quinn is a knight, Eli is a knave": [
+      false,
+      true,
+      false
+     ],
+     "Sana is a knave, Quinn is a knave, Eli is a knave": [
+      false,
+      false,
+      false
+     ],
+     "Sana is a knight, Quinn is a knight, Eli is a knight": [
+      true,
+      true,
+      true
+     ],
+     "Sana is a knight, Quinn is a knight, Eli is a knave": [
+      true,
+      true,
+      false
+     ]
+    }
+   },
+   "options": [
+    "Sana is a knave, Quinn is a knight, Eli is a knave",
+    "Sana is a knight, Quinn is a knight, Eli is a knave",
+    "Sana is a knave, Quinn is a knave, Eli is a knave",
+    "Sana is a knight, Quinn is a knight, Eli is a knight"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "logical-order-must-be-true-L3-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 3,
+   "question": "Sana, Ravi, Quinn, Ben and Tomas stand in a single queue, one behind another. Position one is the front. Ravi stands ahead of Tomas. Ben stands next to (directly ahead or behind) Sana. Ravi stands next to (directly ahead or behind) Ben. Quinn stands directly ahead of Sana. Which statement must be true?",
+   "correctAnswer": "Ravi stands next to (directly ahead or behind) Tomas",
+   "explanation": [
+    {
+     "text": "1 arrangement fits all the clues.",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 3
+        },
+        {
+         "t": "immediately",
+         "a": 2,
+         "b": 0
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "\"Ravi is at the front\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 3
+        },
+        {
+         "t": "immediately",
+         "a": 2,
+         "b": 0
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 1,
+        "pos": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Tomas stands ahead of Ben\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 3
+        },
+        {
+         "t": "immediately",
+         "a": 2,
+         "b": 0
+        }
+       ],
+       "statement": {
+        "t": "before",
+        "a": 4,
+        "b": 3
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Quinn is in position 4\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 3
+        },
+        {
+         "t": "immediately",
+         "a": 2,
+         "b": 0
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 2,
+        "pos": 3
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Ravi stands next to (directly ahead or behind) Tomas\" holds in every arrangement, so it must be true.",
+     "check": {
+      "kind": "order-must-be-true",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 3
+        },
+        {
+         "t": "immediately",
+         "a": 2,
+         "b": 0
+        }
+       ],
+       "options": {
+        "Ravi stands next to (directly ahead or behind) Tomas": {
+         "t": "adjacent",
+         "a": 1,
+         "b": 4
+        },
+        "Ravi is at the front": {
+         "t": "at",
+         "a": 1,
+         "pos": 0
+        },
+        "Tomas stands ahead of Ben": {
+         "t": "before",
+         "a": 4,
+         "b": 3
+        },
+        "Quinn is in position 4": {
+         "t": "at",
+         "a": 2,
+         "pos": 3
+        }
+       }
+      },
+      "expected": "Ravi stands next to (directly ahead or behind) Tomas"
+     }
+    }
+   ],
+   "solvingMethod": "List every arrangement the clues allow, then test each statement against all of them.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:5:must-be-true:adjacent+before+immediately",
+   "data": {
+    "kind": "order",
+    "theme": "queue",
+    "entities": [
+     "Sana",
+     "Ravi",
+     "Quinn",
+     "Ben",
+     "Tomas"
+    ],
+    "constraints": [
+     {
+      "t": "before",
+      "a": 1,
+      "b": 4
+     },
+     {
+      "t": "adjacent",
+      "a": 3,
+      "b": 0
+     },
+     {
+      "t": "adjacent",
+      "a": 1,
+      "b": 3
+     },
+     {
+      "t": "immediately",
+      "a": 2,
+      "b": 0
+     }
+    ],
+    "query": {
+     "type": "must-be-true",
+     "options": {
+      "Ravi stands next to (directly ahead or behind) Tomas": {
+       "t": "adjacent",
+       "a": 1,
+       "b": 4
+      },
+      "Ravi is at the front": {
+       "t": "at",
+       "a": 1,
+       "pos": 0
+      },
+      "Tomas stands ahead of Ben": {
+       "t": "before",
+       "a": 4,
+       "b": 3
+      },
+      "Quinn is in position 4": {
+       "t": "at",
+       "a": 2,
+       "pos": 3
+      }
+     }
+    }
+   },
+   "options": [
+    "Tomas stands ahead of Ben",
+    "Ravi stands next to (directly ahead or behind) Tomas",
+    "Ravi is at the front",
+    "Quinn is in position 4"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "logical-order-must-be-true-L4-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 4,
+   "question": "Sana, Priya, Tomas, Wen and Jai ran a race. There were no ties. Wen did not finish fourth. Priya did not finish last. Wen did not finish next to Priya. Tomas did not finish next to Jai. Tomas did not finish next to Priya. Wen did not finish next to Jai. Which statement must be true?",
+   "correctAnswer": "Tomas finished next to (directly before or after) Wen",
+   "explanation": [
+    {
+     "text": "4 arrangements fit all the clues.",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "not-at",
+         "a": 3,
+         "pos": 3
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 4
+        }
+       ]
+      },
+      "expected": 4
+     }
+    },
+    {
+     "text": "\"Jai finished third\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "not-at",
+         "a": 3,
+         "pos": 3
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 4
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 4,
+        "pos": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Priya finished fourth\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "not-at",
+         "a": 3,
+         "pos": 3
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 4
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 1,
+        "pos": 3
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Sana finished last\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "not-at",
+         "a": 3,
+         "pos": 3
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 4
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 0,
+        "pos": 4
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Tomas finished next to (directly before or after) Wen\" holds in every arrangement, so it must be true.",
+     "check": {
+      "kind": "order-must-be-true",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "not-at",
+         "a": 3,
+         "pos": 3
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "not-adjacent",
+         "a": 3,
+         "b": 4
+        }
+       ],
+       "options": {
+        "Tomas finished next to (directly before or after) Wen": {
+         "t": "adjacent",
+         "a": 2,
+         "b": 3
+        },
+        "Jai finished third": {
+         "t": "at",
+         "a": 4,
+         "pos": 2
+        },
+        "Priya finished fourth": {
+         "t": "at",
+         "a": 1,
+         "pos": 3
+        },
+        "Sana finished last": {
+         "t": "at",
+         "a": 0,
+         "pos": 4
+        }
+       }
+      },
+      "expected": "Tomas finished next to (directly before or after) Wen"
+     }
+    }
+   ],
+   "solvingMethod": "List every arrangement the clues allow, then test each statement against all of them.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:5:must-be-true:not-adjacent+not-at",
+   "data": {
+    "kind": "order",
+    "theme": "race",
+    "entities": [
+     "Sana",
+     "Priya",
+     "Tomas",
+     "Wen",
+     "Jai"
+    ],
+    "constraints": [
+     {
+      "t": "not-at",
+      "a": 3,
+      "pos": 3
+     },
+     {
+      "t": "not-at",
+      "a": 1,
+      "pos": 4
+     },
+     {
+      "t": "not-adjacent",
+      "a": 3,
+      "b": 1
+     },
+     {
+      "t": "not-adjacent",
+      "a": 2,
+      "b": 4
+     },
+     {
+      "t": "not-adjacent",
+      "a": 2,
+      "b": 1
+     },
+     {
+      "t": "not-adjacent",
+      "a": 3,
+      "b": 4
+     }
+    ],
+    "query": {
+     "type": "must-be-true",
+     "options": {
+      "Tomas finished next to (directly before or after) Wen": {
+       "t": "adjacent",
+       "a": 2,
+       "b": 3
+      },
+      "Jai finished third": {
+       "t": "at",
+       "a": 4,
+       "pos": 2
+      },
+      "Priya finished fourth": {
+       "t": "at",
+       "a": 1,
+       "pos": 3
+      },
+      "Sana finished last": {
+       "t": "at",
+       "a": 0,
+       "pos": 4
+      }
+     }
+    }
+   },
+   "options": [
+    "Priya finished fourth",
+    "Sana finished last",
+    "Jai finished third",
+    "Tomas finished next to (directly before or after) Wen"
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "logical-order-must-be-true-L5-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 5,
+   "question": "Chen, Nico, Lena, Farah, Gita and Vik ran a race. There were no ties. Nico did not finish next to Lena. Gita did not finish third. Gita finished next to (directly before or after) Chen. Chen did not finish third. Lena did not finish next to Gita. Chen finished next to (directly before or after) Vik. Nico finished ahead of Lena. Which statement must be true?",
+   "correctAnswer": "Nico finished next to (directly before or after) Farah",
+   "explanation": [
+    {
+     "text": "2 arrangements fit all the clues.",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 6,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "not-at",
+         "a": 4,
+         "pos": 2
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 2
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 0,
+         "b": 5
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 2
+        }
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "\"Vik finished third\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 6,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "not-at",
+         "a": 4,
+         "pos": 2
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 2
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 0,
+         "b": 5
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 2
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 5,
+        "pos": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Lena finished fifth\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 6,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "not-at",
+         "a": 4,
+         "pos": 2
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 2
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 0,
+         "b": 5
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 2
+        }
+       ],
+       "statement": {
+        "t": "at",
+        "a": 2,
+        "pos": 4
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Farah finished ahead of Nico\" fails in at least one of them, so it need not be true.",
+     "check": {
+      "kind": "order-entails",
+      "input": {
+       "n": 6,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "not-at",
+         "a": 4,
+         "pos": 2
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 2
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 0,
+         "b": 5
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 2
+        }
+       ],
+       "statement": {
+        "t": "before",
+        "a": 3,
+        "b": 1
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Nico finished next to (directly before or after) Farah\" holds in every arrangement, so it must be true.",
+     "check": {
+      "kind": "order-must-be-true",
+      "input": {
+       "n": 6,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "not-at",
+         "a": 4,
+         "pos": 2
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 2
+        },
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 4
+        },
+        {
+         "t": "adjacent",
+         "a": 0,
+         "b": 5
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 2
+        }
+       ],
+       "options": {
+        "Nico finished next to (directly before or after) Farah": {
+         "t": "adjacent",
+         "a": 1,
+         "b": 3
+        },
+        "Vik finished third": {
+         "t": "at",
+         "a": 5,
+         "pos": 2
+        },
+        "Lena finished fifth": {
+         "t": "at",
+         "a": 2,
+         "pos": 4
+        },
+        "Farah finished ahead of Nico": {
+         "t": "before",
+         "a": 3,
+         "b": 1
+        }
+       }
+      },
+      "expected": "Nico finished next to (directly before or after) Farah"
+     }
+    }
+   ],
+   "solvingMethod": "List every arrangement the clues allow, then test each statement against all of them.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:6:must-be-true:adjacent+before+not-adjacent+not-at",
+   "data": {
+    "kind": "order",
+    "theme": "race",
+    "entities": [
+     "Chen",
+     "Nico",
+     "Lena",
+     "Farah",
+     "Gita",
+     "Vik"
+    ],
+    "constraints": [
+     {
+      "t": "not-adjacent",
+      "a": 1,
+      "b": 2
+     },
+     {
+      "t": "not-at",
+      "a": 4,
+      "pos": 2
+     },
+     {
+      "t": "adjacent",
+      "a": 4,
+      "b": 0
+     },
+     {
+      "t": "not-at",
+      "a": 0,
+      "pos": 2
+     },
+     {
+      "t": "not-adjacent",
+      "a": 2,
+      "b": 4
+     },
+     {
+      "t": "adjacent",
+      "a": 0,
+      "b": 5
+     },
+     {
+      "t": "before",
+      "a": 1,
+      "b": 2
+     }
+    ],
+    "query": {
+     "type": "must-be-true",
+     "options": {
+      "Nico finished next to (directly before or after) Farah": {
+       "t": "adjacent",
+       "a": 1,
+       "b": 3
+      },
+      "Vik finished third": {
+       "t": "at",
+       "a": 5,
+       "pos": 2
+      },
+      "Lena finished fifth": {
+       "t": "at",
+       "a": 2,
+       "pos": 4
+      },
+      "Farah finished ahead of Nico": {
+       "t": "before",
+       "a": 3,
+       "b": 1
+      }
+     }
+    }
+   },
+   "options": [
+    "Vik finished third",
+    "Farah finished ahead of Nico",
+    "Nico finished next to (directly before or after) Farah",
+    "Lena finished fifth"
+   ],
+   "timeLimit": 165
+  },
+  {
+   "id": "logical-order-who-at-L1-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 1,
+   "question": "Ravi, Kofi and Hugo line up from tallest to shortest. No two are the same height. Ravi is second tallest. Hugo is taller than Kofi. Who is the tallest?",
+   "correctAnswer": "Hugo",
+   "explanation": [
+    {
+     "text": "Exactly 1 arrangement satisfies every clue: Hugo → Ravi → Kofi.",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 3,
+       "constraints": [
+        {
+         "t": "at",
+         "a": 0,
+         "pos": 1
+        },
+        {
+         "t": "before",
+         "a": 2,
+         "b": 1
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, Hugo is the tallest.",
+     "check": {
+      "kind": "order-who-at",
+      "input": {
+       "entities": [
+        "Ravi",
+        "Kofi",
+        "Hugo"
+       ],
+       "constraints": [
+        {
+         "t": "at",
+         "a": 0,
+         "pos": 1
+        },
+        {
+         "t": "before",
+         "a": 2,
+         "b": 1
+        }
+       ],
+       "pos": 0
+      },
+      "expected": "Hugo"
+     }
+    }
+   ],
+   "solvingMethod": "Place the fixed clues first, then test the remaining positions one by one.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:3:who-at:at+before",
+   "data": {
+    "kind": "order",
+    "theme": "height",
+    "entities": [
+     "Ravi",
+     "Kofi",
+     "Hugo"
+    ],
+    "constraints": [
+     {
+      "t": "at",
+      "a": 0,
+      "pos": 1
+     },
+     {
+      "t": "before",
+      "a": 2,
+      "b": 1
+     }
+    ],
+    "query": {
+     "type": "who-at",
+     "pos": 0
+    }
+   },
+   "options": [
+    "Hugo",
+    "Ravi",
+    "Kofi"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "logical-order-who-at-L2-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 2,
+   "question": "Asha, Hugo, Jai and Priya stand in a single queue, one behind another. Position one is the front. Hugo stands directly ahead of Jai. Asha stands directly ahead of Hugo. Asha stands ahead of Priya. Who is at the back?",
+   "correctAnswer": "Priya",
+   "explanation": [
+    {
+     "text": "Exactly 1 arrangement satisfies every clue: Asha → Hugo → Jai → Priya.",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 4,
+       "constraints": [
+        {
+         "t": "immediately",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "immediately",
+         "a": 0,
+         "b": 1
+        },
+        {
+         "t": "before",
+         "a": 0,
+         "b": 3
+        }
+       ]
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "In it, Priya is at the back.",
+     "check": {
+      "kind": "order-who-at",
+      "input": {
+       "entities": [
+        "Asha",
+        "Hugo",
+        "Jai",
+        "Priya"
+       ],
+       "constraints": [
+        {
+         "t": "immediately",
+         "a": 1,
+         "b": 2
+        },
+        {
+         "t": "immediately",
+         "a": 0,
+         "b": 1
+        },
+        {
+         "t": "before",
+         "a": 0,
+         "b": 3
+        }
+       ],
+       "pos": 3
+      },
+      "expected": "Priya"
+     }
+    }
+   ],
+   "solvingMethod": "Place the fixed clues first, then test the remaining positions one by one.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:4:who-at:before+immediately",
+   "data": {
+    "kind": "order",
+    "theme": "queue",
+    "entities": [
+     "Asha",
+     "Hugo",
+     "Jai",
+     "Priya"
+    ],
+    "constraints": [
+     {
+      "t": "immediately",
+      "a": 1,
+      "b": 2
+     },
+     {
+      "t": "immediately",
+      "a": 0,
+      "b": 1
+     },
+     {
+      "t": "before",
+      "a": 0,
+      "b": 3
+     }
+    ],
+    "query": {
+     "type": "who-at",
+     "pos": 3
+    }
+   },
+   "options": [
+    "Asha",
+    "Hugo",
+    "Jai",
+    "Priya"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "logical-order-who-at-L3-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 3,
+   "question": "Jai, Lena, Omar, Priya and Uma stand in a single queue, one behind another. Position one is the front. Omar stands next to (directly ahead or behind) Lena. Lena stands ahead of Uma. Omar stands ahead of Jai. Omar stands ahead of Lena. Priya stands next to (directly ahead or behind) Omar. Who is in position 3?",
+   "correctAnswer": "Lena",
+   "explanation": [
+    {
+     "text": "Exactly 2 arrangements satisfy every clue: Priya → Omar → Lena → Uma → Jai; Priya → Omar → Lena → Jai → Uma.",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "before",
+         "a": 2,
+         "b": 0
+        },
+        {
+         "t": "before",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 2
+        }
+       ]
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "In every one of them, Lena is in position 3.",
+     "check": {
+      "kind": "order-who-at",
+      "input": {
+       "entities": [
+        "Jai",
+        "Lena",
+        "Omar",
+        "Priya",
+        "Uma"
+       ],
+       "constraints": [
+        {
+         "t": "adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        },
+        {
+         "t": "before",
+         "a": 2,
+         "b": 0
+        },
+        {
+         "t": "before",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "adjacent",
+         "a": 3,
+         "b": 2
+        }
+       ],
+       "pos": 2
+      },
+      "expected": "Lena"
+     }
+    }
+   ],
+   "solvingMethod": "Place the fixed clues first, then test the remaining positions one by one.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:5:who-at:adjacent+before",
+   "data": {
+    "kind": "order",
+    "theme": "queue",
+    "entities": [
+     "Jai",
+     "Lena",
+     "Omar",
+     "Priya",
+     "Uma"
+    ],
+    "constraints": [
+     {
+      "t": "adjacent",
+      "a": 2,
+      "b": 1
+     },
+     {
+      "t": "before",
+      "a": 1,
+      "b": 4
+     },
+     {
+      "t": "before",
+      "a": 2,
+      "b": 0
+     },
+     {
+      "t": "before",
+      "a": 2,
+      "b": 1
+     },
+     {
+      "t": "adjacent",
+      "a": 3,
+      "b": 2
+     }
+    ],
+    "query": {
+     "type": "who-at",
+     "pos": 2
+    }
+   },
+   "options": [
+    "Omar",
+    "Uma",
+    "Jai",
+    "Lena",
+    "Priya"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "logical-order-who-at-L4-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 4,
+   "question": "Asha, Sana, Farah, Mira and Priya line up from tallest to shortest. No two are the same height. Farah does not stand next to (in the height order) Mira. Sana stands next to (in the height order) Asha. Sana is not second tallest. Sana is taller than Priya. Who is second tallest?",
+   "correctAnswer": "Asha",
+   "explanation": [
+    {
+     "text": "Exactly 6 arrangements satisfy every clue: Sana → Asha → Mira → Priya → Farah; Sana → Asha → Farah → Priya → Mira; Farah → Asha → Sana → Priya → Mira; ….",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 5,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 3
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 1
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        }
+       ]
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "In every one of them, Asha is second tallest.",
+     "check": {
+      "kind": "order-who-at",
+      "input": {
+       "entities": [
+        "Asha",
+        "Sana",
+        "Farah",
+        "Mira",
+        "Priya"
+       ],
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 2,
+         "b": 3
+        },
+        {
+         "t": "adjacent",
+         "a": 1,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 1,
+         "pos": 1
+        },
+        {
+         "t": "before",
+         "a": 1,
+         "b": 4
+        }
+       ],
+       "pos": 1
+      },
+      "expected": "Asha"
+     }
+    }
+   ],
+   "solvingMethod": "Place the fixed clues first, then test the remaining positions one by one.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:5:who-at:adjacent+before+not-adjacent+not-at",
+   "data": {
+    "kind": "order",
+    "theme": "height",
+    "entities": [
+     "Asha",
+     "Sana",
+     "Farah",
+     "Mira",
+     "Priya"
+    ],
+    "constraints": [
+     {
+      "t": "not-adjacent",
+      "a": 2,
+      "b": 3
+     },
+     {
+      "t": "adjacent",
+      "a": 1,
+      "b": 0
+     },
+     {
+      "t": "not-at",
+      "a": 1,
+      "pos": 1
+     },
+     {
+      "t": "before",
+      "a": 1,
+      "b": 4
+     }
+    ],
+    "query": {
+     "type": "who-at",
+     "pos": 1
+    }
+   },
+   "options": [
+    "Sana",
+    "Mira",
+    "Farah",
+    "Priya",
+    "Asha"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "logical-order-who-at-L5-0",
+   "category": "logical",
+   "subtype": "ordering",
+   "difficulty": 5,
+   "question": "Nico, Gita, Omar, Hugo, Sana and Asha line up from tallest to shortest. No two are the same height. Sana does not stand next to (in the height order) Hugo. Omar stands next to (in the height order) Gita. Hugo is taller than Nico. Asha does not stand next to (in the height order) Hugo. Sana stands next to (in the height order) Nico. Nico is not fifth tallest. Nico is not second tallest. Who is fifth tallest?",
+   "correctAnswer": "Sana",
+   "explanation": [
+    {
+     "text": "Exactly 6 arrangements satisfy every clue: Hugo → Omar → Gita → Asha → Sana → Nico; Hugo → Omar → Gita → Nico → Sana → Asha; Omar → Gita → Hugo → Nico → Sana → Asha; ….",
+     "check": {
+      "kind": "order-count",
+      "input": {
+       "n": 6,
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 4,
+         "b": 3
+        },
+        {
+         "t": "adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "before",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "not-adjacent",
+         "a": 5,
+         "b": 3
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 4
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 1
+        }
+       ]
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "In every one of them, Sana is fifth tallest.",
+     "check": {
+      "kind": "order-who-at",
+      "input": {
+       "entities": [
+        "Nico",
+        "Gita",
+        "Omar",
+        "Hugo",
+        "Sana",
+        "Asha"
+       ],
+       "constraints": [
+        {
+         "t": "not-adjacent",
+         "a": 4,
+         "b": 3
+        },
+        {
+         "t": "adjacent",
+         "a": 2,
+         "b": 1
+        },
+        {
+         "t": "before",
+         "a": 3,
+         "b": 0
+        },
+        {
+         "t": "not-adjacent",
+         "a": 5,
+         "b": 3
+        },
+        {
+         "t": "adjacent",
+         "a": 4,
+         "b": 0
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 4
+        },
+        {
+         "t": "not-at",
+         "a": 0,
+         "pos": 1
+        }
+       ],
+       "pos": 4
+      },
+      "expected": "Sana"
+     }
+    }
+   ],
+   "solvingMethod": "Place the fixed clues first, then test the remaining positions one by one.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:ordering:6:who-at:adjacent+before+not-adjacent+not-at",
+   "data": {
+    "kind": "order",
+    "theme": "height",
+    "entities": [
+     "Nico",
+     "Gita",
+     "Omar",
+     "Hugo",
+     "Sana",
+     "Asha"
+    ],
+    "constraints": [
+     {
+      "t": "not-adjacent",
+      "a": 4,
+      "b": 3
+     },
+     {
+      "t": "adjacent",
+      "a": 2,
+      "b": 1
+     },
+     {
+      "t": "before",
+      "a": 3,
+      "b": 0
+     },
+     {
+      "t": "not-adjacent",
+      "a": 5,
+      "b": 3
+     },
+     {
+      "t": "adjacent",
+      "a": 4,
+      "b": 0
+     },
+     {
+      "t": "not-at",
+      "a": 0,
+      "pos": 4
+     },
+     {
+      "t": "not-at",
+      "a": 0,
+      "pos": 1
+     }
+    ],
+    "query": {
+     "type": "who-at",
+     "pos": 4
+    }
+   },
+   "options": [
+    "Asha",
+    "Hugo",
+    "Omar",
+    "Sana",
+    "Gita",
+    "Nico"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "logical-propositional-L1-0",
+   "category": "logical",
+   "subtype": "propositional",
+   "difficulty": 1,
+   "question": "Suppose all of these are true. If the train is late, then the gate is closed. The train is late. Which statement must also be true?",
+   "correctAnswer": "The gate is closed.",
+   "explanation": [
+    {
+     "text": "\"The gate is closed and the train is not late.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "atom",
+         "i": 0
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 1
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The train is not late.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "atom",
+         "i": 0
+        }
+       ],
+       "formula": {
+        "t": "not",
+        "f": {
+         "t": "atom",
+         "i": 0
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The train is late and the gate is not closed.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "atom",
+         "i": 0
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 0
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The gate is closed.\" is true whenever all the given statements are true. If the condition holds, the result holds.",
+     "check": {
+      "kind": "prop-only-entailed",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "atom",
+         "i": 0
+        }
+       ],
+       "options": {
+        "The gate is closed.": {
+         "t": "atom",
+         "i": 1
+        },
+        "The gate is closed and the train is not late.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 0
+          }
+         }
+        },
+        "The train is not late.": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "The train is late and the gate is not closed.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         }
+        }
+       }
+      },
+      "expected": "The gate is closed."
+     }
+    }
+   ],
+   "solvingMethod": "If the condition holds, the result holds.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "logical:propositional:imp(a,b);a",
+   "data": {
+    "kind": "prop",
+    "atoms": [
+     {
+      "pos": "the train is late",
+      "neg": "the train is not late"
+     },
+     {
+      "pos": "the gate is closed",
+      "neg": "the gate is not closed"
+     }
+    ],
+    "premises": [
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "atom",
+       "i": 1
+      }
+     },
+     {
+      "t": "atom",
+      "i": 0
+     }
+    ],
+    "options": {
+     "The gate is closed.": {
+      "t": "atom",
+      "i": 1
+     },
+     "The gate is closed and the train is not late.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 1
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 0
+       }
+      }
+     },
+     "The train is not late.": {
+      "t": "not",
+      "f": {
+       "t": "atom",
+       "i": 0
+      }
+     },
+     "The train is late and the gate is not closed.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      }
+     }
+    }
+   },
+   "options": [
+    "The train is late and the gate is not closed.",
+    "The train is not late.",
+    "The gate is closed and the train is not late.",
+    "The gate is closed."
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "logical-propositional-L2-0",
+   "category": "logical",
+   "subtype": "propositional",
+   "difficulty": 2,
+   "question": "Suppose all of these are true. If the door is locked, then the kettle is hot. The kettle is not hot. Which statement must also be true?",
+   "correctAnswer": "The door is not locked.",
+   "explanation": [
+    {
+     "text": "\"The kettle is hot and the kettle is not hot.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 1
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the door is not locked, then the kettle is hot.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       ],
+       "formula": {
+        "t": "imp",
+        "a": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "b": {
+         "t": "atom",
+         "i": 1
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the kettle is not hot, then the door is locked.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       ],
+       "formula": {
+        "t": "imp",
+        "a": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        "b": {
+         "t": "atom",
+         "i": 0
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The door is not locked.\" is true whenever all the given statements are true. If the result is false, the condition must be false.",
+     "check": {
+      "kind": "prop-only-entailed",
+      "input": {
+       "atoms": 2,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       ],
+       "options": {
+        "The door is not locked.": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "The kettle is hot and the kettle is not hot.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         }
+        },
+        "If the door is not locked, then the kettle is hot.": {
+         "t": "imp",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 0
+          }
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        "If the kettle is not hot, then the door is locked.": {
+         "t": "imp",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         },
+         "b": {
+          "t": "atom",
+          "i": 0
+         }
+        }
+       }
+      },
+      "expected": "The door is not locked."
+     }
+    }
+   ],
+   "solvingMethod": "If the result is false, the condition must be false.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "logical:propositional:imp(a,b);~b",
+   "data": {
+    "kind": "prop",
+    "atoms": [
+     {
+      "pos": "the door is locked",
+      "neg": "the door is not locked"
+     },
+     {
+      "pos": "the kettle is hot",
+      "neg": "the kettle is not hot"
+     }
+    ],
+    "premises": [
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "atom",
+       "i": 1
+      }
+     },
+     {
+      "t": "not",
+      "f": {
+       "t": "atom",
+       "i": 1
+      }
+     }
+    ],
+    "options": {
+     "The door is not locked.": {
+      "t": "not",
+      "f": {
+       "t": "atom",
+       "i": 0
+      }
+     },
+     "The kettle is hot and the kettle is not hot.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 1
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      }
+     },
+     "If the door is not locked, then the kettle is hot.": {
+      "t": "imp",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 0
+       }
+      },
+      "b": {
+       "t": "atom",
+       "i": 1
+      }
+     },
+     "If the kettle is not hot, then the door is locked.": {
+      "t": "imp",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      },
+      "b": {
+       "t": "atom",
+       "i": 0
+      }
+     }
+    }
+   },
+   "options": [
+    "The door is not locked.",
+    "The kettle is hot and the kettle is not hot.",
+    "If the door is not locked, then the kettle is hot.",
+    "If the kettle is not hot, then the door is locked."
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "logical-propositional-L3-0",
+   "category": "logical",
+   "subtype": "propositional",
+   "difficulty": 3,
+   "question": "Suppose all of these are true. If the train is late, then the lights are on. If the lights are on, then the gate is closed. Which statement must also be true?",
+   "correctAnswer": "If the train is late, then the gate is closed.",
+   "explanation": [
+    {
+     "text": "\"The train is not late and the gate is not closed.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the lights are not on, then the lights are on.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "formula": {
+        "t": "imp",
+        "a": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        "b": {
+         "t": "atom",
+         "i": 1
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the lights are not on, then the gate is closed.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "formula": {
+        "t": "imp",
+        "a": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        "b": {
+         "t": "atom",
+         "i": 2
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the train is late, then the gate is closed.\" is true whenever all the given statements are true. Two linked conditionals give a direct one.",
+     "check": {
+      "kind": "prop-only-entailed",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "options": {
+        "If the train is late, then the gate is closed.": {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        "The train is not late and the gate is not closed.": {
+         "t": "and",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 0
+          }
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 2
+          }
+         }
+        },
+        "If the lights are not on, then the lights are on.": {
+         "t": "imp",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        "If the lights are not on, then the gate is closed.": {
+         "t": "imp",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       }
+      },
+      "expected": "If the train is late, then the gate is closed."
+     }
+    }
+   ],
+   "solvingMethod": "Two linked conditionals give a direct one.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:propositional:imp(a,b);imp(b,c)",
+   "data": {
+    "kind": "prop",
+    "atoms": [
+     {
+      "pos": "the train is late",
+      "neg": "the train is not late"
+     },
+     {
+      "pos": "the lights are on",
+      "neg": "the lights are not on"
+     },
+     {
+      "pos": "the gate is closed",
+      "neg": "the gate is not closed"
+     }
+    ],
+    "premises": [
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "atom",
+       "i": 1
+      }
+     },
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 1
+      },
+      "b": {
+       "t": "atom",
+       "i": 2
+      }
+     }
+    ],
+    "options": {
+     "If the train is late, then the gate is closed.": {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "atom",
+       "i": 2
+      }
+     },
+     "The train is not late and the gate is not closed.": {
+      "t": "and",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 0
+       }
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 2
+       }
+      }
+     },
+     "If the lights are not on, then the lights are on.": {
+      "t": "imp",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      },
+      "b": {
+       "t": "atom",
+       "i": 1
+      }
+     },
+     "If the lights are not on, then the gate is closed.": {
+      "t": "imp",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      },
+      "b": {
+       "t": "atom",
+       "i": 2
+      }
+     }
+    }
+   },
+   "options": [
+    "If the lights are not on, then the gate is closed.",
+    "The train is not late and the gate is not closed.",
+    "If the lights are not on, then the lights are on.",
+    "If the train is late, then the gate is closed."
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "logical-propositional-L4-0",
+   "category": "logical",
+   "subtype": "propositional",
+   "difficulty": 4,
+   "question": "Suppose all of these are true. If the door is locked, then the alarm rings. If the alarm rings, then the fan is running. The fan is not running. Which statement must also be true?",
+   "correctAnswer": "The door is not locked.",
+   "explanation": [
+    {
+     "text": "\"The fan is running and the alarm does not ring.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 2
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the alarm does not ring, then the door is locked.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "formula": {
+        "t": "imp",
+        "a": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        "b": {
+         "t": "atom",
+         "i": 0
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The fan is running and the fan is not running.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 2
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The door is not locked.\" is true whenever all the given statements are true. Work backwards along the chain from the false result.",
+     "check": {
+      "kind": "prop-only-entailed",
+      "input": {
+       "atoms": 3,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 1
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 2
+         }
+        }
+       ],
+       "options": {
+        "The door is not locked.": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "The fan is running and the alarm does not ring.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 2
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         }
+        },
+        "If the alarm does not ring, then the door is locked.": {
+         "t": "imp",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 1
+          }
+         },
+         "b": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "The fan is running and the fan is not running.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 2
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 2
+          }
+         }
+        }
+       }
+      },
+      "expected": "The door is not locked."
+     }
+    }
+   ],
+   "solvingMethod": "Work backwards along the chain from the false result.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:propositional:imp(a,b);imp(b,c);~c",
+   "data": {
+    "kind": "prop",
+    "atoms": [
+     {
+      "pos": "the door is locked",
+      "neg": "the door is not locked"
+     },
+     {
+      "pos": "the alarm rings",
+      "neg": "the alarm does not ring"
+     },
+     {
+      "pos": "the fan is running",
+      "neg": "the fan is not running"
+     }
+    ],
+    "premises": [
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "atom",
+       "i": 1
+      }
+     },
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 1
+      },
+      "b": {
+       "t": "atom",
+       "i": 2
+      }
+     },
+     {
+      "t": "not",
+      "f": {
+       "t": "atom",
+       "i": 2
+      }
+     }
+    ],
+    "options": {
+     "The door is not locked.": {
+      "t": "not",
+      "f": {
+       "t": "atom",
+       "i": 0
+      }
+     },
+     "The fan is running and the alarm does not ring.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 2
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      }
+     },
+     "If the alarm does not ring, then the door is locked.": {
+      "t": "imp",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 1
+       }
+      },
+      "b": {
+       "t": "atom",
+       "i": 0
+      }
+     },
+     "The fan is running and the fan is not running.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 2
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 2
+       }
+      }
+     }
+    }
+   },
+   "options": [
+    "The fan is running and the alarm does not ring.",
+    "If the alarm does not ring, then the door is locked.",
+    "The door is not locked.",
+    "The fan is running and the fan is not running."
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "logical-propositional-L5-0",
+   "category": "logical",
+   "subtype": "propositional",
+   "difficulty": 5,
+   "question": "Suppose all of these are true. If the shop is open, then the train is late. If the fan is running, then the lights are on. The train is not late or the lights are not on (or both). The fan is running. Which statement must also be true?",
+   "correctAnswer": "The shop is not open.",
+   "explanation": [
+    {
+     "text": "\"The fan is running and the lights are not on.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 4,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 3
+         }
+        },
+        {
+         "t": "or",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 2
+          }
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 3
+          }
+         }
+        },
+        {
+         "t": "atom",
+         "i": 1
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 1
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 3
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The train is late and the lights are not on.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 4,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 3
+         }
+        },
+        {
+         "t": "or",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 2
+          }
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 3
+          }
+         }
+        },
+        {
+         "t": "atom",
+         "i": 1
+        }
+       ],
+       "formula": {
+        "t": "and",
+        "a": {
+         "t": "atom",
+         "i": 2
+        },
+        "b": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 3
+         }
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"If the lights are on, then the shop is open.\" can be false while every given statement is true, so it does not follow.",
+     "check": {
+      "kind": "prop-entails",
+      "input": {
+       "atoms": 4,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 3
+         }
+        },
+        {
+         "t": "or",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 2
+          }
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 3
+          }
+         }
+        },
+        {
+         "t": "atom",
+         "i": 1
+        }
+       ],
+       "formula": {
+        "t": "imp",
+        "a": {
+         "t": "atom",
+         "i": 3
+        },
+        "b": {
+         "t": "atom",
+         "i": 0
+        }
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"The shop is not open.\" is true whenever all the given statements are true. Find which consequence must fail, then work backwards.",
+     "check": {
+      "kind": "prop-only-entailed",
+      "input": {
+       "atoms": 4,
+       "premises": [
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 0
+         },
+         "b": {
+          "t": "atom",
+          "i": 2
+         }
+        },
+        {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "atom",
+          "i": 3
+         }
+        },
+        {
+         "t": "or",
+         "a": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 2
+          }
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 3
+          }
+         }
+        },
+        {
+         "t": "atom",
+         "i": 1
+        }
+       ],
+       "options": {
+        "The shop is not open.": {
+         "t": "not",
+         "f": {
+          "t": "atom",
+          "i": 0
+         }
+        },
+        "The fan is running and the lights are not on.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 1
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 3
+          }
+         }
+        },
+        "The train is late and the lights are not on.": {
+         "t": "and",
+         "a": {
+          "t": "atom",
+          "i": 2
+         },
+         "b": {
+          "t": "not",
+          "f": {
+           "t": "atom",
+           "i": 3
+          }
+         }
+        },
+        "If the lights are on, then the shop is open.": {
+         "t": "imp",
+         "a": {
+          "t": "atom",
+          "i": 3
+         },
+         "b": {
+          "t": "atom",
+          "i": 0
+         }
+        }
+       }
+      },
+      "expected": "The shop is not open."
+     }
+    }
+   ],
+   "solvingMethod": "Find which consequence must fail, then work backwards.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:propositional:imp(a,b);imp(c,d);or(~b,~d);c",
+   "data": {
+    "kind": "prop",
+    "atoms": [
+     {
+      "pos": "the shop is open",
+      "neg": "the shop is not open"
+     },
+     {
+      "pos": "the fan is running",
+      "neg": "the fan is not running"
+     },
+     {
+      "pos": "the train is late",
+      "neg": "the train is not late"
+     },
+     {
+      "pos": "the lights are on",
+      "neg": "the lights are not on"
+     }
+    ],
+    "premises": [
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 0
+      },
+      "b": {
+       "t": "atom",
+       "i": 2
+      }
+     },
+     {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 1
+      },
+      "b": {
+       "t": "atom",
+       "i": 3
+      }
+     },
+     {
+      "t": "or",
+      "a": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 2
+       }
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 3
+       }
+      }
+     },
+     {
+      "t": "atom",
+      "i": 1
+     }
+    ],
+    "options": {
+     "The shop is not open.": {
+      "t": "not",
+      "f": {
+       "t": "atom",
+       "i": 0
+      }
+     },
+     "The fan is running and the lights are not on.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 1
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 3
+       }
+      }
+     },
+     "The train is late and the lights are not on.": {
+      "t": "and",
+      "a": {
+       "t": "atom",
+       "i": 2
+      },
+      "b": {
+       "t": "not",
+       "f": {
+        "t": "atom",
+        "i": 3
+       }
+      }
+     },
+     "If the lights are on, then the shop is open.": {
+      "t": "imp",
+      "a": {
+       "t": "atom",
+       "i": 3
+      },
+      "b": {
+       "t": "atom",
+       "i": 0
+      }
+     }
+    }
+   },
+   "options": [
+    "If the lights are on, then the shop is open.",
+    "The shop is not open.",
+    "The train is late and the lights are not on.",
+    "The fan is running and the lights are not on."
+   ],
+   "timeLimit": 135
+  },
+  {
+   "id": "logical-syllogism-L1-0",
+   "category": "logical",
+   "subtype": "syllogism",
+   "difficulty": 1,
+   "question": "Assume the statements are true and that every group named has at least one member. All tovs are pobs. All tovs are daxes. Which conclusion must follow?",
+   "correctAnswer": "Some daxes are pobs.",
+   "explanation": [
+    {
+     "text": "\"All pobs are daxes.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "all",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "all",
+        "s": 0,
+        "p": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some pobs are not daxes.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "all",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "some-not",
+        "s": 0,
+        "p": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"No pobs are daxes.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "all",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "no",
+        "s": 0,
+        "p": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some daxes are pobs.\" is true in every situation that fits the statements.",
+     "check": {
+      "kind": "syllogism-only-valid",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "all",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "options": {
+        "Some daxes are pobs.": {
+         "q": "some",
+         "s": 2,
+         "p": 0
+        },
+        "All pobs are daxes.": {
+         "q": "all",
+         "s": 0,
+         "p": 2
+        },
+        "Some pobs are not daxes.": {
+         "q": "some-not",
+         "s": 0,
+         "p": 2
+        },
+        "No pobs are daxes.": {
+         "q": "no",
+         "s": 0,
+         "p": 2
+        }
+       }
+      },
+      "expected": "Some daxes are pobs."
+     }
+    }
+   ],
+   "solvingMethod": "Draw the groups as overlapping circles and look for a situation where the conclusion fails.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "logical:syllogism:all(0,1);all(0,2)",
+   "data": {
+    "kind": "syllogism",
+    "terms": [
+     "pobs",
+     "tovs",
+     "daxes"
+    ],
+    "premises": [
+     {
+      "q": "all",
+      "s": 1,
+      "p": 0
+     },
+     {
+      "q": "all",
+      "s": 1,
+      "p": 2
+     }
+    ],
+    "options": {
+     "Some daxes are pobs.": {
+      "q": "some",
+      "s": 2,
+      "p": 0
+     },
+     "All pobs are daxes.": {
+      "q": "all",
+      "s": 0,
+      "p": 2
+     },
+     "Some pobs are not daxes.": {
+      "q": "some-not",
+      "s": 0,
+      "p": 2
+     },
+     "No pobs are daxes.": {
+      "q": "no",
+      "s": 0,
+      "p": 2
+     }
+    }
+   },
+   "options": [
+    "Some pobs are not daxes.",
+    "No pobs are daxes.",
+    "All pobs are daxes.",
+    "Some daxes are pobs."
+   ],
+   "timeLimit": 60
+  },
+  {
+   "id": "logical-syllogism-L2-0",
+   "category": "logical",
+   "subtype": "syllogism",
+   "difficulty": 2,
+   "question": "Assume the statements are true and that every group named has at least one member. All vosks are wugs. No vosks are mibs. Which conclusion must follow?",
+   "correctAnswer": "Some wugs are not mibs.",
+   "explanation": [
+    {
+     "text": "\"Some wugs are mibs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "some",
+        "s": 0,
+        "p": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"All mibs are wugs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "all",
+        "s": 2,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"No mibs are wugs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "no",
+        "s": 2,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some wugs are not mibs.\" is true in every situation that fits the statements.",
+     "check": {
+      "kind": "syllogism-only-valid",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "all",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "options": {
+        "Some wugs are not mibs.": {
+         "q": "some-not",
+         "s": 0,
+         "p": 2
+        },
+        "Some wugs are mibs.": {
+         "q": "some",
+         "s": 0,
+         "p": 2
+        },
+        "All mibs are wugs.": {
+         "q": "all",
+         "s": 2,
+         "p": 0
+        },
+        "No mibs are wugs.": {
+         "q": "no",
+         "s": 2,
+         "p": 0
+        }
+       }
+      },
+      "expected": "Some wugs are not mibs."
+     }
+    }
+   ],
+   "solvingMethod": "Draw the groups as overlapping circles and look for a situation where the conclusion fails.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "logical:syllogism:all(0,1);no(0,2)",
+   "data": {
+    "kind": "syllogism",
+    "terms": [
+     "wugs",
+     "vosks",
+     "mibs"
+    ],
+    "premises": [
+     {
+      "q": "all",
+      "s": 1,
+      "p": 0
+     },
+     {
+      "q": "no",
+      "s": 1,
+      "p": 2
+     }
+    ],
+    "options": {
+     "Some wugs are not mibs.": {
+      "q": "some-not",
+      "s": 0,
+      "p": 2
+     },
+     "Some wugs are mibs.": {
+      "q": "some",
+      "s": 0,
+      "p": 2
+     },
+     "All mibs are wugs.": {
+      "q": "all",
+      "s": 2,
+      "p": 0
+     },
+     "No mibs are wugs.": {
+      "q": "no",
+      "s": 2,
+      "p": 0
+     }
+    }
+   },
+   "options": [
+    "Some wugs are mibs.",
+    "No mibs are wugs.",
+    "All mibs are wugs.",
+    "Some wugs are not mibs."
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "logical-syllogism-L3-0",
+   "category": "logical",
+   "subtype": "syllogism",
+   "difficulty": 3,
+   "question": "Assume the statements are true and that every group named has at least one member. Some drets are mibs. No drets are glims. Which conclusion must follow?",
+   "correctAnswer": "Some mibs are not glims.",
+   "explanation": [
+    {
+     "text": "\"Some glims are not mibs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "some-not",
+        "s": 2,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"All mibs are glims.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "all",
+        "s": 0,
+        "p": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"No glims are mibs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "no",
+        "s": 2,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some mibs are not glims.\" is true in every situation that fits the statements.",
+     "check": {
+      "kind": "syllogism-only-valid",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 1,
+         "p": 0
+        },
+        {
+         "q": "no",
+         "s": 1,
+         "p": 2
+        }
+       ],
+       "options": {
+        "Some mibs are not glims.": {
+         "q": "some-not",
+         "s": 0,
+         "p": 2
+        },
+        "Some glims are not mibs.": {
+         "q": "some-not",
+         "s": 2,
+         "p": 0
+        },
+        "All mibs are glims.": {
+         "q": "all",
+         "s": 0,
+         "p": 2
+        },
+        "No glims are mibs.": {
+         "q": "no",
+         "s": 2,
+         "p": 0
+        }
+       }
+      },
+      "expected": "Some mibs are not glims."
+     }
+    }
+   ],
+   "solvingMethod": "Draw the groups as overlapping circles and look for a situation where the conclusion fails.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "logical:syllogism:some(0,1);no(0,2)",
+   "data": {
+    "kind": "syllogism",
+    "terms": [
+     "mibs",
+     "drets",
+     "glims"
+    ],
+    "premises": [
+     {
+      "q": "some",
+      "s": 1,
+      "p": 0
+     },
+     {
+      "q": "no",
+      "s": 1,
+      "p": 2
+     }
+    ],
+    "options": {
+     "Some mibs are not glims.": {
+      "q": "some-not",
+      "s": 0,
+      "p": 2
+     },
+     "Some glims are not mibs.": {
+      "q": "some-not",
+      "s": 2,
+      "p": 0
+     },
+     "All mibs are glims.": {
+      "q": "all",
+      "s": 0,
+      "p": 2
+     },
+     "No glims are mibs.": {
+      "q": "no",
+      "s": 2,
+      "p": 0
+     }
+    }
+   },
+   "options": [
+    "Some glims are not mibs.",
+    "Some mibs are not glims.",
+    "All mibs are glims.",
+    "No glims are mibs."
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "logical-syllogism-L4-0",
+   "category": "logical",
+   "subtype": "syllogism",
+   "difficulty": 4,
+   "question": "Assume the statements are true and that every group named has at least one member. Some pobs are drets. No zibs are drets. Which conclusion must follow?",
+   "correctAnswer": "Some pobs are not zibs.",
+   "explanation": [
+    {
+     "text": "\"No zibs are pobs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        }
+       ],
+       "conclusion": {
+        "q": "no",
+        "s": 2,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some zibs are not pobs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        }
+       ],
+       "conclusion": {
+        "q": "some-not",
+        "s": 2,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"No pobs are zibs.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        }
+       ],
+       "conclusion": {
+        "q": "no",
+        "s": 0,
+        "p": 2
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some pobs are not zibs.\" is true in every situation that fits the statements.",
+     "check": {
+      "kind": "syllogism-only-valid",
+      "input": {
+       "k": 3,
+       "premises": [
+        {
+         "q": "some",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        }
+       ],
+       "options": {
+        "Some pobs are not zibs.": {
+         "q": "some-not",
+         "s": 0,
+         "p": 2
+        },
+        "No zibs are pobs.": {
+         "q": "no",
+         "s": 2,
+         "p": 0
+        },
+        "Some zibs are not pobs.": {
+         "q": "some-not",
+         "s": 2,
+         "p": 0
+        },
+        "No pobs are zibs.": {
+         "q": "no",
+         "s": 0,
+         "p": 2
+        }
+       }
+      },
+      "expected": "Some pobs are not zibs."
+     }
+    }
+   ],
+   "solvingMethod": "Draw the groups as overlapping circles and look for a situation where the conclusion fails.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "logical:syllogism:some(0,1);no(2,1)",
+   "data": {
+    "kind": "syllogism",
+    "terms": [
+     "pobs",
+     "drets",
+     "zibs"
+    ],
+    "premises": [
+     {
+      "q": "some",
+      "s": 0,
+      "p": 1
+     },
+     {
+      "q": "no",
+      "s": 2,
+      "p": 1
+     }
+    ],
+    "options": {
+     "Some pobs are not zibs.": {
+      "q": "some-not",
+      "s": 0,
+      "p": 2
+     },
+     "No zibs are pobs.": {
+      "q": "no",
+      "s": 2,
+      "p": 0
+     },
+     "Some zibs are not pobs.": {
+      "q": "some-not",
+      "s": 2,
+      "p": 0
+     },
+     "No pobs are zibs.": {
+      "q": "no",
+      "s": 0,
+      "p": 2
+     }
+    }
+   },
+   "options": [
+    "Some pobs are not zibs.",
+    "No zibs are pobs.",
+    "No pobs are zibs.",
+    "Some zibs are not pobs."
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "logical-syllogism-L5-0",
+   "category": "logical",
+   "subtype": "syllogism",
+   "difficulty": 5,
+   "question": "Assume the statements are true and that every group named has at least one member. All blickets are snarps. No vosks are snarps. All daxes are vosks. Which conclusion must follow?",
+   "correctAnswer": "Some blickets are not daxes.",
+   "explanation": [
+    {
+     "text": "\"All blickets are daxes.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 4,
+       "premises": [
+        {
+         "q": "all",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        },
+        {
+         "q": "all",
+         "s": 3,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "all",
+        "s": 0,
+        "p": 3
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"All daxes are blickets.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 4,
+       "premises": [
+        {
+         "q": "all",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        },
+        {
+         "q": "all",
+         "s": 3,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "all",
+        "s": 3,
+        "p": 0
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some blickets are daxes.\" does not have to be true: some situation fits every statement but not this one.",
+     "check": {
+      "kind": "syllogism-follows",
+      "input": {
+       "k": 4,
+       "premises": [
+        {
+         "q": "all",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        },
+        {
+         "q": "all",
+         "s": 3,
+         "p": 2
+        }
+       ],
+       "conclusion": {
+        "q": "some",
+        "s": 0,
+        "p": 3
+       }
+      },
+      "expected": false
+     }
+    },
+    {
+     "text": "\"Some blickets are not daxes.\" is true in every situation that fits the statements.",
+     "check": {
+      "kind": "syllogism-only-valid",
+      "input": {
+       "k": 4,
+       "premises": [
+        {
+         "q": "all",
+         "s": 0,
+         "p": 1
+        },
+        {
+         "q": "no",
+         "s": 2,
+         "p": 1
+        },
+        {
+         "q": "all",
+         "s": 3,
+         "p": 2
+        }
+       ],
+       "options": {
+        "Some blickets are not daxes.": {
+         "q": "some-not",
+         "s": 0,
+         "p": 3
+        },
+        "All blickets are daxes.": {
+         "q": "all",
+         "s": 0,
+         "p": 3
+        },
+        "All daxes are blickets.": {
+         "q": "all",
+         "s": 3,
+         "p": 0
+        },
+        "Some blickets are daxes.": {
+         "q": "some",
+         "s": 0,
+         "p": 3
+        }
+       }
+      },
+      "expected": "Some blickets are not daxes."
+     }
+    }
+   ],
+   "solvingMethod": "Draw the groups as overlapping circles and look for a situation where the conclusion fails.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "logical:syllogism:all(0,1);no(2,1);all(3,2)",
+   "data": {
+    "kind": "syllogism",
+    "terms": [
+     "blickets",
+     "snarps",
+     "vosks",
+     "daxes"
+    ],
+    "premises": [
+     {
+      "q": "all",
+      "s": 0,
+      "p": 1
+     },
+     {
+      "q": "no",
+      "s": 2,
+      "p": 1
+     },
+     {
+      "q": "all",
+      "s": 3,
+      "p": 2
+     }
+    ],
+    "options": {
+     "Some blickets are not daxes.": {
+      "q": "some-not",
+      "s": 0,
+      "p": 3
+     },
+     "All blickets are daxes.": {
+      "q": "all",
+      "s": 0,
+      "p": 3
+     },
+     "All daxes are blickets.": {
+      "q": "all",
+      "s": 3,
+      "p": 0
+     },
+     "Some blickets are daxes.": {
+      "q": "some",
+      "s": 0,
+      "p": 3
+     }
+    }
+   },
+   "options": [
+    "All blickets are daxes.",
+    "All daxes are blickets.",
+    "Some blickets are not daxes.",
+    "Some blickets are daxes."
+   ],
+   "timeLimit": 135
+  }
+ ]
+}

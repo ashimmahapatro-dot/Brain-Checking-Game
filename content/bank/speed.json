@@ -1,0 +1,3941 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "speed",
+ "puzzles": [
+  {
+   "id": "speed-add-L1-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 1,
+   "question": "28 + 40 = ?",
+   "correctAnswer": "68",
+   "explanation": [
+    {
+     "text": "The answer is 68.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "add",
+        "n": {
+         "a": 28,
+         "b": 40
+        }
+       },
+       "options": [
+        "66",
+        "78",
+        "68",
+        "70"
+       ]
+      },
+      "expected": "68"
+     }
+    }
+   ],
+   "solvingMethod": "Add tens first, then units.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:add",
+   "data": {
+    "kind": "add",
+    "n": {
+     "a": 28,
+     "b": 40
+    }
+   },
+   "options": [
+    "66",
+    "78",
+    "68",
+    "70"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-add-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "23 + 54 = ?",
+   "correctAnswer": "77",
+   "explanation": [
+    {
+     "text": "The answer is 77.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "add",
+        "n": {
+         "a": 23,
+         "b": 54
+        }
+       },
+       "options": [
+        "77",
+        "87",
+        "78",
+        "75"
+       ]
+      },
+      "expected": "77"
+     }
+    }
+   ],
+   "solvingMethod": "Add tens first, then units.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:add",
+   "data": {
+    "kind": "add",
+    "n": {
+     "a": 23,
+     "b": 54
+    }
+   },
+   "options": [
+    "77",
+    "87",
+    "78",
+    "75"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-add-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "61 + 208 = ?",
+   "correctAnswer": "269",
+   "explanation": [
+    {
+     "text": "The answer is 269.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "add",
+        "n": {
+         "a": 61,
+         "b": 208
+        }
+       },
+       "options": [
+        "279",
+        "270",
+        "269",
+        "267"
+       ]
+      },
+      "expected": "269"
+     }
+    }
+   ],
+   "solvingMethod": "Add tens first, then units.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:add",
+   "data": {
+    "kind": "add",
+    "n": {
+     "a": 61,
+     "b": 208
+    }
+   },
+   "options": [
+    "279",
+    "270",
+    "269",
+    "267"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-clock-add-L2-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 2,
+   "question": "It is 17:23. What time will it be in 32 minutes?",
+   "correctAnswer": "17:55",
+   "explanation": [
+    {
+     "text": "The answer is 17:55.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "clock-add",
+        "n": {
+         "start": 1043,
+         "add": 32
+        }
+       },
+       "options": [
+        "18:55",
+        "18:35",
+        "17:55",
+        "17:45"
+       ]
+      },
+      "expected": "17:55"
+     }
+    }
+   ],
+   "solvingMethod": "Add whole hours first, then the leftover minutes.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:clock-add",
+   "data": {
+    "kind": "clock-add",
+    "n": {
+     "start": 1043,
+     "add": 32
+    }
+   },
+   "options": [
+    "18:55",
+    "18:35",
+    "17:55",
+    "17:45"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-clock-add-L3-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 3,
+   "question": "It is 19:57. What time will it be in 81 minutes?",
+   "correctAnswer": "21:18",
+   "explanation": [
+    {
+     "text": "The answer is 21:18.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "clock-add",
+        "n": {
+         "start": 1197,
+         "add": 81
+        }
+       },
+       "options": [
+        "22:18",
+        "21:08",
+        "21:18",
+        "20:18"
+       ]
+      },
+      "expected": "21:18"
+     }
+    }
+   ],
+   "solvingMethod": "Add whole hours first, then the leftover minutes.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:clock-add",
+   "data": {
+    "kind": "clock-add",
+    "n": {
+     "start": 1197,
+     "add": 81
+    }
+   },
+   "options": [
+    "22:18",
+    "21:08",
+    "21:18",
+    "20:18"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-clock-add-L4-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 4,
+   "question": "It is 08:03. What time will it be in 38 minutes?",
+   "correctAnswer": "08:41",
+   "explanation": [
+    {
+     "text": "The answer is 08:41.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "clock-add",
+        "n": {
+         "start": 483,
+         "add": 38
+        }
+       },
+       "options": [
+        "08:41",
+        "09:41",
+        "08:31",
+        "09:21"
+       ]
+      },
+      "expected": "08:41"
+     }
+    }
+   ],
+   "solvingMethod": "Add whole hours first, then the leftover minutes.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:clock-add",
+   "data": {
+    "kind": "clock-add",
+    "n": {
+     "start": 483,
+     "add": 38
+    }
+   },
+   "options": [
+    "08:41",
+    "09:41",
+    "08:31",
+    "09:21"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-clock-diff-L3-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 3,
+   "question": "How many minutes is it from 14:18 to 14:55?",
+   "correctAnswer": "37",
+   "explanation": [
+    {
+     "text": "The answer is 37.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "clock-diff",
+        "n": {
+         "a": 858,
+         "b": 895
+        }
+       },
+       "options": [
+        "37",
+        "97",
+        "27",
+        "47"
+       ]
+      },
+      "expected": "37"
+     }
+    }
+   ],
+   "solvingMethod": "Go to the next whole hour first, then count on.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:clock-diff",
+   "data": {
+    "kind": "clock-diff",
+    "n": {
+     "a": 858,
+     "b": 895
+    }
+   },
+   "options": [
+    "37",
+    "97",
+    "27",
+    "47"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-clock-diff-L4-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 4,
+   "question": "How many minutes is it from 09:49 to 10:40?",
+   "correctAnswer": "51",
+   "explanation": [
+    {
+     "text": "The answer is 51.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "clock-diff",
+        "n": {
+         "a": 589,
+         "b": 640
+        }
+       },
+       "options": [
+        "51",
+        "111",
+        "11",
+        "91"
+       ]
+      },
+      "expected": "51"
+     }
+    }
+   ],
+   "solvingMethod": "Go to the next whole hour first, then count on.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:clock-diff",
+   "data": {
+    "kind": "clock-diff",
+    "n": {
+     "a": 589,
+     "b": 640
+    }
+   },
+   "options": [
+    "51",
+    "111",
+    "11",
+    "91"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-clock-diff-L5-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 5,
+   "question": "How many minutes is it from 12:29 to 14:18?",
+   "correctAnswer": "109",
+   "explanation": [
+    {
+     "text": "The answer is 109.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "clock-diff",
+        "n": {
+         "a": 749,
+         "b": 858
+        }
+       },
+       "options": [
+        "149",
+        "109",
+        "119",
+        "169"
+       ]
+      },
+      "expected": "109"
+     }
+    }
+   ],
+   "solvingMethod": "Go to the next whole hour first, then count on.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:clock-diff",
+   "data": {
+    "kind": "clock-diff",
+    "n": {
+     "a": 749,
+     "b": 858
+    }
+   },
+   "options": [
+    "149",
+    "109",
+    "119",
+    "169"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-complement-100-L1-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 1,
+   "question": "What must be added to 23 to make 100?",
+   "correctAnswer": "77",
+   "explanation": [
+    {
+     "text": "The answer is 77.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "complement-100",
+        "n": {
+         "x": 23
+        }
+       },
+       "options": [
+        "78",
+        "67",
+        "76",
+        "77"
+       ]
+      },
+      "expected": "77"
+     }
+    }
+   ],
+   "solvingMethod": "The units must make 10 and the tens must make 9.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:complement-100",
+   "data": {
+    "kind": "complement-100",
+    "n": {
+     "x": 23
+    }
+   },
+   "options": [
+    "78",
+    "67",
+    "76",
+    "77"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-complement-100-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "What must be added to 59 to make 100?",
+   "correctAnswer": "41",
+   "explanation": [
+    {
+     "text": "The answer is 41.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "complement-100",
+        "n": {
+         "x": 59
+        }
+       },
+       "options": [
+        "41",
+        "42",
+        "31",
+        "40"
+       ]
+      },
+      "expected": "41"
+     }
+    }
+   ],
+   "solvingMethod": "The units must make 10 and the tens must make 9.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:complement-100",
+   "data": {
+    "kind": "complement-100",
+    "n": {
+     "x": 59
+    }
+   },
+   "options": [
+    "41",
+    "42",
+    "31",
+    "40"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-count-even-L1-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 1,
+   "question": "How many of these numbers are even? 35, 63, 41, 73, 40, 93",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "The answer is 1.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "count-even",
+        "n": {},
+        "list": [
+         35,
+         63,
+         41,
+         73,
+         40,
+         93
+        ]
+       },
+       "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the last digit.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:count-even",
+   "data": {
+    "kind": "count-even",
+    "n": {},
+    "list": [
+     35,
+     63,
+     41,
+     73,
+     40,
+     93
+    ]
+   },
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-count-even-L2-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 2,
+   "question": "How many of these numbers are even? 150, 35, 108, 100, 118, 30, 37",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "The answer is 5.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "count-even",
+        "n": {},
+        "list": [
+         150,
+         35,
+         108,
+         100,
+         118,
+         30,
+         37
+        ]
+       },
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the last digit.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:count-even",
+   "data": {
+    "kind": "count-even",
+    "n": {},
+    "list": [
+     150,
+     35,
+     108,
+     100,
+     118,
+     30,
+     37
+    ]
+   },
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-count-even-L3-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 3,
+   "question": "How many of these numbers are even? 98, 158, 101, 153, 38, 223, 240, 131",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "The answer is 4.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "count-even",
+        "n": {},
+        "list": [
+         98,
+         158,
+         101,
+         153,
+         38,
+         223,
+         240,
+         131
+        ]
+       },
+       "options": [
+        "4",
+        "5",
+        "6",
+        "2"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the last digit.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:count-even",
+   "data": {
+    "kind": "count-even",
+    "n": {},
+    "list": [
+     98,
+     158,
+     101,
+     153,
+     38,
+     223,
+     240,
+     131
+    ]
+   },
+   "options": [
+    "4",
+    "5",
+    "6",
+    "2"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-count-even-L4-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 4,
+   "question": "How many of these numbers are even? 330, 63, 286, 351, 306, 198, 73, 240, 179",
+   "correctAnswer": "5",
+   "explanation": [
+    {
+     "text": "The answer is 5.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "count-even",
+        "n": {},
+        "list": [
+         330,
+         63,
+         286,
+         351,
+         306,
+         198,
+         73,
+         240,
+         179
+        ]
+       },
+       "options": [
+        "5",
+        "7",
+        "4",
+        "3"
+       ]
+      },
+      "expected": "5"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the last digit.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:count-even",
+   "data": {
+    "kind": "count-even",
+    "n": {},
+    "list": [
+     330,
+     63,
+     286,
+     351,
+     306,
+     198,
+     73,
+     240,
+     179
+    ]
+   },
+   "options": [
+    "5",
+    "7",
+    "4",
+    "3"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-divide-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "36 ÷ 9 = ?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "The answer is 4.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "divide",
+        "n": {
+         "a": 36,
+         "b": 9
+        }
+       },
+       "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Ask: what times the divisor gives the number?",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:divide",
+   "data": {
+    "kind": "divide",
+    "n": {
+     "a": 36,
+     "b": 9
+    }
+   },
+   "options": [
+    "4",
+    "3",
+    "2",
+    "6"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-divide-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "28 ÷ 7 = ?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "The answer is 4.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "divide",
+        "n": {
+         "a": 28,
+         "b": 7
+        }
+       },
+       "options": [
+        "2",
+        "4",
+        "6",
+        "11"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Ask: what times the divisor gives the number?",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:divide",
+   "data": {
+    "kind": "divide",
+    "n": {
+     "a": 28,
+     "b": 7
+    }
+   },
+   "options": [
+    "2",
+    "4",
+    "6",
+    "11"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-divide-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "33 ÷ 11 = ?",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "The answer is 3.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "divide",
+        "n": {
+         "a": 33,
+         "b": 11
+        }
+       },
+       "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Ask: what times the divisor gives the number?",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:divide",
+   "data": {
+    "kind": "divide",
+    "n": {
+     "a": 33,
+     "b": 11
+    }
+   },
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-double-chain-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "Start at 14 and double it 3 times. What do you get?",
+   "correctAnswer": "112",
+   "explanation": [
+    {
+     "text": "The answer is 112.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "double-chain",
+        "n": {
+         "x": 14,
+         "k": 3
+        }
+       },
+       "options": [
+        "84",
+        "22",
+        "112",
+        "224"
+       ]
+      },
+      "expected": "112"
+     }
+    }
+   ],
+   "solvingMethod": "Count the doublings on your fingers as you go.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:double-chain",
+   "data": {
+    "kind": "double-chain",
+    "n": {
+     "x": 14,
+     "k": 3
+    }
+   },
+   "options": [
+    "84",
+    "22",
+    "112",
+    "224"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-double-chain-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "Start at 10 and double it 4 times. What do you get?",
+   "correctAnswer": "160",
+   "explanation": [
+    {
+     "text": "The answer is 160.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "double-chain",
+        "n": {
+         "x": 10,
+         "k": 4
+        }
+       },
+       "options": [
+        "26",
+        "320",
+        "160",
+        "80"
+       ]
+      },
+      "expected": "160"
+     }
+    }
+   ],
+   "solvingMethod": "Count the doublings on your fingers as you go.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:double-chain",
+   "data": {
+    "kind": "double-chain",
+    "n": {
+     "x": 10,
+     "k": 4
+    }
+   },
+   "options": [
+    "26",
+    "320",
+    "160",
+    "80"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-double-chain-L5-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 5,
+   "question": "Start at 3 and double it 5 times. What do you get?",
+   "correctAnswer": "96",
+   "explanation": [
+    {
+     "text": "The answer is 96.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "double-chain",
+        "n": {
+         "x": 3,
+         "k": 5
+        }
+       },
+       "options": [
+        "192",
+        "48",
+        "96",
+        "35"
+       ]
+      },
+      "expected": "96"
+     }
+    }
+   ],
+   "solvingMethod": "Count the doublings on your fingers as you go.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:double-chain",
+   "data": {
+    "kind": "double-chain",
+    "n": {
+     "x": 3,
+     "k": 5
+    }
+   },
+   "options": [
+    "192",
+    "48",
+    "96",
+    "35"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-estimate-product-L3-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 3,
+   "question": "Which is closest to 67 × 82?",
+   "correctAnswer": "5500",
+   "explanation": [
+    {
+     "text": "The answer is 5500.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "estimate-product",
+        "n": {
+         "a": 67,
+         "b": 82,
+         "step": 500
+        }
+       },
+       "options": [
+        "5000",
+        "6500",
+        "5500",
+        "6000"
+       ]
+      },
+      "expected": "5500"
+     }
+    }
+   ],
+   "solvingMethod": "Round each number, multiply, then adjust.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:estimate-product",
+   "data": {
+    "kind": "estimate-product",
+    "n": {
+     "a": 67,
+     "b": 82,
+     "step": 500
+    }
+   },
+   "options": [
+    "5000",
+    "6500",
+    "5500",
+    "6000"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-estimate-product-L4-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 4,
+   "question": "Which is closest to 46 × 34?",
+   "correctAnswer": "1500",
+   "explanation": [
+    {
+     "text": "The answer is 1500.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "estimate-product",
+        "n": {
+         "a": 46,
+         "b": 34,
+         "step": 500
+        }
+       },
+       "options": [
+        "2000",
+        "1500",
+        "15000",
+        "2500"
+       ]
+      },
+      "expected": "1500"
+     }
+    }
+   ],
+   "solvingMethod": "Round each number, multiply, then adjust.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:estimate-product",
+   "data": {
+    "kind": "estimate-product",
+    "n": {
+     "a": 46,
+     "b": 34,
+     "step": 500
+    }
+   },
+   "options": [
+    "2000",
+    "1500",
+    "15000",
+    "2500"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-estimate-product-L5-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 5,
+   "question": "Which is closest to 83 × 61?",
+   "correctAnswer": "5000",
+   "explanation": [
+    {
+     "text": "The answer is 5000.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "estimate-product",
+        "n": {
+         "a": 83,
+         "b": 61,
+         "step": 500
+        }
+       },
+       "options": [
+        "5000",
+        "5500",
+        "50000",
+        "6000"
+       ]
+      },
+      "expected": "5000"
+     }
+    }
+   ],
+   "solvingMethod": "Round each number, multiply, then adjust.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:estimate-product",
+   "data": {
+    "kind": "estimate-product",
+    "n": {
+     "a": 83,
+     "b": 61,
+     "step": 500
+    }
+   },
+   "options": [
+    "5000",
+    "5500",
+    "50000",
+    "6000"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-fraction-compare-L3-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 3,
+   "question": "Which is larger: 1/5 or 2/11?",
+   "correctAnswer": "1/5",
+   "explanation": [
+    {
+     "text": "The answer is 1/5.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "fraction-compare",
+        "n": {
+         "a": 1,
+         "b": 5,
+         "c": 2,
+         "d": 11
+        }
+       },
+       "options": [
+        "2/11",
+        "1/5",
+        "they are equal"
+       ]
+      },
+      "expected": "1/5"
+     }
+    }
+   ],
+   "solvingMethod": "Cross-multiply: compare a × d with b × c.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:fraction-compare",
+   "data": {
+    "kind": "fraction-compare",
+    "n": {
+     "a": 1,
+     "b": 5,
+     "c": 2,
+     "d": 11
+    }
+   },
+   "options": [
+    "2/11",
+    "1/5",
+    "they are equal"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-fraction-compare-L4-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 4,
+   "question": "Which is larger: 5/11 or 5/7?",
+   "correctAnswer": "5/7",
+   "explanation": [
+    {
+     "text": "The answer is 5/7.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "fraction-compare",
+        "n": {
+         "a": 5,
+         "b": 11,
+         "c": 5,
+         "d": 7
+        }
+       },
+       "options": [
+        "5/7",
+        "they are equal",
+        "5/11"
+       ]
+      },
+      "expected": "5/7"
+     }
+    }
+   ],
+   "solvingMethod": "Cross-multiply: compare a × d with b × c.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:fraction-compare",
+   "data": {
+    "kind": "fraction-compare",
+    "n": {
+     "a": 5,
+     "b": 11,
+     "c": 5,
+     "d": 7
+    }
+   },
+   "options": [
+    "5/7",
+    "they are equal",
+    "5/11"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-fraction-compare-L5-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 5,
+   "question": "Which is larger: 3/10 or 5/10?",
+   "correctAnswer": "5/10",
+   "explanation": [
+    {
+     "text": "The answer is 5/10.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "fraction-compare",
+        "n": {
+         "a": 3,
+         "b": 10,
+         "c": 5,
+         "d": 10
+        }
+       },
+       "options": [
+        "3/10",
+        "5/10",
+        "they are equal"
+       ]
+      },
+      "expected": "5/10"
+     }
+    }
+   ],
+   "solvingMethod": "Cross-multiply: compare a × d with b × c.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:fraction-compare",
+   "data": {
+    "kind": "fraction-compare",
+    "n": {
+     "a": 3,
+     "b": 10,
+     "c": 5,
+     "d": 10
+    }
+   },
+   "options": [
+    "3/10",
+    "5/10",
+    "they are equal"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-letter-step-L2-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 2,
+   "question": "Next letter: P R T V ?",
+   "correctAnswer": "X",
+   "explanation": [
+    {
+     "text": "The answer is X.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "letter-step",
+        "n": {
+         "start": 15,
+         "k": 2
+        },
+        "list": [
+         "P",
+         "R",
+         "T",
+         "V"
+        ]
+       },
+       "options": [
+        "Y",
+        "W",
+        "Z",
+        "X"
+       ]
+      },
+      "expected": "X"
+     }
+    }
+   ],
+   "solvingMethod": "Find the gap between neighbouring letters.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:letter-step",
+   "data": {
+    "kind": "letter-step",
+    "n": {
+     "start": 15,
+     "k": 2
+    },
+    "list": [
+     "P",
+     "R",
+     "T",
+     "V"
+    ]
+   },
+   "options": [
+    "Y",
+    "W",
+    "Z",
+    "X"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-letter-step-L3-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 3,
+   "question": "Next letter: C E G I ?",
+   "correctAnswer": "K",
+   "explanation": [
+    {
+     "text": "The answer is K.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "letter-step",
+        "n": {
+         "start": 2,
+         "k": 2
+        },
+        "list": [
+         "C",
+         "E",
+         "G",
+         "I"
+        ]
+       },
+       "options": [
+        "I",
+        "L",
+        "K",
+        "M"
+       ]
+      },
+      "expected": "K"
+     }
+    }
+   ],
+   "solvingMethod": "Find the gap between neighbouring letters.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:letter-step",
+   "data": {
+    "kind": "letter-step",
+    "n": {
+     "start": 2,
+     "k": 2
+    },
+    "list": [
+     "C",
+     "E",
+     "G",
+     "I"
+    ]
+   },
+   "options": [
+    "I",
+    "L",
+    "K",
+    "M"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-letter-step-L4-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 4,
+   "question": "Next letter: D I N S ?",
+   "correctAnswer": "X",
+   "explanation": [
+    {
+     "text": "The answer is X.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "letter-step",
+        "n": {
+         "start": 3,
+         "k": 5
+        },
+        "list": [
+         "D",
+         "I",
+         "N",
+         "S"
+        ]
+       },
+       "options": [
+        "Y",
+        "W",
+        "X",
+        "Z"
+       ]
+      },
+      "expected": "X"
+     }
+    }
+   ],
+   "solvingMethod": "Find the gap between neighbouring letters.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:letter-step",
+   "data": {
+    "kind": "letter-step",
+    "n": {
+     "start": 3,
+     "k": 5
+    },
+    "list": [
+     "D",
+     "I",
+     "N",
+     "S"
+    ]
+   },
+   "options": [
+    "Y",
+    "W",
+    "X",
+    "Z"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-letter-step-L5-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 5,
+   "question": "Next letter: J N R V ?",
+   "correctAnswer": "Z",
+   "explanation": [
+    {
+     "text": "The answer is Z.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "letter-step",
+        "n": {
+         "start": 9,
+         "k": 4
+        },
+        "list": [
+         "J",
+         "N",
+         "R",
+         "V"
+        ]
+       },
+       "options": [
+        "Y",
+        "V",
+        "Z",
+        "W"
+       ]
+      },
+      "expected": "Z"
+     }
+    }
+   ],
+   "solvingMethod": "Find the gap between neighbouring letters.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:letter-step",
+   "data": {
+    "kind": "letter-step",
+    "n": {
+     "start": 9,
+     "k": 4
+    },
+    "list": [
+     "J",
+     "N",
+     "R",
+     "V"
+    ]
+   },
+   "options": [
+    "Y",
+    "V",
+    "Z",
+    "W"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-multiply-L1-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 1,
+   "question": "6 × 5 = ?",
+   "correctAnswer": "30",
+   "explanation": [
+    {
+     "text": "The answer is 30.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "multiply",
+        "n": {
+         "a": 6,
+         "b": 5
+        }
+       },
+       "options": [
+        "30",
+        "36",
+        "11",
+        "24"
+       ]
+      },
+      "expected": "30"
+     }
+    }
+   ],
+   "solvingMethod": "Split one number into tens and units and multiply each part.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:multiply",
+   "data": {
+    "kind": "multiply",
+    "n": {
+     "a": 6,
+     "b": 5
+    }
+   },
+   "options": [
+    "30",
+    "36",
+    "11",
+    "24"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-multiply-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "9 × 8 = ?",
+   "correctAnswer": "72",
+   "explanation": [
+    {
+     "text": "The answer is 72.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "multiply",
+        "n": {
+         "a": 9,
+         "b": 8
+        }
+       },
+       "options": [
+        "64",
+        "80",
+        "72",
+        "17"
+       ]
+      },
+      "expected": "72"
+     }
+    }
+   ],
+   "solvingMethod": "Split one number into tens and units and multiply each part.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:multiply",
+   "data": {
+    "kind": "multiply",
+    "n": {
+     "a": 9,
+     "b": 8
+    }
+   },
+   "options": [
+    "64",
+    "80",
+    "72",
+    "17"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-multiply-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "8 × 9 = ?",
+   "correctAnswer": "72",
+   "explanation": [
+    {
+     "text": "The answer is 72.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "multiply",
+        "n": {
+         "a": 8,
+         "b": 9
+        }
+       },
+       "options": [
+        "81",
+        "17",
+        "72",
+        "80"
+       ]
+      },
+      "expected": "72"
+     }
+    }
+   ],
+   "solvingMethod": "Split one number into tens and units and multiply each part.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:multiply",
+   "data": {
+    "kind": "multiply",
+    "n": {
+     "a": 8,
+     "b": 9
+    }
+   },
+   "options": [
+    "81",
+    "17",
+    "72",
+    "80"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-multiply-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "8 × 16 = ?",
+   "correctAnswer": "128",
+   "explanation": [
+    {
+     "text": "The answer is 128.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "multiply",
+        "n": {
+         "a": 8,
+         "b": 16
+        }
+       },
+       "options": [
+        "136",
+        "144",
+        "120",
+        "128"
+       ]
+      },
+      "expected": "128"
+     }
+    }
+   ],
+   "solvingMethod": "Split one number into tens and units and multiply each part.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:multiply",
+   "data": {
+    "kind": "multiply",
+    "n": {
+     "a": 8,
+     "b": 16
+    }
+   },
+   "options": [
+    "136",
+    "144",
+    "120",
+    "128"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-operator-L1-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 1,
+   "question": "8 ? 8 = 1. Which sign replaces the ?",
+   "correctAnswer": "÷",
+   "explanation": [
+    {
+     "text": "The answer is ÷.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "operator",
+        "n": {
+         "a": 8,
+         "b": 8,
+         "r": 1
+        }
+       },
+       "options": [
+        "−",
+        "+",
+        "×",
+        "÷"
+       ]
+      },
+      "expected": "÷"
+     }
+    }
+   ],
+   "solvingMethod": "Compare the size of the result with the two numbers first.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:operator",
+   "data": {
+    "kind": "operator",
+    "n": {
+     "a": 8,
+     "b": 8,
+     "r": 1
+    }
+   },
+   "options": [
+    "−",
+    "+",
+    "×",
+    "÷"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-operator-L2-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 2,
+   "question": "2 ? 4 = 6. Which sign replaces the ?",
+   "correctAnswer": "+",
+   "explanation": [
+    {
+     "text": "The answer is +.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "operator",
+        "n": {
+         "a": 2,
+         "b": 4,
+         "r": 6
+        }
+       },
+       "options": [
+        "÷",
+        "×",
+        "−",
+        "+"
+       ]
+      },
+      "expected": "+"
+     }
+    }
+   ],
+   "solvingMethod": "Compare the size of the result with the two numbers first.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:operator",
+   "data": {
+    "kind": "operator",
+    "n": {
+     "a": 2,
+     "b": 4,
+     "r": 6
+    }
+   },
+   "options": [
+    "÷",
+    "×",
+    "−",
+    "+"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-operator-L3-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 3,
+   "question": "17 ? 7 = 119. Which sign replaces the ?",
+   "correctAnswer": "×",
+   "explanation": [
+    {
+     "text": "The answer is ×.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "operator",
+        "n": {
+         "a": 17,
+         "b": 7,
+         "r": 119
+        }
+       },
+       "options": [
+        "÷",
+        "+",
+        "−",
+        "×"
+       ]
+      },
+      "expected": "×"
+     }
+    }
+   ],
+   "solvingMethod": "Compare the size of the result with the two numbers first.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:operator",
+   "data": {
+    "kind": "operator",
+    "n": {
+     "a": 17,
+     "b": 7,
+     "r": 119
+    }
+   },
+   "options": [
+    "÷",
+    "+",
+    "−",
+    "×"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-percent-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "20% of 320 = ?",
+   "correctAnswer": "64",
+   "explanation": [
+    {
+     "text": "The answer is 64.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "percent",
+        "n": {
+         "p": 20,
+         "x": 320
+        }
+       },
+       "options": [
+        "256",
+        "74",
+        "64",
+        "32"
+       ]
+      },
+      "expected": "64"
+     }
+    }
+   ],
+   "solvingMethod": "Find 10% first by dividing by 10, then scale.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:percent",
+   "data": {
+    "kind": "percent",
+    "n": {
+     "p": 20,
+     "x": 320
+    }
+   },
+   "options": [
+    "256",
+    "74",
+    "64",
+    "32"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-percent-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "10% of 340 = ?",
+   "correctAnswer": "34",
+   "explanation": [
+    {
+     "text": "The answer is 34.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "percent",
+        "n": {
+         "p": 10,
+         "x": 340
+        }
+       },
+       "options": [
+        "68",
+        "44",
+        "34",
+        "17"
+       ]
+      },
+      "expected": "34"
+     }
+    }
+   ],
+   "solvingMethod": "Find 10% first by dividing by 10, then scale.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:percent",
+   "data": {
+    "kind": "percent",
+    "n": {
+     "p": 10,
+     "x": 340
+    }
+   },
+   "options": [
+    "68",
+    "44",
+    "34",
+    "17"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-percent-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "15% of 280 = ?",
+   "correctAnswer": "42",
+   "explanation": [
+    {
+     "text": "The answer is 42.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "percent",
+        "n": {
+         "p": 15,
+         "x": 280
+        }
+       },
+       "options": [
+        "42",
+        "21",
+        "238",
+        "52"
+       ]
+      },
+      "expected": "42"
+     }
+    }
+   ],
+   "solvingMethod": "Find 10% first by dividing by 10, then scale.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:percent",
+   "data": {
+    "kind": "percent",
+    "n": {
+     "p": 15,
+     "x": 280
+    }
+   },
+   "options": [
+    "42",
+    "21",
+    "238",
+    "52"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-precedence-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "19 + 8 × 11 = ?",
+   "correctAnswer": "107",
+   "explanation": [
+    {
+     "text": "The answer is 107.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "precedence",
+        "n": {
+         "a": 19,
+         "b": 8,
+         "c": 11
+        }
+       },
+       "options": [
+        "109",
+        "108",
+        "297",
+        "107"
+       ]
+      },
+      "expected": "107"
+     }
+    }
+   ],
+   "solvingMethod": "Multiplication comes before addition.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:precedence",
+   "data": {
+    "kind": "precedence",
+    "n": {
+     "a": 19,
+     "b": 8,
+     "c": 11
+    }
+   },
+   "options": [
+    "109",
+    "108",
+    "297",
+    "107"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-precedence-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "17 + 4 × 11 = ?",
+   "correctAnswer": "61",
+   "explanation": [
+    {
+     "text": "The answer is 61.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "precedence",
+        "n": {
+         "a": 17,
+         "b": 4,
+         "c": 11
+        }
+       },
+       "options": [
+        "71",
+        "51",
+        "60",
+        "61"
+       ]
+      },
+      "expected": "61"
+     }
+    }
+   ],
+   "solvingMethod": "Multiplication comes before addition.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:precedence",
+   "data": {
+    "kind": "precedence",
+    "n": {
+     "a": 17,
+     "b": 4,
+     "c": 11
+    }
+   },
+   "options": [
+    "71",
+    "51",
+    "60",
+    "61"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-precedence-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "5 + 2 × 11 = ?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "The answer is 27.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "precedence",
+        "n": {
+         "a": 5,
+         "b": 2,
+         "c": 11
+        }
+       },
+       "options": [
+        "29",
+        "37",
+        "27",
+        "25"
+       ]
+      },
+      "expected": "27"
+     }
+    }
+   ],
+   "solvingMethod": "Multiplication comes before addition.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:precedence",
+   "data": {
+    "kind": "precedence",
+    "n": {
+     "a": 5,
+     "b": 2,
+     "c": 11
+    }
+   },
+   "options": [
+    "29",
+    "37",
+    "27",
+    "25"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-precedence-L5-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 5,
+   "question": "12 + 3 × 7 = ?",
+   "correctAnswer": "33",
+   "explanation": [
+    {
+     "text": "The answer is 33.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "precedence",
+        "n": {
+         "a": 12,
+         "b": 3,
+         "c": 7
+        }
+       },
+       "options": [
+        "105",
+        "43",
+        "34",
+        "33"
+       ]
+      },
+      "expected": "33"
+     }
+    }
+   ],
+   "solvingMethod": "Multiplication comes before addition.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:precedence",
+   "data": {
+    "kind": "precedence",
+    "n": {
+     "a": 12,
+     "b": 3,
+     "c": 7
+    }
+   },
+   "options": [
+    "105",
+    "43",
+    "34",
+    "33"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-product-compare-L3-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 3,
+   "question": "Which is larger: 16 × 7 or 7 × 12?",
+   "correctAnswer": "16 × 7",
+   "explanation": [
+    {
+     "text": "The answer is 16 × 7.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "product-compare",
+        "n": {
+         "a": 16,
+         "b": 7,
+         "c": 7,
+         "d": 12
+        }
+       },
+       "options": [
+        "they are equal",
+        "7 × 12",
+        "16 × 7"
+       ]
+      },
+      "expected": "16 × 7"
+     }
+    }
+   ],
+   "solvingMethod": "Estimate both, then check the close case exactly.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:product-compare",
+   "data": {
+    "kind": "product-compare",
+    "n": {
+     "a": 16,
+     "b": 7,
+     "c": 7,
+     "d": 12
+    }
+   },
+   "options": [
+    "they are equal",
+    "7 × 12",
+    "16 × 7"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-product-compare-L4-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 4,
+   "question": "Which is larger: 5 × 12 or 3 × 19?",
+   "correctAnswer": "5 × 12",
+   "explanation": [
+    {
+     "text": "The answer is 5 × 12.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "product-compare",
+        "n": {
+         "a": 5,
+         "b": 12,
+         "c": 3,
+         "d": 19
+        }
+       },
+       "options": [
+        "they are equal",
+        "5 × 12",
+        "3 × 19"
+       ]
+      },
+      "expected": "5 × 12"
+     }
+    }
+   ],
+   "solvingMethod": "Estimate both, then check the close case exactly.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:product-compare",
+   "data": {
+    "kind": "product-compare",
+    "n": {
+     "a": 5,
+     "b": 12,
+     "c": 3,
+     "d": 19
+    }
+   },
+   "options": [
+    "they are equal",
+    "5 × 12",
+    "3 × 19"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-product-compare-L5-0",
+   "category": "speed",
+   "subtype": "speed-reasoning",
+   "difficulty": 5,
+   "question": "Which is larger: 7 × 19 or 18 × 9?",
+   "correctAnswer": "18 × 9",
+   "explanation": [
+    {
+     "text": "The answer is 18 × 9.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "product-compare",
+        "n": {
+         "a": 7,
+         "b": 19,
+         "c": 18,
+         "d": 9
+        }
+       },
+       "options": [
+        "18 × 9",
+        "they are equal",
+        "7 × 19"
+       ]
+      },
+      "expected": "18 × 9"
+     }
+    }
+   ],
+   "solvingMethod": "Estimate both, then check the close case exactly.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:product-compare",
+   "data": {
+    "kind": "product-compare",
+    "n": {
+     "a": 7,
+     "b": 19,
+     "c": 18,
+     "d": 9
+    }
+   },
+   "options": [
+    "18 × 9",
+    "they are equal",
+    "7 × 19"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-round-L1-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 1,
+   "question": "Round 3710 to the nearest 10.",
+   "correctAnswer": "3710",
+   "explanation": [
+    {
+     "text": "The answer is 3710.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "round",
+        "n": {
+         "x": 3710,
+         "to": 10
+        }
+       },
+       "options": [
+        "3700",
+        "3720",
+        "3710"
+       ]
+      },
+      "expected": "3710"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the digit after the one you are rounding to.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:round",
+   "data": {
+    "kind": "round",
+    "n": {
+     "x": 3710,
+     "to": 10
+    }
+   },
+   "options": [
+    "3700",
+    "3720",
+    "3710"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-round-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "Round 9413 to the nearest 100.",
+   "correctAnswer": "9400",
+   "explanation": [
+    {
+     "text": "The answer is 9400.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "round",
+        "n": {
+         "x": 9413,
+         "to": 100
+        }
+       },
+       "options": [
+        "9500",
+        "9300",
+        "9400"
+       ]
+      },
+      "expected": "9400"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the digit after the one you are rounding to.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:round",
+   "data": {
+    "kind": "round",
+    "n": {
+     "x": 9413,
+     "to": 100
+    }
+   },
+   "options": [
+    "9500",
+    "9300",
+    "9400"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-round-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "Round 4434 to the nearest 100.",
+   "correctAnswer": "4400",
+   "explanation": [
+    {
+     "text": "The answer is 4400.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "round",
+        "n": {
+         "x": 4434,
+         "to": 100
+        }
+       },
+       "options": [
+        "4300",
+        "4400",
+        "4500"
+       ]
+      },
+      "expected": "4400"
+     }
+    }
+   ],
+   "solvingMethod": "Look only at the digit after the one you are rounding to.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:round",
+   "data": {
+    "kind": "round",
+    "n": {
+     "x": 4434,
+     "to": 100
+    }
+   },
+   "options": [
+    "4300",
+    "4400",
+    "4500"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-same-pairs-L2-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 2,
+   "question": "How many of these pairs are exactly the same? DXW3E – DNW3E;  PN8AA – PN8AA;  EH64A – E464A;  E8E33 – E8E33",
+   "correctAnswer": "2",
+   "explanation": [
+    {
+     "text": "The answer is 2.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "same-pairs",
+        "n": {},
+        "list": [
+         "DXW3E/DNW3E",
+         "PN8AA/PN8AA",
+         "EH64A/E464A",
+         "E8E33/E8E33"
+        ]
+       },
+       "options": [
+        "4",
+        "1",
+        "0",
+        "2"
+       ]
+      },
+      "expected": "2"
+     }
+    }
+   ],
+   "solvingMethod": "Compare each pair character by character; one change is enough to make them different.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:same-pairs",
+   "data": {
+    "kind": "same-pairs",
+    "n": {},
+    "list": [
+     "DXW3E/DNW3E",
+     "PN8AA/PN8AA",
+     "EH64A/E464A",
+     "E8E33/E8E33"
+    ]
+   },
+   "options": [
+    "4",
+    "1",
+    "0",
+    "2"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-same-pairs-L3-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 3,
+   "question": "How many of these pairs are exactly the same? 8TRSNK – BTRSNK;  96ZX9W – 9KZX9W;  BMA8ZT – 6MA8ZT;  ES7BR9 – ES7BR9",
+   "correctAnswer": "1",
+   "explanation": [
+    {
+     "text": "The answer is 1.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "same-pairs",
+        "n": {},
+        "list": [
+         "8TRSNK/BTRSNK",
+         "96ZX9W/9KZX9W",
+         "BMA8ZT/6MA8ZT",
+         "ES7BR9/ES7BR9"
+        ]
+       },
+       "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+       ]
+      },
+      "expected": "1"
+     }
+    }
+   ],
+   "solvingMethod": "Compare each pair character by character; one change is enough to make them different.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:same-pairs",
+   "data": {
+    "kind": "same-pairs",
+    "n": {},
+    "list": [
+     "8TRSNK/BTRSNK",
+     "96ZX9W/9KZX9W",
+     "BMA8ZT/6MA8ZT",
+     "ES7BR9/ES7BR9"
+    ]
+   },
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-same-pairs-L4-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 4,
+   "question": "How many of these pairs are exactly the same? ZMM667X – ZNM667X;  SBZKR5R – SB7KR5R;  26RTHB6 – 26RTSB6;  WE9MSPK – WEPMSPK;  HW86AS4 – HW86AH4",
+   "correctAnswer": "0",
+   "explanation": [
+    {
+     "text": "The answer is 0.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "same-pairs",
+        "n": {},
+        "list": [
+         "ZMM667X/ZNM667X",
+         "SBZKR5R/SB7KR5R",
+         "26RTHB6/26RTSB6",
+         "WE9MSPK/WEPMSPK",
+         "HW86AS4/HW86AH4"
+        ]
+       },
+       "options": [
+        "2",
+        "5",
+        "3",
+        "0"
+       ]
+      },
+      "expected": "0"
+     }
+    }
+   ],
+   "solvingMethod": "Compare each pair character by character; one change is enough to make them different.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:same-pairs",
+   "data": {
+    "kind": "same-pairs",
+    "n": {},
+    "list": [
+     "ZMM667X/ZNM667X",
+     "SBZKR5R/SB7KR5R",
+     "26RTHB6/26RTSB6",
+     "WE9MSPK/WEPMSPK",
+     "HW86AS4/HW86AH4"
+    ]
+   },
+   "options": [
+    "2",
+    "5",
+    "3",
+    "0"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-same-pairs-L5-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 5,
+   "question": "How many of these pairs are exactly the same? 92TAR6PT – 92TAR6PT;  ZH4DPTWP – ZH4DPTWP;  63S7RZZB – 63S7RZZB;  EN76H9PD – EN77H9PD;  XR5BBWEW – XS5BBWEW",
+   "correctAnswer": "3",
+   "explanation": [
+    {
+     "text": "The answer is 3.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "same-pairs",
+        "n": {},
+        "list": [
+         "92TAR6PT/92TAR6PT",
+         "ZH4DPTWP/ZH4DPTWP",
+         "63S7RZZB/63S7RZZB",
+         "EN76H9PD/EN77H9PD",
+         "XR5BBWEW/XS5BBWEW"
+        ]
+       },
+       "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+       ]
+      },
+      "expected": "3"
+     }
+    }
+   ],
+   "solvingMethod": "Compare each pair character by character; one change is enough to make them different.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:same-pairs",
+   "data": {
+    "kind": "same-pairs",
+    "n": {},
+    "list": [
+     "92TAR6PT/92TAR6PT",
+     "ZH4DPTWP/ZH4DPTWP",
+     "63S7RZZB/63S7RZZB",
+     "EN76H9PD/EN77H9PD",
+     "XR5BBWEW/XS5BBWEW"
+    ]
+   },
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-square-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "7² = ?",
+   "correctAnswer": "49",
+   "explanation": [
+    {
+     "text": "The answer is 49.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "square",
+        "n": {
+         "x": 7
+        }
+       },
+       "options": [
+        "59",
+        "56",
+        "49",
+        "42"
+       ]
+      },
+      "expected": "49"
+     }
+    }
+   ],
+   "solvingMethod": "For numbers near a round number, use (a + b)² = a² + 2ab + b².",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:square",
+   "data": {
+    "kind": "square",
+    "n": {
+     "x": 7
+    }
+   },
+   "options": [
+    "59",
+    "56",
+    "49",
+    "42"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-square-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "19² = ?",
+   "correctAnswer": "361",
+   "explanation": [
+    {
+     "text": "The answer is 361.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "square",
+        "n": {
+         "x": 19
+        }
+       },
+       "options": [
+        "362",
+        "380",
+        "361",
+        "38"
+       ]
+      },
+      "expected": "361"
+     }
+    }
+   ],
+   "solvingMethod": "For numbers near a round number, use (a + b)² = a² + 2ab + b².",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:square",
+   "data": {
+    "kind": "square",
+    "n": {
+     "x": 19
+    }
+   },
+   "options": [
+    "362",
+    "380",
+    "361",
+    "38"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-square-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "24² = ?",
+   "correctAnswer": "576",
+   "explanation": [
+    {
+     "text": "The answer is 576.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "square",
+        "n": {
+         "x": 24
+        }
+       },
+       "options": [
+        "576",
+        "577",
+        "552",
+        "48"
+       ]
+      },
+      "expected": "576"
+     }
+    }
+   ],
+   "solvingMethod": "For numbers near a round number, use (a + b)² = a² + 2ab + b².",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:square",
+   "data": {
+    "kind": "square",
+    "n": {
+     "x": 24
+    }
+   },
+   "options": [
+    "576",
+    "577",
+    "552",
+    "48"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-square-L5-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 5,
+   "question": "18² = ?",
+   "correctAnswer": "324",
+   "explanation": [
+    {
+     "text": "The answer is 324.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "square",
+        "n": {
+         "x": 18
+        }
+       },
+       "options": [
+        "324",
+        "306",
+        "325",
+        "36"
+       ]
+      },
+      "expected": "324"
+     }
+    }
+   ],
+   "solvingMethod": "For numbers near a round number, use (a + b)² = a² + 2ab + b².",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:square",
+   "data": {
+    "kind": "square",
+    "n": {
+     "x": 18
+    }
+   },
+   "options": [
+    "324",
+    "306",
+    "325",
+    "36"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-subtract-L1-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 1,
+   "question": "40 − 36 = ?",
+   "correctAnswer": "4",
+   "explanation": [
+    {
+     "text": "The answer is 4.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "subtract",
+        "n": {
+         "a": 40,
+         "b": 36
+        }
+       },
+       "options": [
+        "3",
+        "2",
+        "4",
+        "6"
+       ]
+      },
+      "expected": "4"
+     }
+    }
+   ],
+   "solvingMethod": "Count up from the smaller number to the larger.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:subtract",
+   "data": {
+    "kind": "subtract",
+    "n": {
+     "a": 40,
+     "b": 36
+    }
+   },
+   "options": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-subtract-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "42 − 35 = ?",
+   "correctAnswer": "7",
+   "explanation": [
+    {
+     "text": "The answer is 7.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "subtract",
+        "n": {
+         "a": 42,
+         "b": 35
+        }
+       },
+       "options": [
+        "6",
+        "9",
+        "7",
+        "5"
+       ]
+      },
+      "expected": "7"
+     }
+    }
+   ],
+   "solvingMethod": "Count up from the smaller number to the larger.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:subtract",
+   "data": {
+    "kind": "subtract",
+    "n": {
+     "a": 42,
+     "b": 35
+    }
+   },
+   "options": [
+    "6",
+    "9",
+    "7",
+    "5"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-subtract-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "136 − 22 = ?",
+   "correctAnswer": "114",
+   "explanation": [
+    {
+     "text": "The answer is 114.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "subtract",
+        "n": {
+         "a": 136,
+         "b": 22
+        }
+       },
+       "options": [
+        "115",
+        "116",
+        "104",
+        "114"
+       ]
+      },
+      "expected": "114"
+     }
+    }
+   ],
+   "solvingMethod": "Count up from the smaller number to the larger.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:subtract",
+   "data": {
+    "kind": "subtract",
+    "n": {
+     "a": 136,
+     "b": 22
+    }
+   },
+   "options": [
+    "115",
+    "116",
+    "104",
+    "114"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-sum-list-L1-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 1,
+   "question": "Add: 9 + 3 + 6 + 3",
+   "correctAnswer": "21",
+   "explanation": [
+    {
+     "text": "The answer is 21.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "sum-list",
+        "n": {},
+        "list": [
+         9,
+         3,
+         6,
+         3
+        ]
+       },
+       "options": [
+        "22",
+        "23",
+        "21",
+        "19"
+       ]
+      },
+      "expected": "21"
+     }
+    }
+   ],
+   "solvingMethod": "Pair numbers that make 10.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:sum-list",
+   "data": {
+    "kind": "sum-list",
+    "n": {},
+    "list": [
+     9,
+     3,
+     6,
+     3
+    ]
+   },
+   "options": [
+    "22",
+    "23",
+    "21",
+    "19"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-sum-list-L2-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 2,
+   "question": "Add: 7 + 6 + 4 + 2 + 4",
+   "correctAnswer": "23",
+   "explanation": [
+    {
+     "text": "The answer is 23.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "sum-list",
+        "n": {},
+        "list": [
+         7,
+         6,
+         4,
+         2,
+         4
+        ]
+       },
+       "options": [
+        "21",
+        "26",
+        "24",
+        "23"
+       ]
+      },
+      "expected": "23"
+     }
+    }
+   ],
+   "solvingMethod": "Pair numbers that make 10.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:sum-list",
+   "data": {
+    "kind": "sum-list",
+    "n": {},
+    "list": [
+     7,
+     6,
+     4,
+     2,
+     4
+    ]
+   },
+   "options": [
+    "21",
+    "26",
+    "24",
+    "23"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-sum-list-L3-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 3,
+   "question": "Add: 3 + 9 + 8 + 3 + 4 + 9",
+   "correctAnswer": "36",
+   "explanation": [
+    {
+     "text": "The answer is 36.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "sum-list",
+        "n": {},
+        "list": [
+         3,
+         9,
+         8,
+         3,
+         4,
+         9
+        ]
+       },
+       "options": [
+        "37",
+        "36",
+        "35",
+        "38"
+       ]
+      },
+      "expected": "36"
+     }
+    }
+   ],
+   "solvingMethod": "Pair numbers that make 10.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:sum-list",
+   "data": {
+    "kind": "sum-list",
+    "n": {},
+    "list": [
+     3,
+     9,
+     8,
+     3,
+     4,
+     9
+    ]
+   },
+   "options": [
+    "37",
+    "36",
+    "35",
+    "38"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-sum-list-L4-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 4,
+   "question": "Add: 4 + 7 + 8 + 2 + 3 + 6 + 8",
+   "correctAnswer": "38",
+   "explanation": [
+    {
+     "text": "The answer is 38.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "sum-list",
+        "n": {},
+        "list": [
+         4,
+         7,
+         8,
+         2,
+         3,
+         6,
+         8
+        ]
+       },
+       "options": [
+        "41",
+        "37",
+        "39",
+        "38"
+       ]
+      },
+      "expected": "38"
+     }
+    }
+   ],
+   "solvingMethod": "Pair numbers that make 10.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:sum-list",
+   "data": {
+    "kind": "sum-list",
+    "n": {},
+    "list": [
+     4,
+     7,
+     8,
+     2,
+     3,
+     6,
+     8
+    ]
+   },
+   "options": [
+    "41",
+    "37",
+    "39",
+    "38"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-sum-list-L5-0",
+   "category": "speed",
+   "subtype": "speed-calculation",
+   "difficulty": 5,
+   "question": "Add: 3 + 7 + 9 + 3 + 8 + 8 + 5 + 6",
+   "correctAnswer": "49",
+   "explanation": [
+    {
+     "text": "The answer is 49.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "sum-list",
+        "n": {},
+        "list": [
+         3,
+         7,
+         9,
+         3,
+         8,
+         8,
+         5,
+         6
+        ]
+       },
+       "options": [
+        "50",
+        "47",
+        "52",
+        "49"
+       ]
+      },
+      "expected": "49"
+     }
+    }
+   ],
+   "solvingMethod": "Pair numbers that make 10.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "speed:round:sum-list",
+   "data": {
+    "kind": "sum-list",
+    "n": {},
+    "list": [
+     3,
+     7,
+     9,
+     3,
+     8,
+     8,
+     5,
+     6
+    ]
+   },
+   "options": [
+    "50",
+    "47",
+    "52",
+    "49"
+   ],
+   "timeLimit": 20
+  },
+  {
+   "id": "speed-true-product-L1-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 1,
+   "question": "Which equation is correct?",
+   "correctAnswer": "3 × 10 = 30",
+   "explanation": [
+    {
+     "text": "The answer is 3 × 10 = 30.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-product",
+        "n": {},
+        "list": [
+         "3 × 10 = 30",
+         "7 × 5 = 34",
+         "9 × 7 = 72",
+         "7 × 11 = 66"
+        ]
+       },
+       "options": [
+        "9 × 7 = 72",
+        "7 × 5 = 34",
+        "7 × 11 = 66",
+        "3 × 10 = 30"
+       ]
+      },
+      "expected": "3 × 10 = 30"
+     }
+    }
+   ],
+   "solvingMethod": "Check the last digit first: it rules most out instantly.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-product",
+   "data": {
+    "kind": "true-product",
+    "n": {},
+    "list": [
+     "3 × 10 = 30",
+     "7 × 5 = 34",
+     "9 × 7 = 72",
+     "7 × 11 = 66"
+    ]
+   },
+   "options": [
+    "9 × 7 = 72",
+    "7 × 5 = 34",
+    "7 × 11 = 66",
+    "3 × 10 = 30"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-true-product-L2-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 2,
+   "question": "Which equation is correct?",
+   "correctAnswer": "6 × 3 = 18",
+   "explanation": [
+    {
+     "text": "The answer is 6 × 3 = 18.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-product",
+        "n": {},
+        "list": [
+         "6 × 5 = 32",
+         "3 × 10 = 31",
+         "6 × 3 = 18",
+         "6 × 7 = 41"
+        ]
+       },
+       "options": [
+        "3 × 10 = 31",
+        "6 × 7 = 41",
+        "6 × 3 = 18",
+        "6 × 5 = 32"
+       ]
+      },
+      "expected": "6 × 3 = 18"
+     }
+    }
+   ],
+   "solvingMethod": "Check the last digit first: it rules most out instantly.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-product",
+   "data": {
+    "kind": "true-product",
+    "n": {},
+    "list": [
+     "6 × 5 = 32",
+     "3 × 10 = 31",
+     "6 × 3 = 18",
+     "6 × 7 = 41"
+    ]
+   },
+   "options": [
+    "3 × 10 = 31",
+    "6 × 7 = 41",
+    "6 × 3 = 18",
+    "6 × 5 = 32"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-true-product-L3-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 3,
+   "question": "Which equation is correct?",
+   "correctAnswer": "7 × 5 = 35",
+   "explanation": [
+    {
+     "text": "The answer is 7 × 5 = 35.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-product",
+        "n": {},
+        "list": [
+         "7 × 12 = 72",
+         "3 × 10 = 29",
+         "4 × 4 = 14",
+         "7 × 5 = 35"
+        ]
+       },
+       "options": [
+        "3 × 10 = 29",
+        "7 × 12 = 72",
+        "7 × 5 = 35",
+        "4 × 4 = 14"
+       ]
+      },
+      "expected": "7 × 5 = 35"
+     }
+    }
+   ],
+   "solvingMethod": "Check the last digit first: it rules most out instantly.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-product",
+   "data": {
+    "kind": "true-product",
+    "n": {},
+    "list": [
+     "7 × 12 = 72",
+     "3 × 10 = 29",
+     "4 × 4 = 14",
+     "7 × 5 = 35"
+    ]
+   },
+   "options": [
+    "3 × 10 = 29",
+    "7 × 12 = 72",
+    "7 × 5 = 35",
+    "4 × 4 = 14"
+   ],
+   "timeLimit": 15
+  },
+  {
+   "id": "speed-true-product-L4-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 4,
+   "question": "Which equation is correct?",
+   "correctAnswer": "8 × 10 = 80",
+   "explanation": [
+    {
+     "text": "The answer is 8 × 10 = 80.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-product",
+        "n": {},
+        "list": [
+         "6 × 12 = 60",
+         "8 × 10 = 80",
+         "11 × 7 = 70",
+         "11 × 9 = 100"
+        ]
+       },
+       "options": [
+        "11 × 9 = 100",
+        "6 × 12 = 60",
+        "8 × 10 = 80",
+        "11 × 7 = 70"
+       ]
+      },
+      "expected": "8 × 10 = 80"
+     }
+    }
+   ],
+   "solvingMethod": "Check the last digit first: it rules most out instantly.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-product",
+   "data": {
+    "kind": "true-product",
+    "n": {},
+    "list": [
+     "6 × 12 = 60",
+     "8 × 10 = 80",
+     "11 × 7 = 70",
+     "11 × 9 = 100"
+    ]
+   },
+   "options": [
+    "11 × 9 = 100",
+    "6 × 12 = 60",
+    "8 × 10 = 80",
+    "11 × 7 = 70"
+   ],
+   "timeLimit": 18
+  },
+  {
+   "id": "speed-true-sum-L1-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 1,
+   "question": "Which equation is correct?",
+   "correctAnswer": "11 + 20 = 31",
+   "explanation": [
+    {
+     "text": "The answer is 11 + 20 = 31.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-sum",
+        "n": {},
+        "list": [
+         "16 + 23 = 49",
+         "11 + 20 = 31",
+         "27 + 25 = 62",
+         "13 + 10 = 22"
+        ]
+       },
+       "options": [
+        "11 + 20 = 31",
+        "13 + 10 = 22",
+        "27 + 25 = 62",
+        "16 + 23 = 49"
+       ]
+      },
+      "expected": "11 + 20 = 31"
+     }
+    }
+   ],
+   "solvingMethod": "Check the units digit, then the tens.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-sum",
+   "data": {
+    "kind": "true-sum",
+    "n": {},
+    "list": [
+     "16 + 23 = 49",
+     "11 + 20 = 31",
+     "27 + 25 = 62",
+     "13 + 10 = 22"
+    ]
+   },
+   "options": [
+    "11 + 20 = 31",
+    "13 + 10 = 22",
+    "27 + 25 = 62",
+    "16 + 23 = 49"
+   ],
+   "timeLimit": 10
+  },
+  {
+   "id": "speed-true-sum-L2-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 2,
+   "question": "Which equation is correct?",
+   "correctAnswer": "52 + 16 = 68",
+   "explanation": [
+    {
+     "text": "The answer is 52 + 16 = 68.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-sum",
+        "n": {},
+        "list": [
+         "14 + 38 = 51",
+         "27 + 31 = 68",
+         "52 + 16 = 68",
+         "59 + 30 = 99"
+        ]
+       },
+       "options": [
+        "14 + 38 = 51",
+        "52 + 16 = 68",
+        "59 + 30 = 99",
+        "27 + 31 = 68"
+       ]
+      },
+      "expected": "52 + 16 = 68"
+     }
+    }
+   ],
+   "solvingMethod": "Check the units digit, then the tens.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-sum",
+   "data": {
+    "kind": "true-sum",
+    "n": {},
+    "list": [
+     "14 + 38 = 51",
+     "27 + 31 = 68",
+     "52 + 16 = 68",
+     "59 + 30 = 99"
+    ]
+   },
+   "options": [
+    "14 + 38 = 51",
+    "52 + 16 = 68",
+    "59 + 30 = 99",
+    "27 + 31 = 68"
+   ],
+   "timeLimit": 12
+  },
+  {
+   "id": "speed-true-sum-L3-0",
+   "category": "speed",
+   "subtype": "speed-pattern",
+   "difficulty": 3,
+   "question": "Which equation is correct?",
+   "correctAnswer": "121 + 58 = 179",
+   "explanation": [
+    {
+     "text": "The answer is 121 + 58 = 179.",
+     "check": {
+      "kind": "speed-solve",
+      "input": {
+       "spec": {
+        "kind": "true-sum",
+        "n": {},
+        "list": [
+         "61 + 36 = 98",
+         "14 + 85 = 98",
+         "107 + 81 = 198",
+         "121 + 58 = 179"
+        ]
+       },
+       "options": [
+        "14 + 85 = 98",
+        "61 + 36 = 98",
+        "107 + 81 = 198",
+        "121 + 58 = 179"
+       ]
+      },
+      "expected": "121 + 58 = 179"
+     }
+    }
+   ],
+   "solvingMethod": "Check the units digit, then the tens.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "speed:round:true-sum",
+   "data": {
+    "kind": "true-sum",
+    "n": {},
+    "list": [
+     "61 + 36 = 98",
+     "14 + 85 = 98",
+     "107 + 81 = 198",
+     "121 + 58 = 179"
+    ]
+   },
+   "options": [
+    "14 + 85 = 98",
+    "61 + 36 = 98",
+    "107 + 81 = 198",
+    "121 + 58 = 179"
+   ],
+   "timeLimit": 15
+  }
+ ]
+}

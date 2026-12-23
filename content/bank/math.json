@@ -1,0 +1,3220 @@
+{
+ "format": "brainforge-bank",
+ "version": 1,
+ "category": "math",
+ "puzzles": [
+  {
+   "id": "math-age-ratio-L4-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 4,
+   "question": "A mother is 4 times as old as her son. In 3 years she will be 3 times as old as him. How old is the son now?",
+   "correctAnswer": "6",
+   "explanation": [
+    {
+     "text": "Let the son be s: 4s + 3 = 3(s + 3)."
+    },
+    {
+     "text": "So 1s = 6 and s = 6.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3*(3-1)/(4-3)"
+      },
+      "expected": 6
+     }
+    }
+   ],
+   "solvingMethod": "Write both ages in terms of one unknown, add the years to both, then solve.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:age-ratio",
+   "data": {
+    "kind": "age-ratio",
+    "p": {
+     "k": 4,
+     "m": 3,
+     "y": 3
+    },
+    "unit": "years"
+   },
+   "options": [
+    "6",
+    "9",
+    "7",
+    "12",
+    "4"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-age-ratio-L5-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 5,
+   "question": "A mother is 4 times as old as her son. In 3 years she will be 3 times as old as him. How old is the son now?",
+   "correctAnswer": "6",
+   "explanation": [
+    {
+     "text": "Let the son be s: 4s + 3 = 3(s + 3)."
+    },
+    {
+     "text": "So 1s = 6 and s = 6.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3*(3-1)/(4-3)"
+      },
+      "expected": 6
+     }
+    }
+   ],
+   "solvingMethod": "Write both ages in terms of one unknown, add the years to both, then solve.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:age-ratio",
+   "data": {
+    "kind": "age-ratio",
+    "p": {
+     "k": 4,
+     "m": 3,
+     "y": 3
+    },
+    "unit": "years"
+   },
+   "options": [
+    "12",
+    "9",
+    "6",
+    "7",
+    "4"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-age-sum-L2-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 2,
+   "question": "Ravi and Mina's ages add up to 94. Ravi is 10 years older. How old is Ravi?",
+   "correctAnswer": "52",
+   "explanation": [
+    {
+     "text": "Remove the difference: 94 − 10 = 84, which is twice Mina's age.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "94-10"
+      },
+      "expected": 84
+     }
+    },
+    {
+     "text": "Ravi = (94 + 10) ÷ 2 = 52.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(94+10)/2"
+      },
+      "expected": 52
+     }
+    }
+   ],
+   "solvingMethod": "Sum plus difference, halved, gives the larger number.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:age-sum",
+   "data": {
+    "kind": "age-sum",
+    "p": {
+     "sum": 94,
+     "diff": 10
+    },
+    "unit": "years"
+   },
+   "options": [
+    "52",
+    "62",
+    "42",
+    "51"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-age-sum-L3-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 3,
+   "question": "Ravi and Mina's ages add up to 56. Ravi is 6 years older. How old is Ravi?",
+   "correctAnswer": "31",
+   "explanation": [
+    {
+     "text": "Remove the difference: 56 − 6 = 50, which is twice Mina's age.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "56-6"
+      },
+      "expected": 50
+     }
+    },
+    {
+     "text": "Ravi = (56 + 6) ÷ 2 = 31.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(56+6)/2"
+      },
+      "expected": 31
+     }
+    }
+   ],
+   "solvingMethod": "Sum plus difference, halved, gives the larger number.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:age-sum",
+   "data": {
+    "kind": "age-sum",
+    "p": {
+     "sum": 56,
+     "diff": 6
+    },
+    "unit": "years"
+   },
+   "options": [
+    "28",
+    "31",
+    "25",
+    "30"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-arrangements-L3-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 3,
+   "question": "In how many different orders can 5 different books be arranged on a shelf?",
+   "correctAnswer": "120",
+   "explanation": [
+    {
+     "text": "There are 5 choices for the first place, 4 for the next, and so on (5 places)."
+    },
+    {
+     "text": "5 × 4 × 3 × 2 × 1 = 120.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "5*4*3*2*1"
+      },
+      "expected": 120
+     }
+    }
+   ],
+   "solvingMethod": "Multiply the number of choices left at each step.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:arrangements",
+   "data": {
+    "kind": "arrangements",
+    "p": {
+     "n": 5,
+     "r": 5
+    }
+   },
+   "options": [
+    "24",
+    "240",
+    "25",
+    "120"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-arrangements-L4-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 4,
+   "question": "7 runners race. In how many ways can the gold, silver and other medals for the top 2 places be awarded?",
+   "correctAnswer": "42",
+   "explanation": [
+    {
+     "text": "There are 7 choices for the first place, 6 for the next, and so on (2 places)."
+    },
+    {
+     "text": "7 × 6 = 42.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "7*6"
+      },
+      "expected": 42
+     }
+    }
+   ],
+   "solvingMethod": "Multiply the number of choices left at each step.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:arrangements",
+   "data": {
+    "kind": "arrangements",
+    "p": {
+     "n": 7,
+     "r": 2
+    }
+   },
+   "options": [
+    "35",
+    "21",
+    "14",
+    "84",
+    "42"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-average-missing-L2-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 2,
+   "question": "A student's first 3 test scores are 91, 77, 58. What score is needed on test 4 for an average of exactly 80?",
+   "correctAnswer": "94",
+   "explanation": [
+    {
+     "text": "The total needed is 80 × 4 = 320.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "80*4"
+      },
+      "expected": 320
+     }
+    },
+    {
+     "text": "320 − (91 + 77 + 58) = 94.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "80*4-(91+77+58)"
+      },
+      "expected": 94
+     }
+    }
+   ],
+   "solvingMethod": "Average × count gives the total required; subtract what is already there.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-missing",
+   "data": {
+    "kind": "average-missing",
+    "p": {
+     "mean": 80,
+     "n": 4,
+     "s1": 91,
+     "s2": 77,
+     "s3": 58
+    }
+   },
+   "options": [
+    "94",
+    "98",
+    "90",
+    "75"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-average-missing-L3-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 3,
+   "question": "A student's first 4 test scores are 90, 92, 41, 82. What score is needed on test 5 for an average of exactly 75?",
+   "correctAnswer": "70",
+   "explanation": [
+    {
+     "text": "The total needed is 75 × 5 = 375.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "75*5"
+      },
+      "expected": 375
+     }
+    },
+    {
+     "text": "375 − (90 + 92 + 41 + 82) = 70.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "75*5-(90+92+41+82)"
+      },
+      "expected": 70
+     }
+    }
+   ],
+   "solvingMethod": "Average × count gives the total required; subtract what is already there.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-missing",
+   "data": {
+    "kind": "average-missing",
+    "p": {
+     "mean": 75,
+     "n": 5,
+     "s1": 90,
+     "s2": 92,
+     "s3": 41,
+     "s4": 82
+    }
+   },
+   "options": [
+    "65",
+    "70",
+    "75",
+    "76"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-average-missing-L4-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 4,
+   "question": "A student's first 5 test scores are 79, 51, 94, 60, 61. What score is needed on test 6 for an average of exactly 62?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "The total needed is 62 × 6 = 372.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "62*6"
+      },
+      "expected": 372
+     }
+    },
+    {
+     "text": "372 − (79 + 51 + 94 + 60 + 61) = 27.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "62*6-(79+51+94+60+61)"
+      },
+      "expected": 27
+     }
+    }
+   ],
+   "solvingMethod": "Average × count gives the total required; subtract what is already there.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-missing",
+   "data": {
+    "kind": "average-missing",
+    "p": {
+     "mean": 62,
+     "n": 6,
+     "s1": 79,
+     "s2": 51,
+     "s3": 94,
+     "s4": 60,
+     "s5": 61
+    }
+   },
+   "options": [
+    "62",
+    "27",
+    "33",
+    "69",
+    "21"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-average-new-L3-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 3,
+   "question": "The average of 4 numbers is 37. When one more number, 17, is added, what is the new average?",
+   "correctAnswer": "33",
+   "explanation": [
+    {
+     "text": "The old total is 4 × 37 = 148.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "4*37"
+      },
+      "expected": 148
+     }
+    },
+    {
+     "text": "New average = (148 + 17) ÷ 5 = 33.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(4*37+17)/(4+1)"
+      },
+      "expected": 33
+     }
+    }
+   ],
+   "solvingMethod": "Work with totals, not averages.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-new",
+   "data": {
+    "kind": "average-new",
+    "p": {
+     "n": 4,
+     "mean": 37,
+     "added": 17
+    }
+   },
+   "options": [
+    "37",
+    "27",
+    "33",
+    "34"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-average-new-L4-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 4,
+   "question": "The average of 9 numbers is 32. When one more number, 62, is added, what is the new average?",
+   "correctAnswer": "35",
+   "explanation": [
+    {
+     "text": "The old total is 9 × 32 = 288.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*32"
+      },
+      "expected": 288
+     }
+    },
+    {
+     "text": "New average = (288 + 62) ÷ 10 = 35.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(9*32+62)/(9+1)"
+      },
+      "expected": 35
+     }
+    }
+   ],
+   "solvingMethod": "Work with totals, not averages.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-new",
+   "data": {
+    "kind": "average-new",
+    "p": {
+     "n": 9,
+     "mean": 32,
+     "added": 62
+    }
+   },
+   "options": [
+    "36",
+    "35",
+    "34",
+    "47",
+    "32"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-average-speed-L4-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 4,
+   "question": "A cyclist rides 90 km out at 60 km/h and the same 90 km back at 120 km/h. What is the average speed for the whole trip?",
+   "correctAnswer": "80",
+   "explanation": [
+    {
+     "text": "Total time = 90/60 + 90/120 hours; total distance = 180 km.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "90/60+90/120"
+      },
+      "expected": 2.25
+     }
+    },
+    {
+     "text": "Average speed = 180 ÷ (90/60 + 90/120) = 80 km/h.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*60*120/(60+120)"
+      },
+      "expected": 80
+     }
+    }
+   ],
+   "solvingMethod": "Average speed is total distance ÷ total time, not the mean of the two speeds.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-speed",
+   "data": {
+    "kind": "average-speed",
+    "p": {
+     "d": 90,
+     "v1": 60,
+     "v2": 120
+    },
+    "unit": "km/h"
+   },
+   "options": [
+    "80",
+    "78",
+    "90",
+    "60",
+    "82"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-average-speed-L5-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 5,
+   "question": "A cyclist rides 120 km out at 60 km/h and the same 120 km back at 90 km/h. What is the average speed for the whole trip?",
+   "correctAnswer": "72",
+   "explanation": [
+    {
+     "text": "Total time = 120/60 + 120/90 hours; total distance = 240 km.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "120/60+120/90"
+      },
+      "expected": 3.333333333333333
+     }
+    },
+    {
+     "text": "Average speed = 240 ÷ (120/60 + 120/90) = 72 km/h.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2*60*90/(60+90)"
+      },
+      "expected": 72
+     }
+    }
+   ],
+   "solvingMethod": "Average speed is total distance ÷ total time, not the mean of the two speeds.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:average-speed",
+   "data": {
+    "kind": "average-speed",
+    "p": {
+     "d": 120,
+     "v1": 60,
+     "v2": 90
+    },
+    "unit": "km/h"
+   },
+   "options": [
+    "74",
+    "70",
+    "75",
+    "72",
+    "30"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-clock-angle-L4-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 4,
+   "question": "What is the smaller angle between the hour and minute hands of a clock at 3:20?",
+   "correctAnswer": "20",
+   "explanation": [
+    {
+     "text": "The minute hand is at 120°; the hour hand is at 90 + 20/2 = 100°.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "30*3+20/2"
+      },
+      "expected": 100
+     }
+    },
+    {
+     "text": "The gap is 20°, so the smaller angle is 20°.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "6*20-(30*3+20/2)"
+      },
+      "expected": 20
+     }
+    }
+   ],
+   "solvingMethod": "The hour hand moves 0.5° per minute as well as 30° per hour.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:clock-angle",
+   "data": {
+    "kind": "clock-angle",
+    "p": {
+     "h": 3,
+     "m": 20
+    },
+    "unit": "°"
+   },
+   "options": [
+    "30",
+    "10",
+    "20",
+    "15",
+    "50"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-clock-angle-L5-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 5,
+   "question": "What is the smaller angle between the hour and minute hands of a clock at 9:00?",
+   "correctAnswer": "90",
+   "explanation": [
+    {
+     "text": "The minute hand is at 0°; the hour hand is at 270 + 0/2 = 270°.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "30*9+0/2"
+      },
+      "expected": 270
+     }
+    },
+    {
+     "text": "The gap is 270°, so the smaller angle is 90°.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "360-((30*9+0/2)-6*0)"
+      },
+      "expected": 90
+     }
+    }
+   ],
+   "solvingMethod": "The hour hand moves 0.5° per minute as well as 30° per hour.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:clock-angle",
+   "data": {
+    "kind": "clock-angle",
+    "p": {
+     "h": 9,
+     "m": 0
+    },
+    "unit": "°"
+   },
+   "options": [
+    "90",
+    "60",
+    "105",
+    "85",
+    "100"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-compound-interest-L4-0",
+   "category": "math",
+   "subtype": "math-money",
+   "difficulty": 4,
+   "question": "₹1000 is invested at 20% per year, compounded yearly. What is the total after 2 years?",
+   "correctAnswer": "1440",
+   "explanation": [
+    {
+     "text": "After year 1: 1000 × 120 ÷ 100 = 1200.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1000*120/100"
+      },
+      "expected": 1200
+     }
+    },
+    {
+     "text": "After year 2: 1200 × 120 ÷ 100 = 1440.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1000*120*120/10000"
+      },
+      "expected": 1440
+     }
+    }
+   ],
+   "solvingMethod": "Each year the interest is earned on the new total, so it grows faster than simple interest.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:compound-interest",
+   "data": {
+    "kind": "compound-interest",
+    "p": {
+     "principal": 1000,
+     "rate": 20,
+     "years": 2
+    }
+   },
+   "options": [
+    "440",
+    "1200",
+    "1400",
+    "1540",
+    "1440"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-compound-interest-L5-0",
+   "category": "math",
+   "subtype": "math-money",
+   "difficulty": 5,
+   "question": "₹8000 is invested at 20% per year, compounded yearly. What is the total after 2 years?",
+   "correctAnswer": "11520",
+   "explanation": [
+    {
+     "text": "After year 1: 8000 × 120 ÷ 100 = 9600.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "8000*120/100"
+      },
+      "expected": 9600
+     }
+    },
+    {
+     "text": "After year 2: 9600 × 120 ÷ 100 = 11520.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "8000*120*120/10000"
+      },
+      "expected": 11520
+     }
+    }
+   ],
+   "solvingMethod": "Each year the interest is earned on the new total, so it grows faster than simple interest.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:compound-interest",
+   "data": {
+    "kind": "compound-interest",
+    "p": {
+     "principal": 8000,
+     "rate": 20,
+     "years": 2
+    }
+   },
+   "options": [
+    "3520",
+    "9600",
+    "11520",
+    "11620",
+    "11200"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-consecutive-sum-L2-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 2,
+   "question": "3 consecutive whole numbers add up to 45. What is the smallest of them?",
+   "correctAnswer": "14",
+   "explanation": [
+    {
+     "text": "The middle of the run is the average: 45 ÷ 3 = 15.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "45/3"
+      },
+      "expected": 15
+     }
+    },
+    {
+     "text": "The smallest is 15 − 1 = 14.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "45/3-(3-1)/2"
+      },
+      "expected": 14
+     }
+    }
+   ],
+   "solvingMethod": "For consecutive numbers the average sits in the middle.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:consecutive-sum",
+   "data": {
+    "kind": "consecutive-sum",
+    "p": {
+     "k": 3,
+     "sum": 45
+    }
+   },
+   "options": [
+    "16",
+    "14",
+    "15",
+    "13"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-consecutive-sum-L3-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 3,
+   "question": "4 consecutive whole numbers add up to 238. What is the smallest of them?",
+   "correctAnswer": "58",
+   "explanation": [
+    {
+     "text": "The middle of the run is the average: 238 ÷ 4 = 59.5.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "238/4"
+      },
+      "expected": 59.5
+     }
+    },
+    {
+     "text": "The smallest is 59.5 − 1.5 = 58.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "238/4-(4-1)/2"
+      },
+      "expected": 58
+     }
+    }
+   ],
+   "solvingMethod": "For consecutive numbers the average sits in the middle.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:consecutive-sum",
+   "data": {
+    "kind": "consecutive-sum",
+    "p": {
+     "k": 4,
+     "sum": 238
+    }
+   },
+   "options": [
+    "59",
+    "61",
+    "58",
+    "60"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-consecutive-sum-L4-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 4,
+   "question": "5 consecutive whole numbers add up to 305. What is the smallest of them?",
+   "correctAnswer": "59",
+   "explanation": [
+    {
+     "text": "The middle of the run is the average: 305 ÷ 5 = 61.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "305/5"
+      },
+      "expected": 61
+     }
+    },
+    {
+     "text": "The smallest is 61 − 2 = 59.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "305/5-(5-1)/2"
+      },
+      "expected": 59
+     }
+    }
+   ],
+   "solvingMethod": "For consecutive numbers the average sits in the middle.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:consecutive-sum",
+   "data": {
+    "kind": "consecutive-sum",
+    "p": {
+     "k": 5,
+     "sum": 305
+    }
+   },
+   "options": [
+    "58",
+    "60",
+    "61",
+    "59",
+    "63"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-digit-reversal-L4-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 4,
+   "question": "The digits of a two-digit number add up to 10. Reversing its digits makes the number 18 larger. What is the number?",
+   "correctAnswer": "46",
+   "explanation": [
+    {
+     "text": "Reversing changes the number by 9 × (difference of digits), so the digits differ by 18 ÷ 9 = 2.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "18/9"
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "Digits 4 and 6: the tens digit is the smaller one, giving 46.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "10*4+6"
+      },
+      "expected": 46
+     }
+    }
+   ],
+   "solvingMethod": "Use the digit sum and digit difference together; the smaller digit is in the tens place if reversing increases it.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:digit-reversal",
+   "data": {
+    "kind": "digit-reversal",
+    "p": {
+     "digitSum": 10,
+     "increase": 18
+    }
+   },
+   "options": [
+    "55",
+    "46",
+    "64",
+    "47",
+    "37"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-digit-reversal-L5-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 5,
+   "question": "The digits of a two-digit number add up to 9. Reversing its digits makes the number 45 larger. What is the number?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "Reversing changes the number by 9 × (difference of digits), so the digits differ by 45 ÷ 9 = 5.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "45/9"
+      },
+      "expected": 5
+     }
+    },
+    {
+     "text": "Digits 2 and 7: the tens digit is the smaller one, giving 27.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "10*2+7"
+      },
+      "expected": 27
+     }
+    }
+   ],
+   "solvingMethod": "Use the digit sum and digit difference together; the smaller digit is in the tens place if reversing increases it.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:digit-reversal",
+   "data": {
+    "kind": "digit-reversal",
+    "p": {
+     "digitSum": 9,
+     "increase": 45
+    }
+   },
+   "options": [
+    "36",
+    "18",
+    "28",
+    "72",
+    "27"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-gcd-tiles-L3-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 3,
+   "question": "A floor measures 161 cm by 69 cm. What is the side of the largest square tile that covers it exactly, with no cutting?",
+   "correctAnswer": "23",
+   "explanation": [
+    {
+     "text": "The tile side must divide both 161 and 69; the largest such number is their highest common factor, 23.",
+     "check": {
+      "kind": "gcd",
+      "input": {
+       "a": 161,
+       "b": 69
+      },
+      "expected": 23
+     }
+    }
+   ],
+   "solvingMethod": "Find the highest common factor of the two sides.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:gcd-tiles",
+   "data": {
+    "kind": "gcd-tiles",
+    "p": {
+     "a": 161,
+     "b": 69
+    },
+    "unit": "cm"
+   },
+   "options": [
+    "23",
+    "24",
+    "11",
+    "69"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-gcd-tiles-L4-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 4,
+   "question": "A floor measures 24 cm by 40 cm. What is the side of the largest square tile that covers it exactly, with no cutting?",
+   "correctAnswer": "8",
+   "explanation": [
+    {
+     "text": "The tile side must divide both 24 and 40; the largest such number is their highest common factor, 8.",
+     "check": {
+      "kind": "gcd",
+      "input": {
+       "a": 24,
+       "b": 40
+      },
+      "expected": 8
+     }
+    }
+   ],
+   "solvingMethod": "Find the highest common factor of the two sides.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:gcd-tiles",
+   "data": {
+    "kind": "gcd-tiles",
+    "p": {
+     "a": 24,
+     "b": 40
+    },
+    "unit": "cm"
+   },
+   "options": [
+    "24",
+    "8",
+    "16",
+    "9",
+    "4"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-gcd-tiles-L5-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 5,
+   "question": "A floor measures 35 cm by 63 cm. What is the side of the largest square tile that covers it exactly, with no cutting?",
+   "correctAnswer": "7",
+   "explanation": [
+    {
+     "text": "The tile side must divide both 35 and 63; the largest such number is their highest common factor, 7.",
+     "check": {
+      "kind": "gcd",
+      "input": {
+       "a": 35,
+       "b": 63
+      },
+      "expected": 7
+     }
+    }
+   ],
+   "solvingMethod": "Find the highest common factor of the two sides.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:gcd-tiles",
+   "data": {
+    "kind": "gcd-tiles",
+    "p": {
+     "a": 35,
+     "b": 63
+    },
+    "unit": "cm"
+   },
+   "options": [
+    "8",
+    "3",
+    "7",
+    "14",
+    "35"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-handshakes-L2-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 2,
+   "question": "At a meeting, each of 9 people shakes hands once with every other person. How many handshakes are there?",
+   "correctAnswer": "36",
+   "explanation": [
+    {
+     "text": "Each person shakes 8 hands, but every handshake is counted twice."
+    },
+    {
+     "text": "9 × 8 ÷ 2 = 36.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*(9-1)/2"
+      },
+      "expected": 36
+     }
+    }
+   ],
+   "solvingMethod": "Count from one person, multiply, then halve to remove double counting.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:handshakes",
+   "data": {
+    "kind": "handshakes",
+    "p": {
+     "n": 9
+    }
+   },
+   "options": [
+    "81",
+    "45",
+    "72",
+    "36"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-handshakes-L3-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 3,
+   "question": "At a meeting, each of 4 people shakes hands once with every other person. How many handshakes are there?",
+   "correctAnswer": "6",
+   "explanation": [
+    {
+     "text": "Each person shakes 3 hands, but every handshake is counted twice."
+    },
+    {
+     "text": "4 × 3 ÷ 2 = 6.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "4*(4-1)/2"
+      },
+      "expected": 6
+     }
+    }
+   ],
+   "solvingMethod": "Count from one person, multiply, then halve to remove double counting.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:handshakes",
+   "data": {
+    "kind": "handshakes",
+    "p": {
+     "n": 4
+    }
+   },
+   "options": [
+    "5",
+    "12",
+    "6",
+    "10"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-inverse-proportion-L2-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 2,
+   "question": "9 workers can paint a building in 18 days. Working at the same rate, how many days would 6 workers take?",
+   "correctAnswer": "27",
+   "explanation": [
+    {
+     "text": "The job takes 9 × 18 = 162 worker-days.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*18"
+      },
+      "expected": 162
+     }
+    },
+    {
+     "text": "162 ÷ 6 = 27 days.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*18/6"
+      },
+      "expected": 27
+     }
+    }
+   ],
+   "solvingMethod": "More workers means fewer days: multiply to get the total work, then divide.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:inverse-proportion",
+   "data": {
+    "kind": "inverse-proportion",
+    "p": {
+     "w1": 9,
+     "d1": 18,
+     "w2": 6
+    },
+    "unit": "days"
+   },
+   "options": [
+    "27",
+    "26",
+    "12",
+    "28"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-inverse-proportion-L3-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 3,
+   "question": "9 workers can paint a building in 12 days. Working at the same rate, how many days would 12 workers take?",
+   "correctAnswer": "9",
+   "explanation": [
+    {
+     "text": "The job takes 9 × 12 = 108 worker-days.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*12"
+      },
+      "expected": 108
+     }
+    },
+    {
+     "text": "108 ÷ 12 = 9 days.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*12/12"
+      },
+      "expected": 9
+     }
+    }
+   ],
+   "solvingMethod": "More workers means fewer days: multiply to get the total work, then divide.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:inverse-proportion",
+   "data": {
+    "kind": "inverse-proportion",
+    "p": {
+     "w1": 9,
+     "d1": 12,
+     "w2": 12
+    },
+    "unit": "days"
+   },
+   "options": [
+    "9",
+    "16",
+    "10",
+    "8"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-inverse-proportion-L4-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 4,
+   "question": "3 workers can paint a building in 18 days. Working at the same rate, how many days would 6 workers take?",
+   "correctAnswer": "9",
+   "explanation": [
+    {
+     "text": "The job takes 3 × 18 = 54 worker-days.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3*18"
+      },
+      "expected": 54
+     }
+    },
+    {
+     "text": "54 ÷ 6 = 9 days.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3*18/6"
+      },
+      "expected": 9
+     }
+    }
+   ],
+   "solvingMethod": "More workers means fewer days: multiply to get the total work, then divide.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:inverse-proportion",
+   "data": {
+    "kind": "inverse-proportion",
+    "p": {
+     "w1": 3,
+     "d1": 18,
+     "w2": 6
+    },
+    "unit": "days"
+   },
+   "options": [
+    "9",
+    "36",
+    "8",
+    "10",
+    "15"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-lcm-meet-L3-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 3,
+   "question": "Two buses leave the station together. One leaves every 11 minutes, the other every 4 minutes. After how many minutes do they next leave together?",
+   "correctAnswer": "44",
+   "explanation": [
+    {
+     "text": "The highest common factor of 11 and 4 is 1.",
+     "check": {
+      "kind": "gcd",
+      "input": {
+       "a": 11,
+       "b": 4
+      },
+      "expected": 1
+     }
+    },
+    {
+     "text": "Least common multiple = 11 × 4 ÷ 1 = 44.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "11*4/1"
+      },
+      "expected": 44
+     }
+    }
+   ],
+   "solvingMethod": "Find the least common multiple of the two intervals.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:lcm-meet",
+   "data": {
+    "kind": "lcm-meet",
+    "p": {
+     "a": 11,
+     "b": 4
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "45",
+    "15",
+    "44",
+    "22"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-lcm-meet-L4-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 4,
+   "question": "Two buses leave the station together. One leaves every 14 minutes, the other every 8 minutes. After how many minutes do they next leave together?",
+   "correctAnswer": "56",
+   "explanation": [
+    {
+     "text": "The highest common factor of 14 and 8 is 2.",
+     "check": {
+      "kind": "gcd",
+      "input": {
+       "a": 14,
+       "b": 8
+      },
+      "expected": 2
+     }
+    },
+    {
+     "text": "Least common multiple = 14 × 8 ÷ 2 = 56.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "14*8/2"
+      },
+      "expected": 56
+     }
+    }
+   ],
+   "solvingMethod": "Find the least common multiple of the two intervals.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:lcm-meet",
+   "data": {
+    "kind": "lcm-meet",
+    "p": {
+     "a": 14,
+     "b": 8
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "112",
+    "22",
+    "28",
+    "58",
+    "56"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-meeting-time-L3-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 3,
+   "question": "Two trains start 140 km apart and travel towards each other at 45 km/h and 25 km/h. After how many minutes do they meet?",
+   "correctAnswer": "120",
+   "explanation": [
+    {
+     "text": "They close the gap at 45 + 25 = 70 km/h.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "45+25"
+      },
+      "expected": 70
+     }
+    },
+    {
+     "text": "Time = 140 × 60 ÷ 70 = 120 minutes.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "140*60/(45+25)"
+      },
+      "expected": 120
+     }
+    }
+   ],
+   "solvingMethod": "Moving towards each other, add the speeds.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:meeting-time",
+   "data": {
+    "kind": "meeting-time",
+    "p": {
+     "d": 140,
+     "v1": 45,
+     "v2": 25
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "135",
+    "420",
+    "120",
+    "105"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-meeting-time-L4-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 4,
+   "question": "Two trains start 55 km apart and travel towards each other at 20 km/h and 35 km/h. After how many minutes do they meet?",
+   "correctAnswer": "60",
+   "explanation": [
+    {
+     "text": "They close the gap at 20 + 35 = 55 km/h.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "20+35"
+      },
+      "expected": 55
+     }
+    },
+    {
+     "text": "Time = 55 × 60 ÷ 55 = 60 minutes.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "55*60/(20+35)"
+      },
+      "expected": 60
+     }
+    }
+   ],
+   "solvingMethod": "Moving towards each other, add the speeds.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:meeting-time",
+   "data": {
+    "kind": "meeting-time",
+    "p": {
+     "d": 55,
+     "v1": 20,
+     "v2": 35
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "220",
+    "60",
+    "45",
+    "94",
+    "75"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-mixture-L4-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 4,
+   "question": "20 litres of 20% juice is mixed with 30 litres of 90% juice. What percentage of the mixture is juice?",
+   "correctAnswer": "62",
+   "explanation": [
+    {
+     "text": "Pure juice: 20 × 20% + 30 × 90% = 31 litres.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(20*20+30*90)/100"
+      },
+      "expected": 31
+     }
+    },
+    {
+     "text": "Out of 50 litres: 62%.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(20*20+30*90)/(20+30)"
+      },
+      "expected": 62
+     }
+    }
+   ],
+   "solvingMethod": "Find the amount of pure juice in each part, add, then divide by the total volume.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:mixture",
+   "data": {
+    "kind": "mixture",
+    "p": {
+     "v1": 20,
+     "c1": 20,
+     "v2": 30,
+     "c2": 90
+    },
+    "unit": "%"
+   },
+   "options": [
+    "67",
+    "62",
+    "55",
+    "110",
+    "57"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-mixture-L5-0",
+   "category": "math",
+   "subtype": "math-average",
+   "difficulty": 5,
+   "question": "20 litres of 80% juice is mixed with 30 litres of 90% juice. What percentage of the mixture is juice?",
+   "correctAnswer": "86",
+   "explanation": [
+    {
+     "text": "Pure juice: 20 × 80% + 30 × 90% = 43 litres.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(20*80+30*90)/100"
+      },
+      "expected": 43
+     }
+    },
+    {
+     "text": "Out of 50 litres: 86%.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(20*80+30*90)/(20+30)"
+      },
+      "expected": 86
+     }
+    }
+   ],
+   "solvingMethod": "Find the amount of pure juice in each part, add, then divide by the total volume.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:mixture",
+   "data": {
+    "kind": "mixture",
+    "p": {
+     "v1": 20,
+     "c1": 80,
+     "v2": 30,
+     "c2": 90
+    },
+    "unit": "%"
+   },
+   "options": [
+    "86",
+    "170",
+    "85",
+    "81",
+    "91"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-percent-change-L2-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 2,
+   "question": "A price changes from ₹200 to ₹250. By what percentage did it rise?",
+   "correctAnswer": "25",
+   "explanation": [
+    {
+     "text": "The change is 50.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "50"
+      },
+      "expected": 50
+     }
+    },
+    {
+     "text": "As a share of the original price: 50 ÷ 200 × 100 = 25%.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "50*100/200"
+      },
+      "expected": 25
+     }
+    }
+   ],
+   "solvingMethod": "Divide the change by the ORIGINAL value, not the new one.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:percent-change",
+   "data": {
+    "kind": "percent-change",
+    "p": {
+     "old": 200,
+     "now": 250
+    },
+    "unit": "%"
+   },
+   "options": [
+    "20",
+    "30",
+    "25",
+    "50"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-percent-change-L3-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 3,
+   "question": "A price changes from ₹80 to ₹112. By what percentage did it rise?",
+   "correctAnswer": "40",
+   "explanation": [
+    {
+     "text": "The change is 32.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "32"
+      },
+      "expected": 32
+     }
+    },
+    {
+     "text": "As a share of the original price: 32 ÷ 80 × 100 = 40%.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "32*100/80"
+      },
+      "expected": 40
+     }
+    }
+   ],
+   "solvingMethod": "Divide the change by the ORIGINAL value, not the new one.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:percent-change",
+   "data": {
+    "kind": "percent-change",
+    "p": {
+     "old": 80,
+     "now": 112
+    },
+    "unit": "%"
+   },
+   "options": [
+    "40",
+    "45",
+    "35",
+    "32"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-percent-of-L1-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 1,
+   "question": "What is 25% of 200?",
+   "correctAnswer": "50",
+   "explanation": [
+    {
+     "text": "25% means 25 out of every 100."
+    },
+    {
+     "text": "25 × 200 ÷ 100 = 50.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "25*200/100"
+      },
+      "expected": 50
+     }
+    }
+   ],
+   "solvingMethod": "Multiply by the percentage, then divide by 100.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:percent-of",
+   "data": {
+    "kind": "percent-of",
+    "p": {
+     "pct": 25,
+     "n": 200
+    }
+   },
+   "options": [
+    "100",
+    "50",
+    "150",
+    "500"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "math-percent-of-L2-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 2,
+   "question": "What is 5% of 480?",
+   "correctAnswer": "24",
+   "explanation": [
+    {
+     "text": "5% means 5 out of every 100."
+    },
+    {
+     "text": "5 × 480 ÷ 100 = 24.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "5*480/100"
+      },
+      "expected": 24
+     }
+    }
+   ],
+   "solvingMethod": "Multiply by the percentage, then divide by 100.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:percent-of",
+   "data": {
+    "kind": "percent-of",
+    "p": {
+     "pct": 5,
+     "n": 480
+    }
+   },
+   "options": [
+    "48",
+    "34",
+    "24",
+    "240"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-probability-one-L2-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 2,
+   "question": "A bag holds 6 red, 3 blue and 4 green marbles. One is picked at random. What is the probability that it is red? (Simplest fraction.)",
+   "correctAnswer": "6/13",
+   "explanation": [
+    {
+     "text": "There are 13 marbles and 6 are red.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "6+3+4"
+      },
+      "expected": 13
+     }
+    },
+    {
+     "text": "As a fraction in simplest form: 6/13.",
+     "check": {
+      "kind": "fraction",
+      "input": {
+       "num": 6,
+       "den": 13
+      },
+      "expected": "6/13"
+     }
+    }
+   ],
+   "solvingMethod": "Favourable outcomes ÷ all outcomes, then simplify.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:probability-one",
+   "data": {
+    "kind": "probability-one",
+    "p": {
+     "red": 6,
+     "blue": 3,
+     "green": 4
+    }
+   },
+   "options": [
+    "6/7",
+    "6/13",
+    "3/13",
+    "1/3"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-probability-one-L3-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 3,
+   "question": "A bag holds 7 red, 2 blue and 7 green marbles. One is picked at random. What is the probability that it is red? (Simplest fraction.)",
+   "correctAnswer": "7/16",
+   "explanation": [
+    {
+     "text": "There are 16 marbles and 7 are red.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "7+2+7"
+      },
+      "expected": 16
+     }
+    },
+    {
+     "text": "As a fraction in simplest form: 7/16.",
+     "check": {
+      "kind": "fraction",
+      "input": {
+       "num": 7,
+       "den": 16
+      },
+      "expected": "7/16"
+     }
+    }
+   ],
+   "solvingMethod": "Favourable outcomes ÷ all outcomes, then simplify.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:probability-one",
+   "data": {
+    "kind": "probability-one",
+    "p": {
+     "red": 7,
+     "blue": 2,
+     "green": 7
+    }
+   },
+   "options": [
+    "1/2",
+    "7/16",
+    "9/16",
+    "1/8"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-probability-two-L4-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 4,
+   "question": "A box holds 4 red and 4 blue counters. Two are taken out at random, without putting the first back. What is the probability that both are red? (Simplest fraction.)",
+   "correctAnswer": "3/14",
+   "explanation": [
+    {
+     "text": "First red: 4/8. Then 3 red remain out of 7."
+    },
+    {
+     "text": "Multiply: 4/8 × 3/7.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "4*(4-1)"
+      },
+      "expected": 12
+     }
+    },
+    {
+     "text": "As a fraction in simplest form: 3/14.",
+     "check": {
+      "kind": "fraction",
+      "input": {
+       "num": 12,
+       "den": 56
+      },
+      "expected": "3/14"
+     }
+    }
+   ],
+   "solvingMethod": "Without replacement, the second draw has one fewer of everything.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:probability-two",
+   "data": {
+    "kind": "probability-two",
+    "p": {
+     "red": 4,
+     "blue": 4
+    }
+   },
+   "options": [
+    "1/2",
+    "3/14",
+    "3/7",
+    "1/4",
+    "3/16"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-probability-two-L5-0",
+   "category": "math",
+   "subtype": "math-counting",
+   "difficulty": 5,
+   "question": "A box holds 3 red and 2 blue counters. Two are taken out at random, without putting the first back. What is the probability that both are red? (Simplest fraction.)",
+   "correctAnswer": "3/10",
+   "explanation": [
+    {
+     "text": "First red: 3/5. Then 2 red remain out of 4."
+    },
+    {
+     "text": "Multiply: 3/5 × 2/4.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "3*(3-1)"
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "As a fraction in simplest form: 3/10.",
+     "check": {
+      "kind": "fraction",
+      "input": {
+       "num": 6,
+       "den": 20
+      },
+      "expected": "3/10"
+     }
+    }
+   ],
+   "solvingMethod": "Without replacement, the second draw has one fewer of everything.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:probability-two",
+   "data": {
+    "kind": "probability-two",
+    "p": {
+     "red": 3,
+     "blue": 2
+    }
+   },
+   "options": [
+    "1/2",
+    "2/5",
+    "3/10",
+    "6/25",
+    "9/25"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-profit-percent-L2-0",
+   "category": "math",
+   "subtype": "math-money",
+   "difficulty": 2,
+   "question": "A shop buys a lamp for ₹100 and sells it for ₹110. What is the profit as a percentage of the cost?",
+   "correctAnswer": "10",
+   "explanation": [
+    {
+     "text": "Profit = 110 − 100 = 10.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "110-100"
+      },
+      "expected": 10
+     }
+    },
+    {
+     "text": "10 ÷ 100 × 100 = 10%.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(110-100)*100/100"
+      },
+      "expected": 10
+     }
+    }
+   ],
+   "solvingMethod": "Profit percentage is measured against the cost price.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:profit-percent",
+   "data": {
+    "kind": "profit-percent",
+    "p": {
+     "cost": 100,
+     "sell": 110
+    },
+    "unit": "%"
+   },
+   "options": [
+    "9",
+    "15",
+    "5",
+    "10"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-profit-percent-L3-0",
+   "category": "math",
+   "subtype": "math-money",
+   "difficulty": 3,
+   "question": "A shop buys a lamp for ₹275 and sells it for ₹330. What is the profit as a percentage of the cost?",
+   "correctAnswer": "20",
+   "explanation": [
+    {
+     "text": "Profit = 330 − 275 = 55.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "330-275"
+      },
+      "expected": 55
+     }
+    },
+    {
+     "text": "55 ÷ 275 × 100 = 20%.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(330-275)*100/275"
+      },
+      "expected": 20
+     }
+    }
+   ],
+   "solvingMethod": "Profit percentage is measured against the cost price.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:profit-percent",
+   "data": {
+    "kind": "profit-percent",
+    "p": {
+     "cost": 275,
+     "sell": 330
+    },
+    "unit": "%"
+   },
+   "options": [
+    "20",
+    "15",
+    "25",
+    "55"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-ratio-scale-L1-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 1,
+   "question": "A recipe for 5 people uses 200 g of flour. How much flour is needed for 8 people?",
+   "correctAnswer": "320",
+   "explanation": [
+    {
+     "text": "For one person: 200 ÷ 5."
+    },
+    {
+     "text": "For 8 people: 200 × 8 ÷ 5 = 320.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "200*8/5"
+      },
+      "expected": 320
+     }
+    }
+   ],
+   "solvingMethod": "Scale to one serving first, then up to the new number.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:ratio-scale",
+   "data": {
+    "kind": "ratio-scale",
+    "p": {
+     "base": 5,
+     "amount": 200,
+     "servings": 8
+    },
+    "unit": "g"
+   },
+   "options": [
+    "230",
+    "345",
+    "320",
+    "295"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "math-ratio-scale-L2-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 2,
+   "question": "A recipe for 2 people uses 175 g of flour. How much flour is needed for 8 people?",
+   "correctAnswer": "700",
+   "explanation": [
+    {
+     "text": "For one person: 175 ÷ 2."
+    },
+    {
+     "text": "For 8 people: 175 × 8 ÷ 2 = 700.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "175*8/2"
+      },
+      "expected": 700
+     }
+    }
+   ],
+   "solvingMethod": "Scale to one serving first, then up to the new number.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:ratio-scale",
+   "data": {
+    "kind": "ratio-scale",
+    "p": {
+     "base": 2,
+     "amount": 175,
+     "servings": 8
+    },
+    "unit": "g"
+   },
+   "options": [
+    "235",
+    "675",
+    "700",
+    "725"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-ratio-share-L1-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 1,
+   "question": "₹720 is shared between Asha and Ben in the ratio 5 : 1. How much does Asha get?",
+   "correctAnswer": "600",
+   "explanation": [
+    {
+     "text": "There are 5 + 1 = 6 equal parts.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "5+1"
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "One part is 720 ÷ 6 = 120.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "720/6"
+      },
+      "expected": 120
+     }
+    },
+    {
+     "text": "Asha gets 5 parts: 600.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "720/6*5"
+      },
+      "expected": 600
+     }
+    }
+   ],
+   "solvingMethod": "Add the ratio numbers to find the number of parts, find one part, then multiply.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:ratio-share",
+   "data": {
+    "kind": "ratio-share",
+    "p": {
+     "total": 720,
+     "a": 5,
+     "b": 1
+    }
+   },
+   "options": [
+    "360",
+    "720",
+    "600",
+    "120"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "math-ratio-share-L2-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 2,
+   "question": "₹270 is shared between Asha and Ben in the ratio 4 : 5. How much does Asha get?",
+   "correctAnswer": "120",
+   "explanation": [
+    {
+     "text": "There are 4 + 5 = 9 equal parts.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "4+5"
+      },
+      "expected": 9
+     }
+    },
+    {
+     "text": "One part is 270 ÷ 9 = 30.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "270/9"
+      },
+      "expected": 30
+     }
+    },
+    {
+     "text": "Asha gets 4 parts: 120.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "270/9*4"
+      },
+      "expected": 120
+     }
+    }
+   ],
+   "solvingMethod": "Add the ratio numbers to find the number of parts, find one part, then multiply.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:ratio-share",
+   "data": {
+    "kind": "ratio-share",
+    "p": {
+     "total": 270,
+     "a": 4,
+     "b": 5
+    }
+   },
+   "options": [
+    "240",
+    "120",
+    "135",
+    "150"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-ratio-share-L3-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 3,
+   "question": "₹882 is shared between Asha and Ben in the ratio 5 : 4. How much does Asha get?",
+   "correctAnswer": "490",
+   "explanation": [
+    {
+     "text": "There are 5 + 4 = 9 equal parts.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "5+4"
+      },
+      "expected": 9
+     }
+    },
+    {
+     "text": "One part is 882 ÷ 9 = 98.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "882/9"
+      },
+      "expected": 98
+     }
+    },
+    {
+     "text": "Asha gets 5 parts: 490.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "882/9*5"
+      },
+      "expected": 490
+     }
+    }
+   ],
+   "solvingMethod": "Add the ratio numbers to find the number of parts, find one part, then multiply.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:ratio-share",
+   "data": {
+    "kind": "ratio-share",
+    "p": {
+     "total": 882,
+     "a": 5,
+     "b": 4
+    }
+   },
+   "options": [
+    "588",
+    "490",
+    "784",
+    "441"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-rectangle-area-L1-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 1,
+   "question": "A rectangle has a perimeter of 30 cm and a length of 9 cm. What is its area?",
+   "correctAnswer": "54",
+   "explanation": [
+    {
+     "text": "Length + width = 30 ÷ 2 = 15, so the width is 6.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "30/2-9"
+      },
+      "expected": 6
+     }
+    },
+    {
+     "text": "Area = 9 × 6 = 54.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "9*(30/2-9)"
+      },
+      "expected": 54
+     }
+    }
+   ],
+   "solvingMethod": "Half the perimeter is length + width.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:rectangle-area",
+   "data": {
+    "kind": "rectangle-area",
+    "p": {
+     "perimeter": 30,
+     "length": 9
+    },
+    "unit": "cm²"
+   },
+   "options": [
+    "54",
+    "30",
+    "270",
+    "135"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "math-rectangle-area-L2-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 2,
+   "question": "A rectangle has a perimeter of 54 cm and a length of 16 cm. What is its area?",
+   "correctAnswer": "176",
+   "explanation": [
+    {
+     "text": "Length + width = 54 ÷ 2 = 27, so the width is 11.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "54/2-16"
+      },
+      "expected": 11
+     }
+    },
+    {
+     "text": "Area = 16 × 11 = 176.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "16*(54/2-16)"
+      },
+      "expected": 176
+     }
+    }
+   ],
+   "solvingMethod": "Half the perimeter is length + width.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:rectangle-area",
+   "data": {
+    "kind": "rectangle-area",
+    "p": {
+     "perimeter": 54,
+     "length": 16
+    },
+    "unit": "cm²"
+   },
+   "options": [
+    "864",
+    "54",
+    "432",
+    "176"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-rectangle-area-L3-0",
+   "category": "math",
+   "subtype": "math-geometry-time",
+   "difficulty": 3,
+   "question": "A rectangle has a perimeter of 46 cm and a length of 18 cm. What is its area?",
+   "correctAnswer": "90",
+   "explanation": [
+    {
+     "text": "Length + width = 46 ÷ 2 = 23, so the width is 5.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "46/2-18"
+      },
+      "expected": 5
+     }
+    },
+    {
+     "text": "Area = 18 × 5 = 90.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "18*(46/2-18)"
+      },
+      "expected": 90
+     }
+    }
+   ],
+   "solvingMethod": "Half the perimeter is length + width.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:rectangle-area",
+   "data": {
+    "kind": "rectangle-area",
+    "p": {
+     "perimeter": 46,
+     "length": 18
+    },
+    "unit": "cm²"
+   },
+   "options": [
+    "90",
+    "414",
+    "108",
+    "828"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-reverse-percent-L3-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 3,
+   "question": "After a 50% increase, a bill is ₹495. What was it before the increase?",
+   "correctAnswer": "330",
+   "explanation": [
+    {
+     "text": "The new bill is 150% of the original."
+    },
+    {
+     "text": "Original = 495 × 100 ÷ 150 = 330.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "495*100/150"
+      },
+      "expected": 330
+     }
+    }
+   ],
+   "solvingMethod": "Divide by (100 + increase)%, not subtract the percentage of the new amount.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:reverse-percent",
+   "data": {
+    "kind": "reverse-percent",
+    "p": {
+     "after": 495,
+     "pct": 50
+    }
+   },
+   "options": [
+    "330",
+    "445",
+    "320",
+    "340"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-reverse-percent-L4-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 4,
+   "question": "After a 50% increase, a bill is ₹570. What was it before the increase?",
+   "correctAnswer": "380",
+   "explanation": [
+    {
+     "text": "The new bill is 150% of the original."
+    },
+    {
+     "text": "Original = 570 × 100 ÷ 150 = 380.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "570*100/150"
+      },
+      "expected": 380
+     }
+    }
+   ],
+   "solvingMethod": "Divide by (100 + increase)%, not subtract the percentage of the new amount.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:reverse-percent",
+   "data": {
+    "kind": "reverse-percent",
+    "p": {
+     "after": 570,
+     "pct": 50
+    }
+   },
+   "options": [
+    "520",
+    "285",
+    "380",
+    "390",
+    "370"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-simple-interest-L2-0",
+   "category": "math",
+   "subtype": "math-money",
+   "difficulty": 2,
+   "question": "₹2000 is invested at 5% simple interest per year. How much interest is earned in 6 years?",
+   "correctAnswer": "600",
+   "explanation": [
+    {
+     "text": "Each year earns 2000 × 5 ÷ 100 = 100.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2000*5/100"
+      },
+      "expected": 100
+     }
+    },
+    {
+     "text": "Over 6 years: 600.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2000*5*6/100"
+      },
+      "expected": 600
+     }
+    }
+   ],
+   "solvingMethod": "Simple interest = principal × rate × years ÷ 100.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:simple-interest",
+   "data": {
+    "kind": "simple-interest",
+    "p": {
+     "principal": 2000,
+     "rate": 5,
+     "years": 6
+    }
+   },
+   "options": [
+    "600",
+    "100",
+    "500",
+    "700"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-simple-interest-L3-0",
+   "category": "math",
+   "subtype": "math-money",
+   "difficulty": 3,
+   "question": "₹2900 is invested at 8% simple interest per year. How much interest is earned in 2 years?",
+   "correctAnswer": "464",
+   "explanation": [
+    {
+     "text": "Each year earns 2900 × 8 ÷ 100 = 232.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2900*8/100"
+      },
+      "expected": 232
+     }
+    },
+    {
+     "text": "Over 2 years: 464.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "2900*8*2/100"
+      },
+      "expected": 464
+     }
+    }
+   ],
+   "solvingMethod": "Simple interest = principal × rate × years ÷ 100.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:simple-interest",
+   "data": {
+    "kind": "simple-interest",
+    "p": {
+     "principal": 2900,
+     "rate": 8,
+     "years": 2
+    }
+   },
+   "options": [
+    "696",
+    "232",
+    "3364",
+    "464"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-successive-percent-L4-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 4,
+   "question": "A ₹1500 item is marked up by 10%, then the new price is reduced by 50%. What is the final price?",
+   "correctAnswer": "825",
+   "explanation": [
+    {
+     "text": "After the 10% rise: 1500 × 110 ÷ 100 = 1650.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1500*110/100"
+      },
+      "expected": 1650
+     }
+    },
+    {
+     "text": "After the 50% cut: 1650 × 50 ÷ 100 = 825.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1500*110*50/10000"
+      },
+      "expected": 825
+     }
+    }
+   ],
+   "solvingMethod": "Apply each percentage to the price at that moment; percentages do not simply add.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:successive-percent",
+   "data": {
+    "kind": "successive-percent",
+    "p": {
+     "price": 1500,
+     "up": 10,
+     "down": 50
+    }
+   },
+   "options": [
+    "900",
+    "1500",
+    "1650",
+    "825",
+    "835"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-successive-percent-L5-0",
+   "category": "math",
+   "subtype": "math-percent",
+   "difficulty": 5,
+   "question": "A ₹1000 item is marked up by 20%, then the new price is reduced by 25%. What is the final price?",
+   "correctAnswer": "900",
+   "explanation": [
+    {
+     "text": "After the 20% rise: 1000 × 120 ÷ 100 = 1200.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1000*120/100"
+      },
+      "expected": 1200
+     }
+    },
+    {
+     "text": "After the 25% cut: 1200 × 75 ÷ 100 = 900.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1000*120*75/10000"
+      },
+      "expected": 900
+     }
+    }
+   ],
+   "solvingMethod": "Apply each percentage to the price at that moment; percentages do not simply add.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:successive-percent",
+   "data": {
+    "kind": "successive-percent",
+    "p": {
+     "price": 1000,
+     "up": 20,
+     "down": 25
+    }
+   },
+   "options": [
+    "1200",
+    "900",
+    "950",
+    "1000",
+    "910"
+   ],
+   "timeLimit": 150
+  },
+  {
+   "id": "math-sum-difference-L1-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 1,
+   "question": "Two numbers add up to 101 and differ by 75. What is the larger number?",
+   "correctAnswer": "88",
+   "explanation": [
+    {
+     "text": "Larger = (sum + difference) ÷ 2 = (101 + 75) ÷ 2 = 88.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(101+75)/2"
+      },
+      "expected": 88
+     }
+    }
+   ],
+   "solvingMethod": "Adding the sum and the difference gives twice the larger number.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:sum-difference",
+   "data": {
+    "kind": "sum-difference",
+    "p": {
+     "sum": 101,
+     "diff": 75
+    }
+   },
+   "options": [
+    "51",
+    "89",
+    "88",
+    "75"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "math-sum-difference-L2-0",
+   "category": "math",
+   "subtype": "math-algebra",
+   "difficulty": 2,
+   "question": "Two numbers add up to 54 and differ by 36. What is the larger number?",
+   "correctAnswer": "45",
+   "explanation": [
+    {
+     "text": "Larger = (sum + difference) ÷ 2 = (54 + 36) ÷ 2 = 45.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "(54+36)/2"
+      },
+      "expected": 45
+     }
+    }
+   ],
+   "solvingMethod": "Adding the sum and the difference gives twice the larger number.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:sum-difference",
+   "data": {
+    "kind": "sum-difference",
+    "p": {
+     "sum": 54,
+     "diff": 36
+    }
+   },
+   "options": [
+    "9",
+    "45",
+    "27",
+    "36"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-travel-time-L1-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 1,
+   "question": "A bus travels 10 km at a steady 30 km/h. How many minutes does the journey take?",
+   "correctAnswer": "20",
+   "explanation": [
+    {
+     "text": "Time = distance ÷ speed = 10 ÷ 30 hours."
+    },
+    {
+     "text": "In minutes: 10 × 60 ÷ 30 = 20.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "10*60/30"
+      },
+      "expected": 20
+     }
+    }
+   ],
+   "solvingMethod": "Time = distance ÷ speed; convert hours to minutes at the end.",
+   "estimatedDifficulty": 1,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:travel-time",
+   "data": {
+    "kind": "travel-time",
+    "p": {
+     "dist": 10,
+     "speed": 30
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "10",
+    "33",
+    "20",
+    "30"
+   ],
+   "timeLimit": 75
+  },
+  {
+   "id": "math-travel-time-L2-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 2,
+   "question": "A bus travels 135 km at a steady 90 km/h. How many minutes does the journey take?",
+   "correctAnswer": "90",
+   "explanation": [
+    {
+     "text": "Time = distance ÷ speed = 135 ÷ 90 hours."
+    },
+    {
+     "text": "In minutes: 135 × 60 ÷ 90 = 90.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "135*60/90"
+      },
+      "expected": 90
+     }
+    }
+   ],
+   "solvingMethod": "Time = distance ÷ speed; convert hours to minutes at the end.",
+   "estimatedDifficulty": 2,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:travel-time",
+   "data": {
+    "kind": "travel-time",
+    "p": {
+     "dist": 135,
+     "speed": 90
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "80",
+    "100",
+    "135",
+    "90"
+   ],
+   "timeLimit": 90
+  },
+  {
+   "id": "math-work-together-L3-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 3,
+   "question": "One pipe fills a tank in 3 hours; another fills it in 12 hours. Working together, how many minutes do they take?",
+   "correctAnswer": "144",
+   "explanation": [
+    {
+     "text": "Each hour they fill 1/3 + 1/12 of the tank.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1/3+1/12"
+      },
+      "expected": 0.41666666666666663
+     }
+    },
+    {
+     "text": "Time = 1 ÷ (1/3 + 1/12) hours = 144 minutes.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "60*3*12/(3+12)"
+      },
+      "expected": 144
+     }
+    }
+   ],
+   "solvingMethod": "Add the rates (fractions of the job per hour), then invert.",
+   "estimatedDifficulty": 3,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:work-together",
+   "data": {
+    "kind": "work-together",
+    "p": {
+     "a": 3,
+     "b": 12
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "450",
+    "144",
+    "180",
+    "115"
+   ],
+   "timeLimit": 105
+  },
+  {
+   "id": "math-work-together-L4-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 4,
+   "question": "One pipe fills a tank in 2 hours; another fills it in 4 hours. Working together, how many minutes do they take?",
+   "correctAnswer": "80",
+   "explanation": [
+    {
+     "text": "Each hour they fill 1/2 + 1/4 of the tank.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1/2+1/4"
+      },
+      "expected": 0.75
+     }
+    },
+    {
+     "text": "Time = 1 ÷ (1/2 + 1/4) hours = 80 minutes.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "60*2*4/(2+4)"
+      },
+      "expected": 80
+     }
+    }
+   ],
+   "solvingMethod": "Add the rates (fractions of the job per hour), then invert.",
+   "estimatedDifficulty": 4,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:work-together",
+   "data": {
+    "kind": "work-together",
+    "p": {
+     "a": 2,
+     "b": 4
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "80",
+    "120",
+    "64",
+    "180",
+    "92"
+   ],
+   "timeLimit": 120
+  },
+  {
+   "id": "math-work-together-L5-0",
+   "category": "math",
+   "subtype": "math-ratio-rate",
+   "difficulty": 5,
+   "question": "One pipe fills a tank in 3 hours; another fills it in 12 hours. Working together, how many minutes do they take?",
+   "correctAnswer": "144",
+   "explanation": [
+    {
+     "text": "Each hour they fill 1/3 + 1/12 of the tank.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "1/3+1/12"
+      },
+      "expected": 0.41666666666666663
+     }
+    },
+    {
+     "text": "Time = 1 ÷ (1/3 + 1/12) hours = 144 minutes.",
+     "check": {
+      "kind": "expr",
+      "input": {
+       "expr": "60*3*12/(3+12)"
+      },
+      "expected": 144
+     }
+    }
+   ],
+   "solvingMethod": "Add the rates (fractions of the job per hour), then invert.",
+   "estimatedDifficulty": 5,
+   "validationStatus": "validated",
+   "signature": "math:word-problem:work-together",
+   "data": {
+    "kind": "work-together",
+    "p": {
+     "a": 3,
+     "b": 12
+    },
+    "unit": "minutes"
+   },
+   "options": [
+    "180",
+    "450",
+    "156",
+    "115",
+    "144"
+   ],
+   "timeLimit": 150
+  }
+ ]
+}
