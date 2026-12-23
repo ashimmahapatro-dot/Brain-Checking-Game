@@ -43,12 +43,30 @@ function defaultCtx(): ToneContext | null {
   return shared;
 }
 
+const needsResume = (state: string) => state === 'suspended' || state === 'interrupted';
+
+/**
+ * Creates or wakes the audio context. Call it synchronously inside the tap that
+ * submits an answer: iOS Safari only lets audio start from a user gesture, and
+ * the tone itself plays later, after the answer is saved.
+ */
+export function unlockAudio(getCtx: () => ToneContext | null = defaultCtx): boolean {
+  try {
+    const ctx = getCtx();
+    if (!ctx) return false;
+    if (needsResume(ctx.state)) void ctx.resume().catch(() => {});
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /** Plays the notes back to back with a soft envelope. False when audio is unavailable or fails. */
 export function playNotes(notes: readonly number[], getCtx: () => ToneContext | null = defaultCtx): boolean {
   try {
     const ctx = getCtx();
     if (!ctx) return false;
-    if (ctx.state === 'suspended') void ctx.resume().catch(() => {});
+    if (needsResume(ctx.state)) void ctx.resume().catch(() => {});
     const t0 = ctx.currentTime + 0.01;
     notes.forEach((freq, i) => {
       const start = t0 + i * NOTE_S;

@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import type { EffectPrefs } from '@/domain/feedback';
 import { isFreeEntry, judge, timeLimitMs } from '@/domain/session';
 import { LEVEL_NAMES, type AnswerOutcome, type Level, type Puzzle } from '@/domain/types';
-import { playFeedback } from '@/lib/feedbackFx';
+import { playFeedback, unlockAudio } from '@/lib/feedbackFx';
 import { Burst } from './Burst';
 import { hasStudy, optionVisual, promptOf, Stimulus, Study } from './Stimulus';
 
@@ -89,12 +89,14 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, eff
     (kind: 'answer' | 'skip' | 'timeout', response?: string) => {
       if (submitted.current) return;
       submitted.current = true;
+      // Start audio inside the tap (iOS); a timeout has no tap, so it relies on an earlier one.
+      if (effects?.sound && kind !== 'timeout') unlockAudio();
       const ms = performance.now() - started.current;
       const outcome: AnswerOutcome = kind === 'skip' ? 'skip' : kind === 'timeout' ? 'timeout' : judge(puzzle, response ?? '');
       pending.current = { outcome, ms };
       void save();
     },
-    [puzzle, save],
+    [puzzle, save, effects],
   );
 
   const beginAnswer = useCallback(() => {

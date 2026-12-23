@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { EffectPrefs } from '@/domain/feedback';
-import { playFeedback, playNotes, vibrate, type ToneContext } from '@/lib/feedbackFx';
+import { playFeedback, playNotes, unlockAudio, vibrate, type ToneContext } from '@/lib/feedbackFx';
 
 /** Records what a real AudioContext would be asked to play. */
 function fakeCtx(state: 'running' | 'suspended' = 'running') {
@@ -90,4 +90,22 @@ describe('playFeedback', () => {
   it('correct: chime for the run, no vibration', () => expect(run('correct', 1, ON)).toEqual({ freqs: [523.25, 659.25], vib: [] }));
   it('skip: nothing', () => expect(run('skip', 0, ON)).toEqual({ freqs: [], vib: [] }));
   it('sound off still vibrates on a mistake', () => expect(run('wrong', 0, { ...ON, sound: false })).toEqual({ freqs: [], vib: [60] }));
+});
+
+describe('unlockAudio (iOS Safari needs audio started inside the tap)', () => {
+  it('creates the context and resumes it when suspended', () => {
+    const { ctx, rec } = fakeCtx('suspended');
+    let made = 0;
+    expect(unlockAudio(() => (made++, ctx))).toBe(true);
+    expect(made).toBe(1);
+    expect(rec.resumed).toBe(1);
+  });
+  it("also resumes iOS's 'interrupted' state", () => {
+    const { ctx, rec } = fakeCtx();
+    (ctx as { state: string }).state = 'interrupted';
+    unlockAudio(() => ctx);
+    playNotes([440], () => ctx);
+    expect(rec.resumed).toBe(2);
+  });
+  it('returns false without audio support', () => expect(unlockAudio(() => null)).toBe(false));
 });

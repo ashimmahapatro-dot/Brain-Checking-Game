@@ -76,7 +76,8 @@ export const V1_VALIDATORS: ValidatorMap = {
     r.optionsCount >= 0 &&
     isNum(r.responseMs) &&
     r.responseMs >= 0 &&
-    isNum(r.timestamp),
+    isNum(r.timestamp) &&
+    (r.review === undefined || r.review === true),
   sessions: (r) =>
     isObj(r) &&
     isStr(r.id) &&

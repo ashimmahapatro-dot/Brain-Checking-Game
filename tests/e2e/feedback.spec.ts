@@ -51,6 +51,8 @@ async function recordEffects(page: Page, opts: { noAudio?: boolean } = {}) {
     let lastStart = -1;
     const param = () => ({ value: 0, setValueAtTime() {}, linearRampToValueAtTime() {}, exponentialRampToValueAtTime() {} });
     class FakeCtx {
+      // Which browser event was being handled when the context was made (iOS needs a tap).
+      madeDuring = ((w as unknown as { __ctxEvents: string[] }).__ctxEvents ??= []).push(window.event?.type ?? 'none');
       currentTime = 0;
       state = 'running';
       destination = {};
@@ -259,4 +261,14 @@ test('review mistakes: wrong answers come back and clear', async ({ page }) => {
   await expect(page.getByTestId('review-mistakes')).toHaveCount(0);
   await page.goto('/dashboard/');
   await expect(page.getByTestId('recent-sessions')).toContainText('Review mistakes');
+});
+
+test('audio is started inside the tap (needed on iPhone)', async ({ page }) => {
+  await recordEffects(page);
+  await startPractice(page);
+  await answer(page, 'wrong');
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'wrong');
+  const events = await page.evaluate(() => (window as unknown as { __ctxEvents?: string[] }).__ctxEvents ?? []);
+  expect(events).toHaveLength(1);
+  expect(['click', 'submit', 'keydown', 'pointerup']).toContain(events[0]);
 });

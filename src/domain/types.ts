@@ -82,6 +82,8 @@ export interface AnswerRecord {
   optionsCount: number;
   responseMs: number;
   timestamp: number;
+  /** Given in a "Review mistakes" session: never counts toward a level or time reference. */
+  review?: true;
 }
 
 export interface SessionRecord {

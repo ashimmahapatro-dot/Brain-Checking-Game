@@ -67,10 +67,10 @@ export function initialState(category: LevelStateRecord['category'], baseline: L
   return { category, level: baseline, floor: Math.max(1, baseline - 1) as Level, changedAt: now, floorDownWindows: 0 };
 }
 
-/** Answers at the current level since the last level change (window start), the most recent 8. */
+/** Answers at the current level since the last level change (window start), the most recent 8. Review answers never count. */
 export function levelWindow(history: AnswerRecord[], state: LevelStateRecord): AnswerRecord[] {
   return history
-    .filter((a) => a.category === state.category && a.level === state.level && a.timestamp > state.changedAt)
+    .filter((a) => !a.review && a.category === state.category && a.level === state.level && a.timestamp > state.changedAt)
     .sort((a, b) => a.timestamp - b.timestamp)
     .slice(-WINDOW_CAP);
 }

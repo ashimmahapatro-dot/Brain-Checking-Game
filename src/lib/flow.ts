@@ -33,10 +33,12 @@ export async function saveAnswer(
   now: number,
   lookup: PuzzleLookup,
 ): Promise<AnswerResult> {
-  const history = (await repo.getAll('answers')).filter((a) => a.sessionId !== session.id || a.timestamp < now);
+  // Review answers (remembered puzzles) are left out of time references; levelWindow also ignores them.
+  const history = (await repo.getAll('answers')).filter((a) => !a.review && (a.sessionId !== session.id || a.timestamp < now));
   // A retried save of the same item keeps the first answer and does not count it twice.
-  const existing = await repo.get('answers', makeAnswer(session.id, session.position, puzzle, outcome, responseMs, now).id);
-  const answer = existing && existing.puzzleId === puzzle.id ? existing : makeAnswer(session.id, session.position, puzzle, outcome, responseMs, now);
+  const fresh = makeAnswer(session.id, session.position, puzzle, outcome, responseMs, now);
+  const existing = await repo.get('answers', fresh.id);
+  const answer = existing && existing.puzzleId === puzzle.id ? existing : session.review ? { ...fresh, review: true as const } : fresh;
   const scored = scoreRecord(answer, timeLimitMs(puzzle), tRefFor(puzzle, history.filter((a) => a.id !== answer.id)).ms);
   if (answer !== existing) {
     await repo.put('answers', answer);
