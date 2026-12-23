@@ -24,8 +24,8 @@ An installable PWA needs `https://` or `localhost`. Your PC's address on Wi-Fi (
 4. On the phone, open Chrome at `http://localhost:4173`.
    - After the first full load the app works without the cable. Re-run `adb reverse` only to install an update.
 
-**Route B: free static hosting (only with your approval)**
-- Example: GitHub Pages. It needs an account and publishes the app publicly, so I won't do this unless you ask.
+**Route B: GitHub Pages (set up 2026-12-23 at your request)**
+- On the phone, open Chrome at https://ashimmahapatro-dot.github.io/Brain-Checking-Game/ and wait for the first full load. Every push to `main` redeploys it (`.github/workflows/pages.yml`).
 
 ## 2. Install
 - [ ] Chrome offers "Install app" (menu ⋮ → Install app / Add to Home screen).

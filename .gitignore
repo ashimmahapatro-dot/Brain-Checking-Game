@@ -9,3 +9,4 @@ coverage/
 out-e2e-hooks/
 .sw-build/
 public/bank/
+out-pages/

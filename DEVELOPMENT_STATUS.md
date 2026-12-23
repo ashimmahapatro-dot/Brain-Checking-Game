@@ -57,6 +57,11 @@ BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It i
 4. **Firefox smoke test hit the 30 s default timeout** while the app worked correctly (its page snapshot showed the saved answer). Timeout raised for that test.
 5. **First-load LCP is close to the 3.0 s target** on the interactive screens; one single run reached 3.05 s. Reported as a risk, not hidden.
 
+## Hosting (after Phase 8, at your request)
+- **Git:** repository https://github.com/ashimmahapatro-dot/Brain-Checking-Game (public), branch `main`.
+- **GitHub Pages:** https://ashimmahapatro-dot.github.io/Brain-Checking-Game/ (free). `.github/workflows/pages.yml` runs the type check, lint and unit tests, then builds with `BASE_PATH=/Brain-Checking-Game` and deploys on every push to `main`.
+- **Sub-path support:** `src/lib/basePath.ts` prefixes the puzzle files, service worker, manifest and icons. The browser-test project `pages` serves that build from the sub-path and checks installability, offline play and saving. The latest run gave 27 passed, 1 skipped.
+
 ## Phase 7 record (unchanged)
 **Phase 7 modules**
 - **Domain (pure):**

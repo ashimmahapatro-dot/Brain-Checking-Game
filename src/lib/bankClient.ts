@@ -1,4 +1,5 @@
 'use client';
+import { withBase } from './basePath';
 // Lazy-loads the frozen puzzle banks one category at a time from /bank/*.json
 // (precached by the service worker, so this works offline).
 import type { AssessmentForms } from '@/domain/assessment';
@@ -16,7 +17,7 @@ const cache = new Map<string, Promise<unknown>>();
 function load<T>(name: string, check: (x: unknown) => x is T): Promise<T> {
   let p = cache.get(name) as Promise<T> | undefined;
   if (!p) {
-    p = fetch(`/bank/${name}.json`)
+    p = fetch(withBase(`/bank/${name}.json`))
       .then((r) => {
         if (!r.ok) throw new Error(`Could not load puzzles (${name}).`);
         return r.json() as Promise<unknown>;

@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-23T16:22:54.738Z",
+  "measuredAt": "2026-12-23T16:44:35.549Z",
   "browser": "Chromium 151.0.7922.34",
   "conditions": {
     "firstLoad": "Slow 4G (562.5 ms RTT, 1.44 Mbps down) + 4× CPU slowdown, Pixel-7-sized viewport, empty cache, no service worker",
@@ -16,196 +16,196 @@
     {
       "route": "/",
       "files": 7,
-      "rawKb": 475.3125,
-      "gzipKb": 144.08203125
+      "rawKb": 475.3759765625,
+      "gzipKb": 144.115234375
     },
     {
       "route": "/dashboard/",
       "files": 8,
-      "rawKb": 496.04296875,
-      "gzipKb": 151.52734375
+      "rawKb": 496.1318359375,
+      "gzipKb": 151.5673828125
     },
     {
       "route": "/workout/",
       "files": 9,
-      "rawKb": 526.294921875,
-      "gzipKb": 161.8662109375
+      "rawKb": 526.3837890625,
+      "gzipKb": 161.90625
     },
     {
       "route": "/practice/",
       "files": 9,
-      "rawKb": 526.294921875,
-      "gzipKb": 161.8662109375
+      "rawKb": 526.3837890625,
+      "gzipKb": 161.90625
     },
     {
       "route": "/assessment/",
       "files": 9,
-      "rawKb": 521.21875,
-      "gzipKb": 160.10546875
+      "rawKb": 521.3076171875,
+      "gzipKb": 160.1455078125
     },
     {
       "route": "/analytics/",
       "files": 8,
-      "rawKb": 490.4189453125,
-      "gzipKb": 150.0625
+      "rawKb": 490.5078125,
+      "gzipKb": 150.1025390625
     },
     {
       "route": "/settings/",
       "files": 7,
-      "rawKb": 484.9599609375,
-      "gzipKb": 147.4599609375
+      "rawKb": 485.0234375,
+      "gzipKb": 147.4931640625
     }
   ],
   "firstLoad": [
     {
       "route": "/",
-      "lcpMs": 1660,
+      "lcpMs": 1560,
       "lcpRunsMs": [
-        1756,
-        1644,
-        1660
+        1540,
+        1560,
+        1564
       ],
       "loadRunsMs": [
-        2436,
-        2407,
-        2417
+        2300,
+        2262,
+        2275
       ]
     },
     {
       "route": "/dashboard/",
-      "lcpMs": 2704,
+      "lcpMs": 2660,
       "lcpRunsMs": [
-        2968,
-        2676,
+        2660,
+        2616,
         2704
       ],
       "loadRunsMs": [
-        2612,
-        2386,
-        2415
+        2369,
+        2326,
+        2413
       ]
     },
     {
       "route": "/workout/",
-      "lcpMs": 2976,
+      "lcpMs": 2712,
       "lcpRunsMs": [
-        2984,
-        2892,
-        2976
+        2712,
+        2648,
+        2812
       ],
       "loadRunsMs": [
-        2545,
-        2518,
-        2577
+        2402,
+        2395,
+        2506
       ]
     },
     {
       "route": "/practice/",
-      "lcpMs": 2884,
+      "lcpMs": 2716,
       "lcpRunsMs": [
-        2588,
-        2884,
-        2932
+        2716,
+        2976,
+        2624
       ],
       "loadRunsMs": [
-        2366,
-        2505,
-        2531
+        2374,
+        2527,
+        2380
       ]
     },
     {
       "route": "/assessment/",
-      "lcpMs": 2948,
+      "lcpMs": 2716,
       "lcpRunsMs": [
-        2928,
-        3048,
-        2948
+        2716,
+        2484,
+        2728
       ],
       "loadRunsMs": [
-        2516,
-        2563,
-        2513
+        2397,
+        2352,
+        2395
       ]
     },
     {
       "route": "/analytics/",
-      "lcpMs": 2784,
+      "lcpMs": 2636,
       "lcpRunsMs": [
-        2784,
-        2904,
-        2600
+        2592,
+        2664,
+        2636
       ],
       "loadRunsMs": [
-        2433,
-        2503,
-        2376
+        2307,
+        2313,
+        2329
       ]
     },
     {
       "route": "/settings/",
-      "lcpMs": 2668,
+      "lcpMs": 2596,
       "lcpRunsMs": [
-        2656,
-        2668,
-        2896
+        2644,
+        2576,
+        2596
       ],
       "loadRunsMs": [
-        2326,
-        2417,
-        2344
+        2325,
+        2284,
+        2305
       ]
     }
   ],
   "repeatOffline": [
     {
       "route": "/",
-      "lcpMs": 64,
-      "domContentLoaded": 31.09999990463257,
-      "load": 119.39999997615814
+      "lcpMs": 84,
+      "domContentLoaded": 49.89999997615814,
+      "load": 147.29999995231628
     },
     {
       "route": "/dashboard/",
-      "lcpMs": 420,
-      "domContentLoaded": 39.799999952316284,
-      "load": 226.89999997615814
+      "lcpMs": 336,
+      "domContentLoaded": 39.89999997615814,
+      "load": 165
     },
     {
       "route": "/workout/",
-      "lcpMs": 292,
-      "domContentLoaded": 23,
-      "load": 102.79999995231628
+      "lcpMs": 288,
+      "domContentLoaded": 31.300000071525574,
+      "load": 118.10000002384186
     },
     {
       "route": "/practice/",
-      "lcpMs": 448,
-      "domContentLoaded": 73.10000002384186,
-      "load": 226.79999995231628
+      "lcpMs": 428,
+      "domContentLoaded": 38.299999952316284,
+      "load": 158.39999997615814
     },
     {
       "route": "/assessment/",
-      "lcpMs": 436,
-      "domContentLoaded": 48.10000002384186,
-      "load": 212.19999992847443
+      "lcpMs": 352,
+      "domContentLoaded": 50.200000047683716,
+      "load": 122.5
     },
     {
       "route": "/analytics/",
-      "lcpMs": 312,
-      "domContentLoaded": 45.5,
-      "load": 170.5
+      "lcpMs": 264,
+      "domContentLoaded": 39.299999952316284,
+      "load": 121.39999997615814
     },
     {
       "route": "/settings/",
-      "lcpMs": 564,
-      "domContentLoaded": 125.5,
-      "load": 295.2000000476837
+      "lcpMs": 296,
+      "domContentLoaded": 35,
+      "load": 119
     }
   ],
   "heap": {
     "items": 16,
     "startMb": 4.68,
     "endMb": 5.48,
-    "peakMb": 7.59,
-    "growth": 0.172,
+    "peakMb": 7.57,
+    "growth": 0.17,
     "note": "start and end after a forced GC; peak sampled after each item without GC"
   }
 }

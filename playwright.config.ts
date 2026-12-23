@@ -6,7 +6,7 @@ import { defineConfig, devices } from '@playwright/test';
 // Low-RAM machine: one worker.
 // Projects: chromium + mobile (all functional specs), migration (hooks build),
 // firefox + webkit (smoke spec only), perf (§12 measurements, Chromium/CDP only).
-const SPECIAL = /(migration|smoke|perf)\.spec\.ts/;
+const SPECIAL = /(migration|smoke|perf|pages)\.spec\.ts/;
 
 export default defineConfig({
   testDir: 'tests/e2e',
@@ -41,6 +41,11 @@ export default defineConfig({
       use: { ...devices['Desktop Safari'], baseURL: 'http://localhost:4173' },
     },
     {
+      name: 'pages',
+      testMatch: /pages\.spec\.ts/,
+      use: { ...devices['Pixel 7'], baseURL: 'http://localhost:4175' },
+    },
+    {
       name: 'perf',
       testMatch: /perf\.spec\.ts/,
       use: { ...devices['Desktop Chrome'], baseURL: 'http://localhost:4173' },
@@ -56,6 +61,12 @@ export default defineConfig({
     {
       command: 'npx serve out-e2e-hooks -l 4174 --no-clipboard',
       url: 'http://localhost:4174',
+      reuseExistingServer: false,
+      timeout: 60_000,
+    },
+    {
+      command: 'npx serve out-pages -l 4175 --no-clipboard',
+      url: 'http://localhost:4175/Brain-Checking-Game/',
       reuseExistingServer: false,
       timeout: 60_000,
     },
