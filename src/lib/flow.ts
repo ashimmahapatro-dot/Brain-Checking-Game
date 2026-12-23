@@ -53,7 +53,8 @@ export async function saveAnswer(
   let decision: Decision | null = null;
   let levelBefore: LevelStateRecord | null = null;
   const next: SessionRecord = { ...session, position: session.position + 1, decisions: [...session.decisions] };
-  if (session.kind !== 'assessment') {
+  // Assessment answers are scored separately; review answers (Mistakes notebook) never change a level.
+  if (session.kind !== 'assessment' && !session.review) {
     const stored = await repo.get('levels', puzzle.category);
     // No record yet: start level 2 with no floor, counting this category's earlier answers.
     const state = stored ?? initialState(puzzle.category, null, 0);
