@@ -1,6 +1,6 @@
 # BRAINFORGE – Development Status
 
-_Last updated: 2026-12-23 (end of Phase 8)_
+_Last updated: 2026-12-24 (feedback effects added after Phase 8)_
 
 ## Project overview
 BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It is a Next.js static export storing data in IndexedDB, with 10 categories, 5 levels, an assessment, adaptive difficulty, daily workouts, analytics and backup/restore. It never claims to measure IQ.
@@ -181,6 +181,20 @@ BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It i
 | PWA install (manifest, icons, installability check), persistent-storage request, backup reminder | implemented, tested (Phase 8; Chromium) |
 | Offline workout, throttled runs, performance report, Firefox/WebKit smoke | implemented, tested (Phase 8) |
 | Real Android / low-end device | **pending:** manual checklist for you |
+| Answer tones (low two-note tone on a mistake or timeout, rising chime on correct answers in a row) and 60 ms vibration on mistakes; Web Audio, no sound files | tested (feedback effects; sound not yet heard on a real phone) |
+| Settings → Feedback switches: Sounds, Vibration, Animations, plus "Test sound"; saved on the device | tested |
+| Mistake shake / glow, check-mark pop, "N in a row" badge, burst at 5, 10 and a perfect session; off with Animations off or the OS reduced-motion setting | tested |
+| Assessments stay silent and without effects | tested |
+| Mistakes notebook: puzzles whose latest answer was wrong or timed out, until answered correctly | tested |
+| Practice → "Review mistakes" (up to 10); review answers never change a level or a time reference | tested |
+
+## Feedback effects (added 2026-12-24, plan `docs/superpowers/plans/2026-12-23-feedback-effects.md`)
+- **Checks run 2026-12-24 on this machine:** type check and lint clean; unit tests 293/293; browser suite 55 passed, 1 skipped (the known skip); perf heap growth 17.4 % (limit 20 %).
+- **Code review:** fixed (1) review answers were counted by the level window, (2) audio is now started inside the tap so iPhones play it.
+- **Known minor issues (deferred):** a timeout shakes an option that was selected but not submitted; two Feedback switches tapped within milliseconds can lose one save; no browser test for the review card hiding when every notebook puzzle has left the bank; the audio context is never suspended.
+- **Perf heap-growth check is borderline:** runs gave 23 %, 21 %, 13 %, 15 %, 19 %, 17 % against 20 %; end-of-workout heap stays 5.4–5.6 MB, so it is start-time noise, not a leak. Limit unchanged.
+- **Not verified:** sound on a real phone, iOS Safari on a real iPhone, Android vibration.
+- ₹0: no new dependencies or services.
 
 ## Files created or changed in Phase 5
 - **New:**
