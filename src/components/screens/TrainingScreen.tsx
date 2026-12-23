@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { effectPrefsOf, type EffectPrefs } from '@/domain/feedback';
+import { mistakeList, reviewItems, type MistakeEntry } from '@/domain/mistakes';
 import type { ScoredAnswer } from '@/domain/scoring';
 import { localDate, newSessionId } from '@/domain/session';
 import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type AnswerRecord, type CategoryId, type PrefsRecord, type Puzzle, type SessionRecord } from '@/domain/types';
@@ -20,7 +21,7 @@ type Mode = 'workout' | 'practice';
 type View =
   | { v: 'loading' }
   | { v: 'error'; message: string }
-  | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null }
+  | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null; mistakes: number }
   | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs }
   | { v: 'results'; session: SessionRecord; score: number | null; answers: AnswerRecord[]; scored: ScoredAnswer[] };
 
@@ -100,6 +101,35 @@ async function startPracticeFlow(r: Repository, category: CategoryId, levels: Le
   return s;
 }
 
+/** Mistakes whose puzzles are still in the bank (a puzzle removed by a bank update is left out). */
+async function reviewableMistakes(r: Repository): Promise<{ list: MistakeEntry[]; puzzles: Map<string, Puzzle> }> {
+  const list = mistakeList(await r.getAll('answers'));
+  if (list.length === 0) return { list, puzzles: new Map() };
+  const puzzles = await puzzlesFor(list.map((e) => e.puzzleId), [...new Set(list.map((e) => e.category))]);
+  return { list: list.filter((e) => puzzles.has(e.puzzleId)), puzzles };
+}
+
+async function startReviewFlow(r: Repository): Promise<SessionRecord> {
+  const now = Date.now();
+  const open = (await r.getAll('sessions')).filter((s) => s.kind === 'practice' && s.status === 'in-progress');
+  for (const s of open) await r.put('sessions', { ...s, status: 'incomplete', endedAt: now });
+  const { list, puzzles } = await reviewableMistakes(r);
+  const itemIds = reviewItems(list, (id) => puzzles.has(id));
+  if (itemIds.length === 0) throw new Error('No mistakes to review.');
+  const s: SessionRecord = {
+    id: newSessionId('practice', now, Math.random()),
+    kind: 'practice',
+    review: true,
+    status: 'in-progress',
+    startedAt: now,
+    itemIds,
+    position: 0,
+    decisions: [],
+  };
+  await r.put('sessions', s);
+  return s;
+}
+
 export function TrainingScreen({ mode }: { mode: Mode }) {
   const repoState = useRepository();
   const [view, setView] = useState<View>({ v: 'loading' });
@@ -127,7 +157,8 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
           mode === 'workout' ? (sessions.filter((s) => s.status === 'complete' && localDate(s.startedAt) === today).sort((a, b) => b.startedAt - a.startedAt)[0] ?? null) : null;
         const levels = Object.fromEntries((await r.getAll('levels')).map((l) => [l.category, l])) as Levels;
         const prefs = (await r.get('prefs', 'prefs')) ?? DEFAULT_PREFS;
-        setView({ v: 'intro', open, levels, minutes: prefs.workoutMinutes, doneToday });
+        const mistakes = mode === 'practice' ? (await reviewableMistakes(r)).list.length : 0;
+        setView({ v: 'intro', open, levels, minutes: prefs.workoutMinutes, doneToday, mistakes });
       } catch (e) {
         setView({ v: 'error', message: e instanceof Error ? e.message : String(e) });
       }
@@ -152,6 +183,7 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
   const run = (s: SessionRecord, resumed: boolean) => go(runView(r, s, resumed));
   const startWorkout = (minutes: 10 | 15 | 20) => go(startWorkoutFlow(r, minutes).then((s) => runView(r, s, false)));
   const startPractice = (category: CategoryId, levels: Levels) => go(startPracticeFlow(r, category, levels).then((s) => runView(r, s, false)));
+  const startReview = () => go(startReviewFlow(r).then((s) => runView(r, s, false)));
 
   const timerToggle = (
     <label className="flex min-h-11 items-center gap-2 text-sm">
@@ -214,10 +246,22 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
           <p>Ten puzzles from one category at your current level for it.</p>
           {view.open && (
             <button type="button" className="btn-primary self-start" onClick={() => void run(view.open!, true)}>
-              Resume {view.open.category ? CATEGORY_NAMES[view.open.category] : 'practice'} ({view.open.position} of {view.open.itemIds.length})
+              Resume {view.open.review ? 'review' : view.open.category ? CATEGORY_NAMES[view.open.category] : 'practice'} ({view.open.position} of{' '}
+              {view.open.itemIds.length})
             </button>
           )}
           {timerToggle}
+          {view.mistakes > 0 && (
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--grid)] p-3" data-testid="review-mistakes">
+              <span>
+                Mistakes to review: {view.mistakes}
+                <span className="block text-sm text-[var(--muted)]">Puzzles you missed, until you answer them correctly. Reviews don&apos;t change your level.</span>
+              </span>
+              <button type="button" className="btn-primary" onClick={() => void startReview()}>
+                Review mistakes
+              </button>
+            </div>
+          )}
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
             {CATEGORY_IDS.map((c) => (
               <button key={c} type="button" className="option" data-category={c} onClick={() => void startPractice(c, view.levels)}>

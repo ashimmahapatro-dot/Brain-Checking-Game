@@ -78,7 +78,7 @@ export function SessionRunner({ repo, session: initial, puzzles, resumedAt, time
 
   const header = (
     <span data-testid="progress">
-      {isAssessment ? 'Assessment' : session.kind === 'workout' ? 'Workout' : 'Practice'} · {session.position + 1} of {session.itemIds.length}
+      {isAssessment ? 'Assessment' : session.kind === 'workout' ? 'Workout' : session.review ? 'Review' : 'Practice'} · {session.position + 1} of {session.itemIds.length}
     </span>
   );
   return (

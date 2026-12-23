@@ -164,7 +164,7 @@ export function DashboardScreen() {
         <ul className="flex flex-col gap-1" data-testid="recent-sessions">
           {recent.map(({ session: s, answered, accuracy, workout }) => (
             <li key={s.id} className="flex flex-wrap gap-x-3 text-sm" data-session-kind={s.kind} data-status={s.status}>
-              <span className="font-medium">{KIND_NAME[s.kind]}{s.category ? ` · ${CATEGORY_NAMES[s.category]}` : ''}</span>
+              <span className="font-medium">{s.review ? 'Review mistakes' : `${KIND_NAME[s.kind]}${s.category ? ` · ${CATEGORY_NAMES[s.category]}` : ''}`}</span>
               <span>{localDate(s.startedAt)}</span>
               <span>
                 {answered} of {s.itemIds.length} items, {STATUS_NAME[s.status]}

@@ -229,3 +229,34 @@ test('animations off: no motion and no burst, colours stay', async ({ page }) =>
   for (let i = 2; i <= 5; i++) await nextAnswer(page, 'correct');
   await expect(page.getByTestId('burst')).toHaveCount(0);
 });
+
+// ---------- Task 7: Mistakes notebook ----------
+
+test('review mistakes: wrong answers come back and clear', async ({ page }) => {
+  await startPractice(page);
+  const wrongIds = [await answer(page, 'wrong')];
+  await page.getByRole('button', { name: 'Next' }).click();
+  wrongIds.push(await answer(page, 'wrong'));
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'wrong');
+  const levelsBefore = await readStore(page, 'levels');
+
+  await page.goto('/practice/');
+  await expect(page.getByTestId('review-mistakes')).toContainText('Mistakes to review: 2');
+  await page.getByRole('button', { name: 'Review mistakes' }).click();
+  await expect(page.getByTestId('progress')).toHaveText('Review · 1 of 2');
+  const reviewed = [await answer(page, 'correct')];
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'correct');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.getByTestId('progress')).toHaveText('Review · 2 of 2');
+  reviewed.push(await answer(page, 'correct'));
+  expect([...reviewed].sort()).toEqual([...wrongIds].sort());
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.getByTestId('session-results')).toBeVisible();
+  expect(await readStore(page, 'levels')).toEqual(levelsBefore);
+
+  await page.goto('/practice/');
+  await expect(page.getByTestId('practice-intro')).toBeVisible();
+  await expect(page.getByTestId('review-mistakes')).toHaveCount(0);
+  await page.goto('/dashboard/');
+  await expect(page.getByTestId('recent-sessions')).toContainText('Review mistakes');
+});
