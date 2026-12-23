@@ -7,6 +7,7 @@ import type { EffectPrefs } from '@/domain/feedback';
 import { isFreeEntry, judge, timeLimitMs } from '@/domain/session';
 import { LEVEL_NAMES, type AnswerOutcome, type Level, type Puzzle } from '@/domain/types';
 import { playFeedback } from '@/lib/feedbackFx';
+import { Burst } from './Burst';
 import { hasStudy, optionVisual, promptOf, Stimulus, Study } from './Stimulus';
 
 export interface Feedback {
@@ -41,6 +42,15 @@ const fmt = (ms: number) => {
   const s = Math.max(0, Math.ceil(ms / 1000));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 };
+
+type Fx = 'shake' | 'pop' | 'glow';
+
+/** Animation hooks for the feedback state: the wrong pick shakes, a correct pick pops, the answer glows after a mistake. */
+function fxFor(outcome: AnswerOutcome | undefined, isPick: boolean, isAnswer: boolean): Fx | undefined {
+  if (outcome === 'correct') return isPick ? 'pop' : undefined;
+  if (outcome === 'wrong' || outcome === 'timeout') return isPick && !isAnswer ? 'shake' : isAnswer ? 'glow' : undefined;
+  return undefined;
+}
 
 const OUTCOME_TEXT: Record<AnswerOutcome, string> = { correct: 'Correct', wrong: 'Not quite', skip: 'Skipped', timeout: "Time's up" };
 
@@ -109,9 +119,10 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, eff
 
   const locked = phase !== 'answer';
   const answerText = (opt: string, i: number) => optionVisual(puzzle, opt, i) ?? opt;
+  const outcome = phase === 'feedback' ? feedback?.outcome : undefined;
 
   return (
-    <article className="card flex flex-col gap-4" data-testid="puzzle" data-puzzle-id={puzzle.id} data-phase={phase}>
+    <article className="card flex flex-col gap-4" data-testid="puzzle" data-puzzle-id={puzzle.id} data-phase={phase} data-motion={effects?.motion ? 'on' : 'off'}>
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-[var(--muted)]">
         <div>{header}</div>
         <div className="flex items-center gap-2">
@@ -156,6 +167,7 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, eff
                 autoCapitalize="off"
                 spellCheck={false}
                 value={text}
+                data-fx={outcome === 'timeout' ? undefined : fxFor(outcome, true, outcome === 'correct')}
                 disabled={locked}
                 onChange={(e) => setText(e.target.value)}
                 placeholder="Type your answer, separated by spaces"
@@ -180,6 +192,7 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, eff
                       aria-label={visual ? `Option ${i + 1}` : undefined}
                       data-option={opt}
                       data-state={isAnswer ? 'answer' : isWrongPick ? 'wrong' : selected === opt ? 'selected' : undefined}
+                      data-fx={fxFor(outcome, opt === selected, opt === puzzle.correctAnswer)}
                       disabled={locked}
                       className="option"
                       onClick={() => setSelected(opt)}
@@ -218,11 +231,20 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, eff
       )}
 
       {phase === 'feedback' && feedback && (
-        <section className="flex flex-col gap-3 border-t border-[var(--grid)] pt-3" data-testid="feedback" data-outcome={feedback.outcome} aria-live="polite">
+        <section className="relative flex flex-col gap-3 border-t border-[var(--grid)] pt-3" data-testid="feedback" data-outcome={feedback.outcome} aria-live="polite">
           <p className="text-lg font-semibold" data-good={feedback.outcome === 'correct' ? '1' : undefined}>
             {OUTCOME_TEXT[feedback.outcome]} · {feedback.points >= 0 ? '+' : ''}
             {Math.round(feedback.points)} points · {LEVEL_NAMES[feedback.level]}
+            {(feedback.run ?? 0) >= 2 && (
+              <>
+                {' '}
+                <span className="badge align-middle" data-testid="run-badge">
+                  {feedback.run} in a row
+                </span>
+              </>
+            )}
           </p>
+          {feedback.milestone && effects?.motion && <Burst />}
           {feedback.outcome !== 'correct' && (
             <div className="flex flex-wrap items-center gap-2">
               <span>Answer:</span>

@@ -168,3 +168,64 @@ test('assessment stays silent', async ({ page }) => {
   expect(await tones(page)).toEqual([]);
   expect(await vibs(page)).toBe(0);
 });
+
+// ---------- Task 5: shake, glow, pop, run badge, burst ----------
+
+const fx = (page: Page, value: string) => page.getByTestId('puzzle').locator(`[data-fx="${value}"]`);
+const isChoice = async (page: Page) => (await page.getByTestId('puzzle').locator('[data-option]').count()) > 0;
+
+async function nextAnswer(page: Page, mode: 'correct' | 'wrong') {
+  await page.getByRole('button', { name: 'Next' }).click();
+  await answer(page, mode);
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', mode);
+}
+
+test('wrong pick shakes, answer glows; correct pick pops', async ({ page }) => {
+  await startPractice(page);
+  await answer(page, 'wrong');
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'wrong');
+  await expect(page.getByTestId('puzzle')).toHaveAttribute('data-motion', 'on');
+  await expect(fx(page, 'shake')).toHaveCount(1);
+  await expect(fx(page, 'glow')).toHaveCount((await isChoice(page)) ? 1 : 0);
+  await expect(fx(page, 'pop')).toHaveCount(0);
+
+  await nextAnswer(page, 'correct');
+  await expect(fx(page, 'pop')).toHaveCount(1);
+  await expect(fx(page, 'shake')).toHaveCount(0);
+  await expect(fx(page, 'glow')).toHaveCount(0);
+});
+
+test('run badge', async ({ page }) => {
+  await startPractice(page);
+  await answer(page, 'correct');
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'correct');
+  await expect(page.getByTestId('run-badge')).toHaveCount(0);
+  await nextAnswer(page, 'correct');
+  await expect(page.getByTestId('run-badge')).toHaveText('2 in a row');
+  await nextAnswer(page, 'wrong');
+  await expect(page.getByTestId('run-badge')).toHaveCount(0);
+});
+
+test('burst at 5 in a row', async ({ page }) => {
+  await startPractice(page);
+  await answer(page, 'correct');
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'correct');
+  for (let i = 2; i <= 4; i++) await nextAnswer(page, 'correct');
+  await expect(page.getByTestId('burst')).toHaveCount(0);
+  await nextAnswer(page, 'correct');
+  await expect(page.getByTestId('run-badge')).toHaveText('5 in a row');
+  await expect(page.getByTestId('burst')).toHaveCount(1);
+});
+
+test('animations off: no motion and no burst, colours stay', async ({ page }) => {
+  await page.goto('/settings/');
+  await page.getByTestId('feedback-settings').getByRole('checkbox', { name: 'Animations' }).uncheck();
+  await expect.poll(async () => (await readStore(page, 'prefs'))[0]?.reducedMotion).toBe(true);
+  await startPractice(page);
+  await answer(page, 'correct');
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'correct');
+  await expect(page.getByTestId('puzzle')).toHaveAttribute('data-motion', 'off');
+  await expect(fx(page, 'pop')).toHaveCount(1);
+  for (let i = 2; i <= 5; i++) await nextAnswer(page, 'correct');
+  await expect(page.getByTestId('burst')).toHaveCount(0);
+});

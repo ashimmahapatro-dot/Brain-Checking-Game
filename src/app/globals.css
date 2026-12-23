@@ -248,3 +248,60 @@ body {
     transition-duration: 1ms !important;
   }
 }
+
+/* Answer feedback effects. They run only when animations are on
+   (data-motion="on"); the colours from data-state stay either way. */
+[data-motion='on'] [data-fx='shake'] {
+  animation: fx-shake 300ms ease-in-out;
+}
+[data-motion='on'] [data-fx='pop'] {
+  animation: fx-pop 250ms ease-out;
+}
+[data-motion='on'] [data-fx='glow'] {
+  animation: fx-glow 600ms ease-out;
+}
+.option[data-fx='pop'] {
+  position: relative;
+}
+.option[data-fx='pop']::after {
+  content: '✓';
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--good);
+  font-weight: 700;
+}
+@keyframes fx-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+@keyframes fx-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+@keyframes fx-glow {
+  0% { box-shadow: 0 0 0 0 var(--good); }
+  100% { box-shadow: 0 0 0 10px transparent; }
+}
+.burst {
+  pointer-events: none;
+  position: absolute;
+  left: 50%;
+  top: 0.75rem;
+}
+.burst span {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--c);
+  opacity: 0;
+  animation: burst 900ms ease-out;
+}
+@keyframes burst {
+  0% { opacity: 1; transform: rotate(var(--a)) translateY(0) scale(1); }
+  100% { opacity: 0; transform: rotate(var(--a)) translateY(-70px) scale(0.6); }
+}
