@@ -9,6 +9,7 @@ import { MIGRATIONS, type AnyDb } from '@/persistence/migrations';
 import type { Repository } from '@/persistence/repository';
 import { localDate } from '@/domain/session';
 import { useRepository } from '@/components/session/useRepository';
+import { FeedbackSettings } from './FeedbackSettings';
 import { StorageNotice } from './StorageNotice';
 
 type Msg = { tone: 'ok' | 'error'; text: string } | null;
@@ -102,6 +103,7 @@ export function SettingsScreen() {
 
   return (
     <div className="flex flex-col gap-4">
+      <FeedbackSettings repo={repo} />
       <section className="card flex flex-col gap-3" data-testid="backup-section">
         <h2 className="text-xl font-semibold">Backup and restore</h2>
         <p className="text-sm text-[var(--muted)]">
