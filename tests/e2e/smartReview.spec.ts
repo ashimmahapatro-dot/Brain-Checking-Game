@@ -1,5 +1,5 @@
-import { expect, test } from '@playwright/test';
-import { failOnPageErrors } from './helpers';
+import { expect, test, type Page } from '@playwright/test';
+import { answer, failOnPageErrors, readStore } from './helpers';
 
 // Smart features S1: design tokens, spaced review card, why-this-puzzle labels.
 
@@ -38,4 +38,79 @@ test('tokens: card radius unchanged and badge tones use theme colours', async ({
   expect(r.card).toBe('14.4px');
   expect(r.btn).toBe('9.6px');
   for (const [got, want] of [r.good, r.warn, r.neutral]) expect(got).toBe(want);
+});
+
+// ---------- Task 4: due-today card, spaced and mixed review ----------
+
+/** Local 10:00 on 28 Dec 2026 plus n days (the browser runs in the machine's zone). */
+const day = (n: number) => new Date(2026, 11, 28 + n, 10);
+
+async function at(page: Page, n: number, url = '/practice/') {
+  await page.clock.setFixedTime(day(n));
+  await page.goto(url);
+}
+
+async function missTwo(page: Page): Promise<string[]> {
+  await at(page, 0);
+  await page.locator('[data-category="pattern"]').click();
+  const ids = [await answer(page, 'wrong')];
+  await page.getByRole('button', { name: 'Next' }).click();
+  ids.push(await answer(page, 'wrong'));
+  await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'wrong');
+  return ids;
+}
+
+/** Plays a whole review session with the given answers, ending on the results screen. */
+async function review(page: Page, modes: ('correct' | 'wrong')[]): Promise<string[]> {
+  await page.getByRole('button', { name: 'Review mistakes' }).click();
+  const ids: string[] = [];
+  for (const [i, m] of modes.entries()) {
+    await expect(page.getByTestId('progress')).toHaveText(`Review · ${i + 1} of ${modes.length}`);
+    ids.push(await answer(page, m));
+    await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', m);
+    await page.getByRole('button', { name: 'Next' }).click();
+  }
+  await expect(page.getByTestId('session-results')).toBeVisible();
+  return ids;
+}
+
+const card = (page: Page) => page.getByTestId('review-mistakes');
+const HELP = "Missed puzzles come back after 1, 3 and 7 days. Reviews don't change your level.";
+
+test('spaced review: 1, 3, 7 days then retired', async ({ page }) => {
+  test.setTimeout(120_000);
+  const missed = await missTwo(page);
+  await at(page, 0);
+  await expect(card(page)).toContainText('Nothing due today. Next review: 29 Dec');
+  await expect(card(page)).toContainText(HELP);
+  await expect(card(page).getByRole('button', { name: 'Review mistakes' })).toHaveCount(0);
+
+  await at(page, 1);
+  await expect(card(page)).toContainText('Due for review: 2');
+  const levelsBefore = await readStore(page, 'levels');
+  expect((await review(page, ['correct', 'correct'])).sort()).toEqual([...missed].sort());
+  expect(await readStore(page, 'levels')).toEqual(levelsBefore);
+  await at(page, 1);
+  await expect(card(page)).toContainText('Next review: 1 Jan');
+
+  await at(page, 4);
+  await expect(card(page)).toContainText('Due for review: 2');
+  await review(page, ['correct', 'correct']);
+  await at(page, 4);
+  await expect(card(page)).toContainText('Next review: 8 Jan');
+
+  await at(page, 11);
+  await review(page, ['correct', 'correct']);
+  await at(page, 11);
+  await expect(page.getByTestId('practice-intro')).toBeVisible();
+  await expect(card(page)).toHaveCount(0);
+});
+
+test('a wrong answer in review restarts at 1 day', async ({ page }) => {
+  test.setTimeout(90_000);
+  await missTwo(page);
+  await at(page, 1);
+  await review(page, ['wrong', 'correct']);
+  await at(page, 1);
+  await expect(card(page)).toContainText('Next review: 30 Dec');
 });

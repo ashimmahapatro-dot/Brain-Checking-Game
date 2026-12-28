@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { effectPrefsOf, type EffectPrefs } from '@/domain/feedback';
-import { mistakeList, reviewItems, type MistakeEntry } from '@/domain/mistakes';
+import { dueEntries, mixedReviewItems, nextReviewDay, reviewQueue, shortDay, type ReviewEntry } from '@/domain/mistakes/schedule';
 import type { ScoredAnswer } from '@/domain/scoring';
 import { localDate, newSessionId } from '@/domain/session';
 import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type AnswerRecord, type CategoryId, type PrefsRecord, type Puzzle, type SessionRecord } from '@/domain/types';
@@ -21,7 +21,7 @@ type Mode = 'workout' | 'practice';
 type View =
   | { v: 'loading' }
   | { v: 'error'; message: string }
-  | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null; mistakes: number }
+  | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null; review: { due: number; next?: string } }
   | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs }
   | { v: 'results'; session: SessionRecord; score: number | null; answers: AnswerRecord[]; scored: ScoredAnswer[] };
 
@@ -101,20 +101,20 @@ async function startPracticeFlow(r: Repository, category: CategoryId, levels: Le
   return s;
 }
 
-/** Mistakes whose puzzles are still in the bank (a puzzle removed by a bank update is left out). */
-async function reviewableMistakes(r: Repository): Promise<{ list: MistakeEntry[]; puzzles: Map<string, Puzzle> }> {
-  const list = mistakeList(await r.getAll('answers'));
-  if (list.length === 0) return { list, puzzles: new Map() };
-  const puzzles = await puzzlesFor(list.map((e) => e.puzzleId), [...new Set(list.map((e) => e.category))]);
-  return { list: list.filter((e) => puzzles.has(e.puzzleId)), puzzles };
+/** Puzzles on the review schedule that are still in the bank (a puzzle removed by a bank update is left out). */
+async function reviewable(r: Repository): Promise<{ queue: ReviewEntry[]; puzzles: Map<string, Puzzle> }> {
+  const queue = reviewQueue(await r.getAll('answers'));
+  if (queue.length === 0) return { queue, puzzles: new Map() };
+  const puzzles = await puzzlesFor(queue.map((e) => e.puzzleId), [...new Set(queue.map((e) => e.category))]);
+  return { queue: queue.filter((e) => puzzles.has(e.puzzleId)), puzzles };
 }
 
 async function startReviewFlow(r: Repository): Promise<SessionRecord> {
   const now = Date.now();
   const open = (await r.getAll('sessions')).filter((s) => s.kind === 'practice' && s.status === 'in-progress');
   for (const s of open) await r.put('sessions', { ...s, status: 'incomplete', endedAt: now });
-  const { list, puzzles } = await reviewableMistakes(r);
-  const itemIds = reviewItems(list, (id) => puzzles.has(id));
+  const { queue, puzzles } = await reviewable(r);
+  const itemIds = mixedReviewItems(dueEntries(queue, localDate(now)), (id) => puzzles.has(id));
   if (itemIds.length === 0) throw new Error('No mistakes to review.');
   const s: SessionRecord = {
     id: newSessionId('practice', now, Math.random()),
@@ -157,8 +157,9 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
           mode === 'workout' ? (sessions.filter((s) => s.status === 'complete' && localDate(s.startedAt) === today).sort((a, b) => b.startedAt - a.startedAt)[0] ?? null) : null;
         const levels = Object.fromEntries((await r.getAll('levels')).map((l) => [l.category, l])) as Levels;
         const prefs = (await r.get('prefs', 'prefs')) ?? DEFAULT_PREFS;
-        const mistakes = mode === 'practice' ? (await reviewableMistakes(r)).list.length : 0;
-        setView({ v: 'intro', open, levels, minutes: prefs.workoutMinutes, doneToday, mistakes });
+        const queue = mode === 'practice' ? (await reviewable(r)).queue : [];
+        const review = { due: dueEntries(queue, today).length, next: nextReviewDay(queue) };
+        setView({ v: 'intro', open, levels, minutes: prefs.workoutMinutes, doneToday, review });
       } catch (e) {
         setView({ v: 'error', message: e instanceof Error ? e.message : String(e) });
       }
@@ -251,15 +252,17 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
             </button>
           )}
           {timerToggle}
-          {view.mistakes > 0 && (
+          {view.review.next !== undefined && (
             <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--grid)] p-3" data-testid="review-mistakes">
               <span>
-                Mistakes to review: {view.mistakes}
-                <span className="block text-sm text-[var(--muted)]">Puzzles you missed, until you answer them correctly. Reviews don&apos;t change your level.</span>
+                {view.review.due > 0 ? `Due for review: ${view.review.due}` : `Nothing due today. Next review: ${shortDay(view.review.next)}`}
+                <span className="block text-sm text-[var(--muted)]">Missed puzzles come back after 1, 3 and 7 days. Reviews don&apos;t change your level.</span>
               </span>
-              <button type="button" className="btn-primary" onClick={() => void startReview()}>
-                Review mistakes
-              </button>
+              {view.review.due > 0 && (
+                <button type="button" className="btn-primary" onClick={() => void startReview()}>
+                  Review mistakes
+                </button>
+              )}
             </div>
           )}
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">

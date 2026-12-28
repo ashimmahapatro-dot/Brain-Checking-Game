@@ -234,7 +234,9 @@ test('animations off: no motion and no burst, colours stay', async ({ page }) =>
 
 // ---------- Task 7: Mistakes notebook ----------
 
-test('review mistakes: wrong answers come back and clear', async ({ page }) => {
+test('review mistakes: wrong answers come back the next day', async ({ page }) => {
+  // Spaced review (smart features S1): a mistake is due the next local day.
+  await page.clock.setFixedTime(new Date(2026, 11, 28, 10));
   await startPractice(page);
   const wrongIds = [await answer(page, 'wrong')];
   await page.getByRole('button', { name: 'Next' }).click();
@@ -242,8 +244,9 @@ test('review mistakes: wrong answers come back and clear', async ({ page }) => {
   await expect(page.getByTestId('feedback')).toHaveAttribute('data-outcome', 'wrong');
   const levelsBefore = await readStore(page, 'levels');
 
+  await page.clock.setFixedTime(new Date(2026, 11, 29, 10));
   await page.goto('/practice/');
-  await expect(page.getByTestId('review-mistakes')).toContainText('Mistakes to review: 2');
+  await expect(page.getByTestId('review-mistakes')).toContainText('Due for review: 2');
   await page.getByRole('button', { name: 'Review mistakes' }).click();
   await expect(page.getByTestId('progress')).toHaveText('Review · 1 of 2');
   const reviewed = [await answer(page, 'correct')];
@@ -258,7 +261,7 @@ test('review mistakes: wrong answers come back and clear', async ({ page }) => {
 
   await page.goto('/practice/');
   await expect(page.getByTestId('practice-intro')).toBeVisible();
-  await expect(page.getByTestId('review-mistakes')).toHaveCount(0);
+  await expect(page.getByTestId('review-mistakes')).toContainText('Nothing due today. Next review: 1 Jan');
   await page.goto('/dashboard/');
   await expect(page.getByTestId('recent-sessions')).toContainText('Review mistakes');
 });
