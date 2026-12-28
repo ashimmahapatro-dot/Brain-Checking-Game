@@ -19,10 +19,12 @@ interface Props {
   timed: boolean;
   /** Answer effects; leave out for the assessment. */
   effects?: EffectPrefs;
+  /** Why each puzzle was picked, by puzzle id (left out for assessments). */
+  whyFor?: (puzzleId: string) => string | undefined;
   onComplete(session: SessionRecord): void;
 }
 
-export function SessionRunner({ repo, session: initial, puzzles, resumedAt, timed, effects, onComplete }: Props) {
+export function SessionRunner({ repo, session: initial, puzzles, resumedAt, timed, effects, whyFor, onComplete }: Props) {
   const [session, setSession] = useState(initial);
   const [pausedAtHalf, setPausedAtHalf] = useState(false);
   const latest = useRef(initial);
@@ -93,6 +95,7 @@ export function SessionRunner({ repo, session: initial, puzzles, resumedAt, time
         resumed={resumedAt !== undefined && session.position === initial.position}
         showFeedback={!isAssessment}
         header={header}
+        why={isAssessment ? undefined : whyFor?.(puzzle.id)}
         effects={isAssessment ? undefined : effects}
         onSubmit={onSubmit}
         onNext={onNext}

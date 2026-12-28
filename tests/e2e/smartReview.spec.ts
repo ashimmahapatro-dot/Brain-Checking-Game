@@ -114,3 +114,47 @@ test('a wrong answer in review restarts at 1 day', async ({ page }) => {
   await at(page, 1);
   await expect(card(page)).toContainText('Next review: 30 Dec');
 });
+
+// ---------- Task 5: why this puzzle ----------
+
+const LEVEL_PART = '(Warm-up: below your level|At your level|Stretch: above your level)( · seen before)?';
+const why = (page: Page) => page.getByTestId('why-label');
+
+test('practice puzzles say why they were picked', async ({ page }) => {
+  await page.goto('/practice/');
+  await page.locator('[data-category="pattern"]').click();
+  await expect(why(page)).toHaveText(new RegExp(`^${LEVEL_PART}$`));
+  await expect(why(page)).toHaveAttribute('data-tone', 'neutral');
+});
+
+test('workout puzzles say why they were picked', async ({ page }) => {
+  await page.goto('/workout/');
+  await page.getByRole('radio', { name: '10 min' }).click();
+  await page.getByRole('button', { name: 'Start workout' }).click();
+  await expect(why(page)).toHaveText(new RegExp(`^(Weaker area · )?${LEVEL_PART}$`));
+});
+
+test('review puzzles say which check it is', async ({ page }) => {
+  await missTwo(page);
+  await at(page, 1);
+  await page.getByRole('button', { name: 'Review mistakes' }).click();
+  await expect(why(page)).toHaveText('Review 1 of 3 · missed yesterday');
+});
+
+test('the review label stays the same after a reload and resume', async ({ page }) => {
+  await missTwo(page);
+  await at(page, 1);
+  await page.getByRole('button', { name: 'Review mistakes' }).click();
+  await expect(why(page)).toHaveText('Review 1 of 3 · missed yesterday');
+  await answer(page, 'correct');
+  await page.reload();
+  await page.getByRole('button', { name: /Resume review \(1 of 2\)/ }).click();
+  await expect(why(page)).toHaveText('Review 1 of 3 · missed yesterday');
+});
+
+test('assessment shows no label', async ({ page }) => {
+  await page.goto('/assessment/');
+  await page.getByRole('button', { name: /Start assessment \(form A\)/ }).click();
+  await expect(page.getByTestId('puzzle')).toBeVisible();
+  await expect(why(page)).toHaveCount(0);
+});

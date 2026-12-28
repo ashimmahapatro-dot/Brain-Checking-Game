@@ -29,6 +29,8 @@ interface Props {
   resumed?: boolean;
   showFeedback: boolean;
   header?: ReactNode;
+  /** One line on why this puzzle was picked (never shown in an assessment). */
+  why?: string;
   /** Tones, vibration and animations for the answer; absent = none (the assessment). */
   effects?: EffectPrefs;
   /** Persists the answer. Rejects when saving failed. */
@@ -54,7 +56,7 @@ function fxFor(outcome: AnswerOutcome | undefined, isPick: boolean, isAnswer: bo
 
 const OUTCOME_TEXT: Record<AnswerOutcome, string> = { correct: 'Correct', wrong: 'Not quite', skip: 'Skipped', timeout: "Time's up" };
 
-export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, effects, onSubmit, onNext }: Props) {
+export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, why, effects, onSubmit, onNext }: Props) {
   const [phase, setPhase] = useState<Phase>(hasStudy(puzzle) ? 'study' : 'answer');
   const [selected, setSelected] = useState<string | null>(null);
   const [text, setText] = useState('');
@@ -137,6 +139,11 @@ export function PuzzlePlayer({ puzzle, timed, resumed, showFeedback, header, eff
           )}
         </div>
       </div>
+      {why && (
+        <p className="badge self-start" data-tone="neutral" data-testid="why-label">
+          {why}
+        </p>
+      )}
       {timed && phase === 'answer' && (
         <div className="h-1 overflow-hidden rounded bg-[var(--surface-2)]" aria-hidden>
           <div className="h-full bg-[var(--accent)]" style={{ width: `${Math.max(0, (100 * remaining) / limit)}%` }} />

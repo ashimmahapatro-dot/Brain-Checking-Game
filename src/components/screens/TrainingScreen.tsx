@@ -6,6 +6,8 @@ import { effectPrefsOf, type EffectPrefs } from '@/domain/feedback';
 import { dueEntries, mixedReviewItems, nextReviewDay, reviewQueue, shortDay, type ReviewEntry } from '@/domain/mistakes/schedule';
 import type { ScoredAnswer } from '@/domain/scoring';
 import { localDate, newSessionId } from '@/domain/session';
+import { weakCategories } from '@/domain/recommendations';
+import { whyLabel } from '@/domain/why';
 import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type AnswerRecord, type CategoryId, type PrefsRecord, type Puzzle, type SessionRecord } from '@/domain/types';
 import { planPractice, planWorkout, type Levels } from '@/domain/workout';
 import type { Repository } from '@/persistence/repository';
@@ -22,7 +24,7 @@ type View =
   | { v: 'loading' }
   | { v: 'error'; message: string }
   | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null; review: { due: number; next?: string } }
-  | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs }
+  | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs; why: Map<string, string> }
   | { v: 'results'; session: SessionRecord; score: number | null; answers: AnswerRecord[]; scored: ScoredAnswer[] };
 
 const DEFAULT_PREFS: PrefsRecord = { key: 'prefs', theme: 'system', workoutMinutes: 15, reducedMotion: false };
@@ -47,6 +49,33 @@ async function resultsView(r: Repository, s: SessionRecord, puzzles: Map<string,
   return { v: 'results', session: s, ...res };
 }
 
+/**
+ * "Why this puzzle" for every item of a session, worked out from what was known
+ * before the session began (its own answers are left out), so a label never
+ * changes on reload or resume.
+ */
+async function whyLabels(r: Repository, s: SessionRecord, puzzles: Map<string, Puzzle>): Promise<Map<string, string>> {
+  const out = new Map<string, string>();
+  if (s.kind === 'assessment') return out;
+  const before = (await r.getAll('answers')).filter((a) => a.sessionId !== s.id);
+  const levels = new Map((await r.getAll('levels')).map((l) => [l.category, l.level]));
+  const seen = new Set(before.map((a) => a.puzzleId));
+  const weak = weakCategories(before, s.startedAt);
+  const queue = new Map(reviewQueue(before).map((e) => [e.puzzleId, e]));
+  const today = localDate(s.startedAt);
+  const kind = s.review ? 'review' : s.kind === 'workout' ? 'workout' : 'practice';
+  for (const id of s.itemIds) {
+    const p = puzzles.get(id);
+    if (!p) continue;
+    const review = kind === 'review' ? queue.get(id) : undefined;
+    out.set(
+      id,
+      whyLabel({ kind: review ? 'review' : kind === 'review' ? 'practice' : kind, difficulty: p.difficulty, currentLevel: levels.get(p.category) ?? 2, seenBefore: seen.has(id), weak: weak.has(p.category), review, today }),
+    );
+  }
+  return out;
+}
+
 async function runView(r: Repository, s: SessionRecord, resumed: boolean): Promise<View> {
   const cats = [...new Set(s.itemIds.map(categoryOfId).filter((c): c is CategoryId => !!c))];
   const puzzles = await puzzlesFor(s.itemIds, cats);
@@ -54,7 +83,7 @@ async function runView(r: Repository, s: SessionRecord, resumed: boolean): Promi
   if (fixed.status === 'complete') return resultsView(r, fixed, puzzles);
   const osReducedMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const effects = effectPrefsOf(await r.get('prefs', 'prefs'), osReducedMotion);
-  return { v: 'running', session: fixed, puzzles, resumedAt: resumed ? Date.now() : undefined, effects };
+  return { v: 'running', session: fixed, puzzles, resumedAt: resumed ? Date.now() : undefined, effects, why: await whyLabels(r, fixed, puzzles) };
 }
 
 async function startWorkoutFlow(r: Repository, minutes: 10 | 15 | 20): Promise<SessionRecord> {
@@ -283,6 +312,7 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
           resumedAt={view.resumedAt}
           timed={timed}
           effects={view.effects}
+          whyFor={(id) => view.why.get(id)}
           onComplete={(s) => void showResults(s, view.puzzles)}
         />
       )}
