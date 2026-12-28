@@ -185,8 +185,12 @@ BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It i
 | Settings → Feedback switches: Sounds, Vibration, Animations, plus "Test sound"; saved on the device | tested |
 | Mistake shake / glow, check-mark pop, "N in a row" badge, burst at 5, 10 and a perfect session; off with Animations off or the OS reduced-motion setting | tested |
 | Assessments stay silent and without effects | tested |
-| Mistakes notebook: puzzles whose latest answer was wrong or timed out, until answered correctly | tested |
+| Mistakes notebook: puzzles whose latest answer was wrong or timed out, until answered correctly | tested (no longer used by the app since smart review S1; kept for its tests) |
 | Practice → "Review mistakes" (up to 10); review answers never change a level or a time reference | tested |
+| Spaced review: a missed puzzle comes back after 1, 3 and 7 days, then retires; a wrong answer restarts it at 1 day | tested (smart review S1) |
+| Practice card "Due for review: N" / "Nothing due today. Next review: <day>"; mixed sessions (most overdue first, categories in turn, up to 10) | tested (smart review S1) |
+| "Why this puzzle" label on practice, workout and review puzzles (never in assessments); fixed when the session starts | tested (smart review S1) |
+| Shared radius tokens (`--radius-control`, `--radius-card`) and badge tones (good / warn / neutral) | tested (smart review S1) |
 
 ## Feedback effects (added 2026-12-24, plan `docs/superpowers/plans/2026-12-23-feedback-effects.md`)
 - **Checks run 2026-12-24 on this machine:** type check and lint clean; unit tests 293/293; browser suite 55 passed, 1 skipped (the known skip); perf heap growth 17.4 % (limit 20 %).
@@ -194,6 +198,14 @@ BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It i
 - **Known minor issues (deferred):** a timeout shakes an option that was selected but not submitted; two Feedback switches tapped within milliseconds can lose one save; no browser test for the review card hiding when every notebook puzzle has left the bank; the audio context is never suspended.
 - **Perf heap-growth check is borderline:** runs gave 23 %, 21 %, 13 %, 15 %, 19 %, 17 % against 20 %; end-of-workout heap stays 5.4–5.6 MB, so it is start-time noise, not a leak. Limit unchanged.
 - **Not verified:** sound on a real phone, iOS Safari on a real iPhone, Android vibration.
+- ₹0: no new dependencies or services.
+
+## Smart review S1 (added 2026-12-28, plan `docs/superpowers/plans/2026-12-28-smart-review-s1.md`)
+- **Checks run 2026-12-28 on this machine:** type check and lint clean; unit tests 349/349; browser suite 73 passed, 1 skipped (the known skip); perf heap growth 13.9 % (limit 20 %).
+- **Behaviour change:** the old rule cleared a mistake as soon as it was answered correctly. Now a puzzle only counts as checked on or after its review day, so puzzles the old rule had cleared the same day come back the next day. A fresh mistake can no longer be reviewed the same day.
+- **Code review (fresh reviewer, whole branch):** 0 critical, 1 important, 5 minor. Fixed the important one: labels were worked out again on every resume, so a level change mid-session could change them. They are now saved on the session the first time it opens.
+- **Known minor issues (deferred):** equal answer timestamps have no tie-break; the card can say "Due for review: 25" while a session holds 10; taking categories in turn can put a less overdue puzzle ahead of a more overdue one; the old notebook helpers have no caller in the app; all answers are read again when a session opens.
+- **Not verified:** on a real phone.
 - ₹0: no new dependencies or services.
 
 ## Files created or changed in Phase 5
