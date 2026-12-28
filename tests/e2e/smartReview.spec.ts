@@ -158,3 +158,35 @@ test('assessment shows no label', async ({ page }) => {
   await expect(page.getByTestId('puzzle')).toBeVisible();
   await expect(why(page)).toHaveCount(0);
 });
+
+test('workout labels stay the same after a level change and a resume', async ({ page }) => {
+  await page.goto('/workout/');
+  await page.getByRole('radio', { name: '10 min' }).click();
+  await page.getByRole('button', { name: 'Start workout' }).click();
+  const before = await why(page).textContent();
+  const id = await page.getByTestId('puzzle').getAttribute('data-puzzle-id');
+  // Drop every category to level 1, as if levels had changed since the workout began (any label then reads differently).
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve, reject) => {
+        const req = indexedDB.open('brainforge');
+        req.onsuccess = () => {
+          const db = req.result;
+          const tx = db.transaction('levels', 'readwrite');
+          const store = tx.objectStore('levels');
+          for (const category of ['logical', 'numerical', 'pattern', 'memory', 'spatial', 'verbal', 'attention', 'math', 'critical', 'speed'])
+            store.put({ category, level: 1, changedAt: Date.now(), floorDownWindows: 0 });
+          tx.oncomplete = () => {
+            db.close();
+            resolve();
+          };
+          tx.onerror = () => reject(tx.error);
+        };
+        req.onerror = () => reject(req.error);
+      }),
+  );
+  await page.reload();
+  await page.getByRole('button', { name: /^Resume/ }).click();
+  await expect(page.getByTestId('puzzle')).toHaveAttribute('data-puzzle-id', id!);
+  await expect(why(page)).toHaveText(before!);
+});

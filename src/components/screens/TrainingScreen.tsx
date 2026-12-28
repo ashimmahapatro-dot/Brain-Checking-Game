@@ -24,7 +24,7 @@ type View =
   | { v: 'loading' }
   | { v: 'error'; message: string }
   | { v: 'intro'; open: SessionRecord | null; levels: Levels; minutes: 10 | 15 | 20; doneToday: SessionRecord | null; review: { due: number; next?: string } }
-  | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs; why: Map<string, string> }
+  | { v: 'running'; session: SessionRecord; puzzles: Map<string, Puzzle>; resumedAt?: number; effects: EffectPrefs }
   | { v: 'results'; session: SessionRecord; score: number | null; answers: AnswerRecord[]; scored: ScoredAnswer[] };
 
 const DEFAULT_PREFS: PrefsRecord = { key: 'prefs', theme: 'system', workoutMinutes: 15, reducedMotion: false };
@@ -50,14 +50,14 @@ async function resultsView(r: Repository, s: SessionRecord, puzzles: Map<string,
 }
 
 /**
- * "Why this puzzle" for every item of a session, worked out from what was known
- * before the session began (its own answers are left out), so a label never
- * changes on reload or resume.
+ * "Why this puzzle" for every item of a session, worked out from answers given
+ * before the session began. runView saves it on the session the first time, so a
+ * label never changes on reload or resume, even after a level change.
  */
 async function whyLabels(r: Repository, s: SessionRecord, puzzles: Map<string, Puzzle>): Promise<Map<string, string>> {
   const out = new Map<string, string>();
   if (s.kind === 'assessment') return out;
-  const before = (await r.getAll('answers')).filter((a) => a.sessionId !== s.id);
+  const before = (await r.getAll('answers')).filter((a) => a.sessionId !== s.id && a.timestamp < s.startedAt);
   const levels = new Map((await r.getAll('levels')).map((l) => [l.category, l.level]));
   const seen = new Set(before.map((a) => a.puzzleId));
   const weak = weakCategories(before, s.startedAt);
@@ -83,7 +83,12 @@ async function runView(r: Repository, s: SessionRecord, resumed: boolean): Promi
   if (fixed.status === 'complete') return resultsView(r, fixed, puzzles);
   const osReducedMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const effects = effectPrefsOf(await r.get('prefs', 'prefs'), osReducedMotion);
-  return { v: 'running', session: fixed, puzzles, resumedAt: resumed ? Date.now() : undefined, effects, why: await whyLabels(r, fixed, puzzles) };
+  let session = fixed;
+  if (!session.why && session.kind !== 'assessment') {
+    session = { ...session, why: Object.fromEntries(await whyLabels(r, session, puzzles)) };
+    await r.put('sessions', session);
+  }
+  return { v: 'running', session, puzzles, resumedAt: resumed ? Date.now() : undefined, effects };
 }
 
 async function startWorkoutFlow(r: Repository, minutes: 10 | 15 | 20): Promise<SessionRecord> {
@@ -312,7 +317,7 @@ export function TrainingScreen({ mode }: { mode: Mode }) {
           resumedAt={view.resumedAt}
           timed={timed}
           effects={view.effects}
-          whyFor={(id) => view.why.get(id)}
+          whyFor={(id) => view.session.why?.[id]}
           onComplete={(s) => void showResults(s, view.puzzles)}
         />
       )}

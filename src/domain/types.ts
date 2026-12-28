@@ -101,6 +101,8 @@ export interface SessionRecord {
   decisions: { category: CategoryId; decision: 'up' | 'down' | 'stay'; ruleId: string; reason: string; at: number; level?: Level }[];
   /** A "Review mistakes" practice session: its answers never change levels. */
   review?: true;
+  /** "Why this puzzle" per item id, fixed when the session first opens (absent in older records and assessments). */
+  why?: Record<string, string>;
 }
 
 export interface PrefsRecord {
