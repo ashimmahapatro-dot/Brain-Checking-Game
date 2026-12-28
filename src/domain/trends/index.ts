@@ -46,8 +46,12 @@ export interface Trend {
   previous?: WindowStats;
 }
 
-/** Counted answers: skips and review answers are left out; a timeout is not correct. */
-const eligible = (a: AnswerRecord) => a.outcome !== 'skip' && !a.review;
+/**
+ * Counted answers: skips, review answers and assessment answers are left out
+ * (an assessment walks every level, so it says nothing about practice at one);
+ * a timeout is not correct.
+ */
+const eligible = (a: AnswerRecord) => a.outcome !== 'skip' && !a.review && !a.puzzleId.startsWith('assess-');
 const chrono = (a: AnswerRecord, b: AnswerRecord) => a.timestamp - b.timestamp || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
 function windowStats(xs: AnswerRecord[]): WindowStats {
@@ -63,10 +67,14 @@ function windowStats(xs: AnswerRecord[]): WindowStats {
   };
 }
 
-export function trendOf(answers: AnswerRecord[], category: CategoryId): Trend {
+/**
+ * `currentLevel` is the category's stored level; without one, the level of the
+ * newest eligible answer is used.
+ */
+export function trendOf(answers: AnswerRecord[], category: CategoryId, currentLevel?: Level): Trend {
   const own = answers.filter((a) => a.category === category && eligible(a)).sort(chrono);
-  if (own.length === 0) return { category, level: null, kind: 'not-enough-data', have: 0 };
-  const level = own[own.length - 1]!.level;
+  if (own.length === 0) return { category, level: currentLevel ?? null, kind: 'not-enough-data', have: 0 };
+  const level = currentLevel ?? own[own.length - 1]!.level;
   const atLevel = own.filter((a) => a.level === level);
   if (atLevel.length < NEEDED) return { category, level, kind: 'not-enough-data', have: atLevel.length };
   const recent = windowStats(atLevel.slice(-TREND_WINDOW));
@@ -78,8 +86,8 @@ export function trendOf(answers: AnswerRecord[], category: CategoryId): Trend {
   return { category, level, kind, have: atLevel.length, recent, previous };
 }
 
-export function trends(answers: AnswerRecord[]): Trend[] {
-  return CATEGORY_IDS.map((c) => trendOf(answers, c));
+export function trends(answers: AnswerRecord[], levels: Partial<Record<CategoryId, Level>> = {}): Trend[] {
+  return CATEGORY_IDS.map((c) => trendOf(answers, c, levels[c]));
 }
 
 export function trendTone(kind: TrendKind): 'good' | 'warn' | 'neutral' {

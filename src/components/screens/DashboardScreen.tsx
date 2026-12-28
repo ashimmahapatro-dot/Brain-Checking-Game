@@ -116,7 +116,7 @@ export function DashboardScreen() {
   const main = recs.filter((r) => r.kind !== 'insufficient');
   const insufficient = recs.filter((r) => r.kind === 'insufficient');
   // trends() is in category order, and sort is stable, so ties keep that order.
-  const shownTrends = trends(progress.answers)
+  const shownTrends = trends(progress.answers, progress.levels)
     .filter((x) => x.kind !== 'not-enough-data')
     .sort((a, b) => TREND_ORDER.indexOf(a.kind) - TREND_ORDER.indexOf(b.kind))
     .slice(0, DASHBOARD_TRENDS);

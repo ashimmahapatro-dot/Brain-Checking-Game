@@ -7,17 +7,18 @@ import { pct } from '@/domain/recommendations';
 import { trendDetail, trends, trendTitle, trendTone } from '@/domain/trends';
 import { RangeBar } from '@/components/charts/RangeBar';
 import { localDate } from '@/domain/session';
-import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type CategoryId, type SessionRecord } from '@/domain/types';
+import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type CategoryId, type Level, type SessionRecord } from '@/domain/types';
 import type { Repository } from '@/persistence/repository';
 import { timeLimitsFor } from '@/lib/bankClient';
 import { useRepository } from '@/components/session/useRepository';
 import { StorageNotice } from './StorageNotice';
 
-type View = { v: 'loading' } | { v: 'error'; message: string } | { v: 'ready'; entries: ScoredEntry[]; sessions: SessionRecord[] };
+type View = { v: 'loading' } | { v: 'error'; message: string } | { v: 'ready'; entries: ScoredEntry[]; sessions: SessionRecord[]; levels: Partial<Record<CategoryId, Level>> };
 
 async function loadAnalytics(repo: Repository): Promise<View> {
-  const [answers, sessions] = await Promise.all([repo.getAll('answers'), repo.getAll('sessions')]);
-  return { v: 'ready', entries: scoreHistory(answers, await timeLimitsFor(answers)), sessions };
+  const [answers, sessions, levelRecs] = await Promise.all([repo.getAll('answers'), repo.getAll('sessions'), repo.getAll('levels')]);
+  const levels = Object.fromEntries(levelRecs.map((l) => [l.category, l.level])) as Partial<Record<CategoryId, Level>>;
+  return { v: 'ready', entries: scoreHistory(answers, await timeLimitsFor(answers)), sessions, levels };
 }
 
 const W = 320;
@@ -103,7 +104,7 @@ export function AnalyticsScreen() {
   const scores = scoreSeries(view.entries, period);
   const ratios = timeRatioSeries(view.entries);
   const byCat = categoryAccuracy(view.entries.map((e) => e.answer));
-  const trendList = trends(view.entries.map((e) => e.answer));
+  const trendList = trends(view.entries.map((e) => e.answer), view.levels);
   const levels = levelSeries(view.sessions)[cat] ?? [];
   const levelPoints: Point[] = levels.map((l) => ({ key: localDate(l.at), value: l.level, n: 1 }));
 

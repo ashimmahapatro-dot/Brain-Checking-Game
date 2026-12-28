@@ -94,6 +94,22 @@ describe('trendOf', () => {
     expect(u.recent?.medianCorrectMs).toBeNull();
   });
 
+  it('an assessment after practice does not reset the trend (review fix)', () => {
+    const practice = [...block(0, 20, 8, 5000, 3), ...block(20, 20, 18, 5000, 3)];
+    // An assessment ends each category on its Expert item.
+    const assessment = [1, 2, 3, 4, 5].map((lv, j) => ({ ...ans(100 + j, 'wrong', { level: lv as Level }), puzzleId: `assess-B-pattern-L${lv}` }));
+    const t = trendOf([...practice, ...assessment], 'pattern', 3);
+    expect(t).toMatchObject({ kind: 'improving', level: 3, have: 40 });
+    expect(trendOf([...practice, ...assessment], 'pattern')).toMatchObject({ kind: 'improving', level: 3 });
+  });
+
+  it('uses the stored current level: just moved up means 0 of 40 at the new level (review fix)', () => {
+    const t = trendOf(improving(), 'pattern', 3);
+    expect(t).toMatchObject({ level: 3, have: 0, kind: 'not-enough-data' });
+    expect(trendTitle(t)).toBe('Not enough data yet for Pattern recognition: 0 of 40 answers at Intermediate');
+    expect(trends(improving(), { pattern: 3 }).find((x) => x.category === 'pattern')).toMatchObject({ level: 3, have: 0 });
+  });
+
   it('does not depend on the order answers are stored in', () => {
     expect(trendOf([...improving()].reverse(), 'pattern')).toEqual(trendOf(improving(), 'pattern'));
   });
