@@ -10,6 +10,7 @@ import {
   restoreBackup,
 } from '@/persistence/exportImport';
 import { openDatabase } from '@/persistence/openDatabase';
+import { V1_VALIDATORS } from '@/persistence/schema';
 import { checksumOf, type SnapshotData } from '@/persistence/snapshot';
 
 beforeEach(freshIndexedDB);
@@ -124,5 +125,15 @@ describe('restore from backup', () => {
 
   it('seed data passes v1 validation', () => {
     expect(Object.keys(seedData())).toHaveLength(10);
+  });
+});
+
+describe('weekly goal preference (S2)', () => {
+  const base = { key: 'prefs', theme: 'dark', workoutMinutes: 15, reducedMotion: false };
+  it('accepts 3–7 or no goal and rejects anything else', () => {
+    expect(V1_VALIDATORS.prefs!(base)).toBe(true);
+    expect(V1_VALIDATORS.prefs!({ ...base, weeklyGoal: 4 })).toBe(true);
+    expect(V1_VALIDATORS.prefs!({ ...base, weeklyGoal: 9 })).toBe(false);
+    expect(V1_VALIDATORS.prefs!({ ...base, weeklyGoal: '4' })).toBe(false);
   });
 });

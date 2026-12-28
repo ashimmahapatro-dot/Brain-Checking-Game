@@ -5,7 +5,7 @@ import { ACHIEVEMENTS, isPerfectSession, masteryAccuracy, metAchievements } from
 import { categoryAccuracy, lastSessions, levelSeries, periodKey, scoreHistory, scoreSeries, timeRatioSeries, totals } from '@/domain/analytics';
 import { accuracyOf, recommend, weeklySummary } from '@/domain/recommendations';
 import { scoreRecord } from '@/domain/session';
-import { addDays, countedDays, streakOf } from '@/domain/streaks';
+import { addDays, countedDays, daysThisWeek, streakOf } from '@/domain/streaks';
 import type { AnswerOutcome, AnswerRecord, CategoryId, Level, SessionRecord } from '@/domain/types';
 import { memoryRepository } from '@/persistence/repository';
 import { updateProgress } from '@/lib/insights';
@@ -102,6 +102,11 @@ describe('streaks: day boundaries', () => {
       expect(streakOf(['2026-12-28', '2026-12-29'], '2027-01-01').current).toBe(0);
       expect(streakOf(['2026-12-28', '2026-12-30'], '2027-01-01').current).toBe(0);
     });
+  });
+
+  it('daysThisWeek counts Monday to today only', () => {
+    expect(daysThisWeek(['2026-12-27', '2026-12-28', '2026-12-30', '2026-12-30'], '2026-12-30')).toBe(2);
+    expect(daysThisWeek(['2026-12-28', '2027-01-04'], '2027-01-03')).toBe(1);
   });
 
   it('a run across month and year ends counts continuously', () => {

@@ -114,6 +114,8 @@ export interface PrefsRecord {
   sound?: boolean;
   /** Vibration on mistakes (Android); missing means on. */
   vibration?: boolean;
+  /** Days a week to aim for (Monday–Sunday); missing means off. */
+  weeklyGoal?: 3 | 4 | 5 | 6 | 7;
   lastExportAt?: number;
 }
 

@@ -88,3 +88,22 @@ test('welcome back after a break, rest day forgiven', async ({ page }) => {
   await expect(page.getByTestId('stat-current-streak-value')).toHaveText('0 d');
   await expect(stat).toContainText('Welcome back. Any session today starts a new streak.');
 });
+
+// ---------- Task 4: weekly goal ----------
+
+test('weekly goal shows progress', async ({ page }) => {
+  await seed(page, 'answers', patternAnswers(1, [1, 0]));
+  await putRecords(page, 'sessions', [doneOn(28), doneOn(29)]);
+  await page.clock.setFixedTime(new Date(2026, 11, 30, 10));
+  await page.goto('/settings/');
+  await page.getByLabel('Weekly goal').selectOption({ label: '4 days' });
+  await expect(page.getByLabel('Weekly goal')).toHaveValue('4');
+  await page.goto('/dashboard/');
+  await expect(page.getByTestId('stat-week-goal-value')).toHaveText('2 of 4 d');
+  await page.goto('/settings/');
+  await page.getByLabel('Weekly goal').selectOption({ label: 'Off' });
+  await expect(page.getByLabel('Weekly goal')).toHaveValue('');
+  await page.goto('/dashboard/');
+  await expect(page.getByTestId('stat-current-streak')).toBeVisible();
+  await expect(page.getByTestId('stat-week-goal')).toHaveCount(0);
+});

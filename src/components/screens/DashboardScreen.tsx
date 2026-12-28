@@ -10,6 +10,7 @@ import { accuracyOf, pct } from '@/domain/recommendations';
 import { formatScore } from '@/domain/scoring';
 import { trendDetail, trends, trendTitle, trendTone, type TrendKind } from '@/domain/trends';
 import { localDate } from '@/domain/session';
+import { countedDays, daysThisWeek } from '@/domain/streaks';
 import { CATEGORY_NAMES, type SessionRecord, type WorkoutRecord } from '@/domain/types';
 import type { Repository } from '@/persistence/repository';
 import { timeLimitsFor } from '@/lib/bankClient';
@@ -22,6 +23,7 @@ interface Data {
   totals: Totals;
   recent: { session: SessionRecord; answered: number; accuracy: number; workout: WorkoutRecord | undefined }[];
   lastExportAt: number | null;
+  weeklyGoal: number | null;
   now: number;
 }
 
@@ -50,7 +52,7 @@ async function loadDashboard(repo: Repository): Promise<Data> {
     return { session: s, answered: own.length, accuracy: accuracyOf(own).accuracy, workout: workouts.get(s.id) };
   });
   const prefs = await repo.get('prefs', 'prefs');
-  return { progress, totals: totals(entries), recent, lastExportAt: prefs?.lastExportAt ?? null, now: Date.now() };
+  return { progress, totals: totals(entries), recent, lastExportAt: prefs?.lastExportAt ?? null, weeklyGoal: prefs?.weeklyGoal ?? null, now: Date.now() };
 }
 
 function Stat({ id, label, value, note }: { id: string; label: string; value: string; note?: string }) {
@@ -86,7 +88,7 @@ export function DashboardScreen() {
   if (state.status === 'blocked') return <StorageNotice message={state.message} />;
   if (view.v === 'error') return <p role="alert">{view.message}</p>;
   if (view.v !== 'ready') return null;
-  const { progress, totals: t, recent, lastExportAt, now } = view.data;
+  const { progress, totals: t, recent, lastExportAt, weeklyGoal, now } = view.data;
 
   if (progress.answers.length === 0) {
     return (
@@ -107,6 +109,7 @@ export function DashboardScreen() {
   }
 
   const today = progress.today;
+  const weekDone = daysThisWeek(countedDays(progress.sessions), localDate(now));
   const unlocked = new Map(progress.achievements.map((a) => [a.id, a.unlockedAt]));
   const recs = progress.recommendations;
   const main = recs.filter((r) => r.kind !== 'insufficient');
@@ -157,6 +160,14 @@ export function DashboardScreen() {
           note={progress.streak.current === 0 && progress.streak.longest > 0 ? 'Welcome back. Any session today starts a new streak.' : undefined}
         />
         <Stat id="longest-streak" label="Longest streak" value={`${progress.streak.longest} d`} />
+        {weeklyGoal !== null && (
+          <Stat
+            id="week-goal"
+            label="This week"
+            value={`${weekDone} of ${weeklyGoal} d`}
+            note={weekDone >= weeklyGoal ? 'Goal met this week' : undefined}
+          />
+        )}
         <Stat id="points" label="Points" value={String(Math.round(t.points))} />
         <Stat
           id="strongest"

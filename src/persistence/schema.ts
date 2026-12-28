@@ -61,7 +61,8 @@ export const V1_VALIDATORS: ValidatorMap = {
     [10, 15, 20].includes(r.workoutMinutes as number) &&
     typeof r.reducedMotion === 'boolean' &&
     (r.sound === undefined || typeof r.sound === 'boolean') &&
-    (r.vibration === undefined || typeof r.vibration === 'boolean'),
+    (r.vibration === undefined || typeof r.vibration === 'boolean') &&
+    (r.weeklyGoal === undefined || [3, 4, 5, 6, 7].includes(r.weeklyGoal as number)),
   answers: (r) =>
     isObj(r) &&
     isStr(r.id) &&

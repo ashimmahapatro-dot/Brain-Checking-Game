@@ -35,6 +35,12 @@ export function countedDays(sessions: SessionRecord[]): string[] {
   return [...days].sort();
 }
 
+/** Counted days in today's Monday–Sunday week, up to and including today. */
+export function daysThisWeek(days: string[], today: string): number {
+  const monday = periodKey(today, 'week');
+  return new Set(days.filter((d) => d >= monday && d <= today)).size;
+}
+
 export interface Streak {
   current: number;
   longest: number;
