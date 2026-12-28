@@ -18,6 +18,9 @@
   --ink-green: #30a46c;
   --ink-blue: #3e63dd;
   --ink-yellow: #f5d90a;
+  /* Shape: Tailwind owns --radius-sm/lg, so these have their own names. */
+  --radius-control: 0.6rem;
+  --radius-card: 0.9rem;
   color-scheme: dark;
 }
 
@@ -126,7 +129,7 @@ body {
 
 /* ---------- components (44 px minimum touch targets) ---------- */
 .card {
-  border-radius: 0.9rem;
+  border-radius: var(--radius-card);
   background: var(--surface);
   padding: 1rem;
 }
@@ -144,13 +147,25 @@ body {
   padding: 0.15rem 0.6rem;
   font-size: 0.75rem;
 }
+.badge[data-tone] {
+  border: 1px solid currentColor;
+}
+.badge[data-tone='good'] {
+  color: var(--good);
+}
+.badge[data-tone='warn'] {
+  color: var(--danger);
+}
+.badge[data-tone='neutral'] {
+  color: var(--muted);
+}
 .btn-primary,
 .btn-secondary {
   display: inline-flex;
   min-height: 2.75rem;
   align-items: center;
   justify-content: center;
-  border-radius: 0.6rem;
+  border-radius: var(--radius-control);
   padding: 0 1.1rem;
   font-weight: 600;
 }
@@ -169,7 +184,7 @@ body {
 }
 .input {
   min-height: 2.75rem;
-  border-radius: 0.6rem;
+  border-radius: var(--radius-control);
   border: 1px solid var(--control-border);
   background: var(--bg);
   padding: 0 0.75rem;
