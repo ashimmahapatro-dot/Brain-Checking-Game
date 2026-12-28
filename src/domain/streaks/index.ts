@@ -15,6 +15,17 @@ export function addDays(date: string, n: number): string {
   return new Date(t).toISOString().slice(0, 10);
 }
 
+export type Period = 'day' | 'week' | 'month';
+
+/** Bucket key for a local date: the day, the Monday of its week, or YYYY-MM. */
+export function periodKey(date: string, period: Period): string {
+  if (period === 'day') return date;
+  if (period === 'month') return date.slice(0, 7);
+  const [y, m, d] = date.split('-').map(Number) as [number, number, number];
+  const dow = new Date(Date.UTC(y, m - 1, d)).getUTCDay(); // 0 = Sunday
+  return addDays(date, -((dow + 6) % 7));
+}
+
 /** Local dates on which a workout or practice session was completed, sorted, unique. */
 export function countedDays(sessions: SessionRecord[]): string[] {
   const days = new Set<string>();
@@ -31,20 +42,36 @@ export interface Streak {
 }
 
 /**
- * Current streak: consecutive counted days ending today or yesterday.
- * If the newest counted day is after `today` (the clock was moved back), the
- * run ending on that day is kept rather than dropped. Longest: the maximum run ever.
+ * Current streak, with one rest day a week (smart features S2): a single
+ * missed day bridges a run when no other missed day of that Monday–Sunday
+ * week already did; two missed days in a row always break it. The length
+ * counts practised days only. The run is live when it ends today or
+ * yesterday, or the day before yesterday when yesterday can still be that
+ * week's rest day. If the newest counted day is after `today` (the clock was
+ * moved back), the run ending on that day is kept. Longest: the maximum run ever.
  */
 export function streakOf(days: string[], today: string): Streak {
   const sorted = [...new Set(days)].sort();
   if (sorted.length === 0) return { current: 0, longest: 0 };
   let longest = 1;
   let run = 1;
+  let rested = new Set<string>();
   for (let i = 1; i < sorted.length; i++) {
-    run = addDays(sorted[i - 1]!, 1) === sorted[i] ? run + 1 : 1;
+    const prev = sorted[i - 1]!;
+    const day = sorted[i]!;
+    if (addDays(prev, 1) === day) {
+      run++;
+    } else if (addDays(prev, 2) === day && !rested.has(periodKey(addDays(prev, 1), 'week'))) {
+      rested.add(periodKey(addDays(prev, 1), 'week'));
+      run++;
+    } else {
+      run = 1;
+      rested = new Set();
+    }
     longest = Math.max(longest, run);
   }
   const last = sorted[sorted.length - 1]!;
-  const live = last >= addDays(today, -1);
+  const yesterday = addDays(today, -1);
+  const live = last >= yesterday || (last === addDays(today, -2) && !rested.has(periodKey(yesterday, 'week')));
   return { current: live ? run : 0, longest, lastDate: last };
 }

@@ -66,3 +66,25 @@ test('no trends yet below 40 answers', async ({ page }) => {
   await page.goto('/analytics/');
   await expect(page.locator('[data-testid="trend"][data-category="pattern"]')).toContainText('39 of 40 answers at Easy');
 });
+
+// ---------- Task 3: forgiving streak ----------
+
+/** A complete practice session that ended at 10:00 local on the given day of December 2026 (32 = 1 Jan). */
+const doneOn = (day: number) => {
+  const at = new Date(2026, 11, day, 10).getTime();
+  return { id: `seed-s${day}`, kind: 'practice', status: 'complete', startedAt: at - 600_000, endedAt: at, itemIds: [], position: 0, decisions: [] };
+};
+
+test('welcome back after a break, rest day forgiven', async ({ page }) => {
+  await seed(page, 'answers', patternAnswers(1, [1, 0]));
+  await putRecords(page, 'sessions', [doneOn(28), doneOn(29)]);
+  await page.clock.setFixedTime(new Date(2026, 11, 31, 10));
+  await page.goto('/dashboard/');
+  const stat = page.getByTestId('stat-current-streak');
+  await expect(page.getByTestId('stat-current-streak-value')).toHaveText('2 d');
+  await expect(stat).not.toContainText('Welcome back');
+  await page.clock.setFixedTime(new Date(2027, 0, 1, 10));
+  await page.goto('/dashboard/');
+  await expect(page.getByTestId('stat-current-streak-value')).toHaveText('0 d');
+  await expect(stat).toContainText('Welcome back. Any session today starts a new streak.');
+});

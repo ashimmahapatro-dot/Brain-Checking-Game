@@ -2,7 +2,7 @@
 // records. Every number shown comes from here; there are no placeholder values.
 import { components, median, overall, referenceTime, type ScoredAnswer } from '@/domain/scoring';
 import { DEFAULT_TIME_LIMIT_S, localDate, scoreRecord } from '@/domain/session';
-import { addDays } from '@/domain/streaks';
+import { periodKey, type Period } from '@/domain/streaks';
 import { CATEGORY_IDS, type AnswerRecord, type CategoryId, type Level, type SessionRecord } from '@/domain/types';
 import { accuracyOf, MIN_ANSWERS } from '@/domain/recommendations';
 
@@ -81,16 +81,7 @@ export function lastSessions(sessions: SessionRecord[], n = 7): SessionRecord[] 
   return [...sessions].sort((a, b) => b.startedAt - a.startedAt || (a.id < b.id ? 1 : -1)).slice(0, n);
 }
 
-export type Period = 'day' | 'week' | 'month';
-
-/** Bucket key for a local date: the day, the Monday of its week, or YYYY-MM. */
-export function periodKey(date: string, period: Period): string {
-  if (period === 'day') return date;
-  if (period === 'month') return date.slice(0, 7);
-  const [y, m, d] = date.split('-').map(Number) as [number, number, number];
-  const dow = new Date(Date.UTC(y, m - 1, d)).getUTCDay(); // 0 = Sunday
-  return addDays(date, -((dow + 6) % 7));
-}
+export { periodKey, type Period } from '@/domain/streaks';
 
 export interface Point {
   key: string;

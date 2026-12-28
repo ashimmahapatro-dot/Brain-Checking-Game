@@ -74,12 +74,34 @@ describe('streaks: day boundaries', () => {
     expect(days).toEqual(['2026-06-03', '2026-06-04']);
   });
 
-  it('current streak ends today or yesterday; a missed day resets it; longest is kept', () => {
+  it('current streak ends today or yesterday; longest is kept (grace rule S2)', () => {
+    // 1 June 2026 is a Monday; 4 June is that week's rest day, so it bridges the run.
     const d = ['2026-06-01', '2026-06-02', '2026-06-03', '2026-06-05', '2026-06-06'];
-    expect(streakOf(d, '2026-06-06')).toMatchObject({ current: 2, longest: 3 });
-    expect(streakOf(d, '2026-06-07')).toMatchObject({ current: 2, longest: 3 }); // yesterday still counts
-    expect(streakOf(d, '2026-06-08')).toMatchObject({ current: 0, longest: 3 }); // two days ago: broken
+    expect(streakOf(d, '2026-06-06')).toMatchObject({ current: 5, longest: 5 });
+    expect(streakOf(d, '2026-06-07')).toMatchObject({ current: 5, longest: 5 }); // yesterday still counts
+    expect(streakOf(d, '2026-06-08')).toMatchObject({ current: 0, longest: 5 }); // 7 June missed, rest day already used
     expect(streakOf([], '2026-06-08')).toEqual({ current: 0, longest: 0 });
+  });
+
+  describe('forgiving streak', () => {
+    // 28 December 2026 is a Monday.
+    it('one rest day bridges', () => {
+      expect(streakOf(['2026-12-28', '2026-12-29', '2026-12-31'], '2026-12-31')).toMatchObject({ current: 3, longest: 3 });
+    });
+    it('a second rest day in one week breaks', () => {
+      expect(streakOf(['2026-12-28', '2026-12-30', '2027-01-01'], '2027-01-01')).toMatchObject({ current: 1, longest: 2 });
+    });
+    it('rest days in different weeks both bridge', () => {
+      expect(streakOf(['2027-01-02', '2027-01-04', '2027-01-06'], '2027-01-06').current).toBe(3);
+    });
+    it('two missed days in a row break', () => {
+      expect(streakOf(['2027-01-02', '2027-01-05'], '2027-01-05').current).toBe(1);
+    });
+    it('today pending after a rest day', () => {
+      expect(streakOf(['2026-12-28', '2026-12-29'], '2026-12-31').current).toBe(2);
+      expect(streakOf(['2026-12-28', '2026-12-29'], '2027-01-01').current).toBe(0);
+      expect(streakOf(['2026-12-28', '2026-12-30'], '2027-01-01').current).toBe(0);
+    });
   });
 
   it('a run across month and year ends counts continuously', () => {

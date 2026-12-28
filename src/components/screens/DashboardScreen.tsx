@@ -150,7 +150,12 @@ export function DashboardScreen() {
         <Stat id="accuracy" label="Accuracy (chance-corrected)" value={pct(t.accuracy)} />
         <Stat id="raw-accuracy" label="Correct (raw)" value={pct(t.rawAccuracy)} />
         <Stat id="time" label="Practice time" value={formatDuration(t.practiceMs)} />
-        <Stat id="current-streak" label="Current streak" value={`${progress.streak.current} d`} />
+        <Stat
+          id="current-streak"
+          label="Current streak"
+          value={`${progress.streak.current} d`}
+          note={progress.streak.current === 0 && progress.streak.longest > 0 ? 'Welcome back. Any session today starts a new streak.' : undefined}
+        />
         <Stat id="longest-streak" label="Longest streak" value={`${progress.streak.longest} d`} />
         <Stat id="points" label="Points" value={String(Math.round(t.points))} />
         <Stat
