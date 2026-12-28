@@ -46,6 +46,15 @@ export interface RecommendationInput {
   now: number;
 }
 
+/** Categories that get the "at least 15 points below your average" recommendation (same window, minimum and gap). */
+export function weakCategories(answers: AnswerRecord[], now: number): Set<CategoryId> {
+  const recent = answers.filter((a) => a.timestamp > now - WINDOW_DAYS * DAY_MS && a.timestamp <= now);
+  const eligible = [...byCategory(recent)].filter(([, s]) => s.n >= MIN_ANSWERS);
+  if (eligible.length < 2) return new Set();
+  const mean = eligible.reduce((s, [, x]) => s + x.accuracy, 0) / eligible.length;
+  return new Set(eligible.filter(([, s]) => s.accuracy <= mean - GAP + 1e-9).map(([c]) => c));
+}
+
 export function recommend({ answers, sessions, levels, now }: RecommendationInput): Recommendation[] {
   if (answers.length === 0) return [];
   const recent = answers.filter((a) => a.timestamp > now - WINDOW_DAYS * DAY_MS && a.timestamp <= now);
