@@ -191,6 +191,10 @@ BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It i
 | Practice card "Due for review: N" / "Nothing due today. Next review: <day>"; mixed sessions (most overdue first, categories in turn, up to 10) | tested (smart review S1) |
 | "Why this puzzle" label on practice, workout and review puzzles (never in assessments); fixed when the session starts | tested (smart review S1) |
 | Shared radius tokens (`--radius-control`, `--radius-card`) and badge tones (good / warn / neutral) | tested (smart review S1) |
+| Trends per category on Dashboard and Analytics: last 20 answers at the current level vs the 20 before, Wilson ranges, range bars; "Improving" only when ranges don't overlap; also "Slower but more accurate", "Steady", "Fewer correct than before", "Not enough data yet" | tested (smart insights S2) |
+| Forgiving streak: one missed day per Monday–Sunday week doesn't break it; "Welcome back" note at 0 | tested (smart insights S2) |
+| Optional weekly goal (Settings, 3–7 days, off by default) and "This week: N of G d" on the Dashboard | tested (smart insights S2) |
+| "Reached <level> in <category>" badges (highest level reached) | tested (smart insights S2) |
 
 ## Feedback effects (added 2026-12-24, plan `docs/superpowers/plans/2026-12-23-feedback-effects.md`)
 - **Checks run 2026-12-24 on this machine:** type check and lint clean; unit tests 293/293; browser suite 55 passed, 1 skipped (the known skip); perf heap growth 17.4 % (limit 20 %).
@@ -198,6 +202,14 @@ BRAINFORGE is a personal, non-commercial, offline-first brain-training PWA. It i
 - **Known minor issues (deferred):** a timeout shakes an option that was selected but not submitted; two Feedback switches tapped within milliseconds can lose one save; no browser test for the review card hiding when every notebook puzzle has left the bank; the audio context is never suspended.
 - **Perf heap-growth check is borderline:** runs gave 23 %, 21 %, 13 %, 15 %, 19 %, 17 % against 20 %; end-of-workout heap stays 5.4–5.6 MB, so it is start-time noise, not a leak. Limit unchanged.
 - **Not verified:** sound on a real phone, iOS Safari on a real iPhone, Android vibration.
+- ₹0: no new dependencies or services.
+
+## Smart insights S2 (added 2026-12-28, plan `docs/superpowers/plans/2026-12-28-smart-insights-s2.md`)
+- **Checks run 2026-12-28 on this machine:** type check and lint clean; unit tests 370/370; browser suite 85 passed, 1 skipped (the known skip); perf heap growth 17.8 % (limit 20 %).
+- **Behaviour change:** streaks now forgive one missed day a week, so on existing data the current and longest streak can rise, and the 7- and 30-day streak achievements can unlock on the first visit after the update.
+- **Code review (fresh reviewer, whole branch):** 0 critical, 2 important (one cause), 7 minor. Fixed: trends took their level from the newest answer, so an assessment retest reset every category to "at Expert" and a category just moved up kept the old level's trend. Trends now use the stored current level and leave out assessment answers.
+- **Known minor issues (deferred):** two settings saves within milliseconds can lose one; the level badge maximum could overflow on a huge history; trends are recomputed on every render; the weekly goal menu shows the old value after an import until the page reloads; range bars have no visible "20 before / last 20" label (screen-reader label only); level badges also show the starting level.
+- **Not verified:** with your real data, or on a real phone.
 - ₹0: no new dependencies or services.
 
 ## Smart review S1 (added 2026-12-28, plan `docs/superpowers/plans/2026-12-28-smart-review-s1.md`)
