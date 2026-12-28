@@ -45,7 +45,7 @@ export function optionVisual(p: Puzzle, option: string, index: number): ReactNod
 
 // ---------- small building blocks ----------
 
-const INK: Record<string, string> = { red: '#e5484d', green: '#30a46c', blue: '#3e63dd', yellow: '#f5d90a' };
+const INK: Record<string, string> = { red: 'var(--ink-red)', green: 'var(--ink-green)', blue: 'var(--ink-blue)', yellow: 'var(--ink-yellow)' };
 const GLYPH: Record<string, string> = { circle: '●', square: '■', triangle: '▲' };
 
 function SymbolGrid({ grid, label, highlight }: { grid: (string | null)[][]; label: string; highlight?: string }) {
@@ -57,13 +57,15 @@ function SymbolGrid({ grid, label, highlight }: { grid: (string | null)[][]; lab
             {row.map((cell, c) => {
               let content: ReactNode = cell ?? '';
               let color: string | undefined;
+              let ink: string | undefined;
               if (cell && cell.includes(':')) {
                 const [shape, colour] = cell.split(':');
                 content = GLYPH[shape!] ?? shape;
+                ink = colour;
                 color = INK[colour!] ?? colour;
               }
               return (
-                <td key={c} style={color ? { color } : undefined} data-hl={highlight && cell === highlight ? '1' : undefined}>
+                <td key={c} style={color ? { color } : undefined} data-ink={ink} data-hl={highlight && cell === highlight ? '1' : undefined}>
                   {content}
                 </td>
               );
@@ -218,7 +220,7 @@ export function Stimulus({ puzzle }: { puzzle: Puzzle }) {
       return (
         <p className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-2xl font-bold" aria-label="Colour words">
           {(d.items as { word: string; ink: string }[]).map((it, i) => (
-            <span key={i} style={{ color: INK[it.ink] ?? it.ink }} aria-label={`${it.word} in ${it.ink} ink`}>
+            <span key={i} style={{ color: INK[it.ink] ?? it.ink }} data-ink={it.ink} aria-label={`${it.word} in ${it.ink} ink`}>
               {it.word.toUpperCase()}
             </span>
           ))}

@@ -97,7 +97,7 @@ export function StorageStatus() {
             {view.snapshotData && (
               <button
                 type="button"
-                className="min-h-11 rounded-lg bg-[var(--accent)] px-4 text-black"
+                className="min-h-11 rounded-lg bg-[var(--accent)] px-4 text-[var(--on-accent)]"
                 onClick={() => downloadJson(view.snapshotData!)}
               >
                 Download backup

@@ -219,7 +219,7 @@ export function DashboardScreen() {
           {ACHIEVEMENTS.map((a) => {
             const at = unlocked.get(a.id);
             return (
-              <li key={a.id} data-achievement={a.id} data-unlocked={at ? '1' : '0'} className={`rounded-lg border p-2 ${at ? 'border-[var(--good)]' : 'border-[var(--grid)] opacity-70'}`}>
+              <li key={a.id} data-achievement={a.id} data-unlocked={at ? '1' : '0'} className={`rounded-lg border p-2 ${at ? 'border-[var(--good)]' : 'border-[var(--grid)] text-[var(--muted)]'}`}>
                 <p className="font-medium">
                   {at ? '★ ' : ''}
                   {a.title}
