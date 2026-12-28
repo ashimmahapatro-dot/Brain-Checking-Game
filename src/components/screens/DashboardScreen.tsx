@@ -8,6 +8,7 @@ import { ACHIEVEMENTS } from '@/domain/achievements';
 import { lastSessions, scoreHistory, totals, type Totals } from '@/domain/analytics';
 import { accuracyOf, pct } from '@/domain/recommendations';
 import { formatScore } from '@/domain/scoring';
+import { trendDetail, trends, trendTitle, trendTone, type TrendKind } from '@/domain/trends';
 import { localDate } from '@/domain/session';
 import { CATEGORY_NAMES, type SessionRecord, type WorkoutRecord } from '@/domain/types';
 import type { Repository } from '@/persistence/repository';
@@ -25,6 +26,8 @@ interface Data {
 }
 
 const BACKUP_REMINDER_DAYS = 7;
+const DASHBOARD_TRENDS = 3;
+const TREND_ORDER: TrendKind[] = ['improving', 'slower-more-accurate', 'lower', 'steady'];
 
 type View = { v: 'loading' } | { v: 'error'; message: string } | { v: 'ready'; data: Data };
 
@@ -108,6 +111,11 @@ export function DashboardScreen() {
   const recs = progress.recommendations;
   const main = recs.filter((r) => r.kind !== 'insufficient');
   const insufficient = recs.filter((r) => r.kind === 'insufficient');
+  // trends() is in category order, and sort is stable, so ties keep that order.
+  const shownTrends = trends(progress.answers)
+    .filter((x) => x.kind !== 'not-enough-data')
+    .sort((a, b) => TREND_ORDER.indexOf(a.kind) - TREND_ORDER.indexOf(b.kind))
+    .slice(0, DASHBOARD_TRENDS);
 
   return (
     <div className="flex flex-col gap-4" data-testid="dashboard">
@@ -209,6 +217,28 @@ export function DashboardScreen() {
             </ul>
           </details>
         )}
+      </section>
+
+      <section className="card flex flex-col gap-2" data-testid="trends">
+        <h2 className="text-lg font-semibold">Trends</h2>
+        {shownTrends.length ? (
+          <ul className="flex flex-col gap-2">
+            {shownTrends.map((x) => (
+              <li key={x.category} data-category={x.category} data-kind={x.kind} className="flex flex-col gap-1">
+                <span className="badge self-start" data-tone={trendTone(x.kind)}>
+                  {trendTitle(x)}
+                </span>
+                <span className="text-xs text-[var(--muted)]">{trendDetail(x)}</span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="text-sm">No trends yet: a category needs 40 answers at one level.</p>
+        )}
+        <p className="text-xs text-[var(--muted)]">Trends describe these puzzle types only.</p>
+        <Link href="/analytics/" className="self-start text-sm underline">
+          All trends
+        </Link>
       </section>
 
       <section className="card flex flex-col gap-2" data-testid="achievements">

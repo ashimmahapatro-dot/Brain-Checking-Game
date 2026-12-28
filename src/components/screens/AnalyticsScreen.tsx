@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { categoryAccuracy, levelSeries, scoreHistory, scoreSeries, timeRatioSeries, type Period, type Point, type ScoredEntry } from '@/domain/analytics';
 import { pct } from '@/domain/recommendations';
+import { trendDetail, trends, trendTitle, trendTone } from '@/domain/trends';
+import { RangeBar } from '@/components/charts/RangeBar';
 import { localDate } from '@/domain/session';
 import { CATEGORY_IDS, CATEGORY_NAMES, LEVEL_NAMES, type CategoryId, type SessionRecord } from '@/domain/types';
 import type { Repository } from '@/persistence/repository';
@@ -101,6 +103,7 @@ export function AnalyticsScreen() {
   const scores = scoreSeries(view.entries, period);
   const ratios = timeRatioSeries(view.entries);
   const byCat = categoryAccuracy(view.entries.map((e) => e.answer));
+  const trendList = trends(view.entries.map((e) => e.answer));
   const levels = levelSeries(view.sessions)[cat] ?? [];
   const levelPoints: Point[] = levels.map((l) => ({ key: localDate(l.at), value: l.level, n: 1 }));
 
@@ -141,6 +144,28 @@ export function AnalyticsScreen() {
           ))}
         </ul>
       </figure>
+
+      <section className="card flex flex-col gap-3" data-testid="trends-all">
+        <h2 className="font-semibold">Trends by category</h2>
+        <p className="text-xs text-[var(--muted)]">Your last 20 answers at one level against the 20 before. A change is shown only when the ranges do not overlap. Trends describe these puzzle types only.</p>
+        {trendList.map((t) => {
+          const name = CATEGORY_NAMES[t.category];
+          return (
+            <div key={t.category} className="flex flex-col gap-1" data-testid="trend" data-category={t.category} data-kind={t.kind}>
+              <span className="badge self-start" data-tone={trendTone(t.kind)}>
+                {trendTitle(t)}
+              </span>
+              <p className="text-xs text-[var(--muted)]">{trendDetail(t)}</p>
+              {t.previous && t.recent && (
+                <>
+                  <RangeBar label={`${name}, 20 before`} value={t.previous.accuracy} low={t.previous.low} high={t.previous.high} n={t.previous.n} />
+                  <RangeBar label={`${name}, last 20`} value={t.recent.accuracy} low={t.recent.low} high={t.recent.high} n={t.recent.n} />
+                </>
+              )}
+            </div>
+          );
+        })}
+      </section>
 
       <div className="card flex flex-col gap-2">
         <label className="flex flex-wrap items-center gap-2 text-sm">

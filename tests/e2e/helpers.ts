@@ -84,3 +84,25 @@ export async function readStore(page: Page, store: string): Promise<Record<strin
     store,
   );
 }
+
+/** Writes records straight into the app's IndexedDB store (the database must exist: visit a page first). */
+export async function putRecords(page: Page, store: string, records: object[]): Promise<void> {
+  await page.evaluate(
+    ([s, rs]) =>
+      new Promise<void>((resolve, reject) => {
+        const req = indexedDB.open('brainforge');
+        req.onsuccess = () => {
+          const db = req.result;
+          const tx = db.transaction(s, 'readwrite');
+          for (const r of rs) tx.objectStore(s).put(r);
+          tx.oncomplete = () => {
+            db.close();
+            resolve();
+          };
+          tx.onerror = () => reject(tx.error);
+        };
+        req.onerror = () => reject(req.error);
+      }),
+    [store, records] as const,
+  );
+}
