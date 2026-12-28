@@ -1,7 +1,7 @@
 // Phase 7 insights: streak day boundaries, every achievement condition,
 // recommendation reasons vs their data, dashboard totals and the stored records.
 import { describe, expect, it } from 'vitest';
-import { ACHIEVEMENTS, isPerfectSession, masteryAccuracy, metAchievements } from '@/domain/achievements';
+import { ACHIEVEMENTS, isPerfectSession, levelsReached, masteryAccuracy, metAchievements } from '@/domain/achievements';
 import { categoryAccuracy, lastSessions, levelSeries, periodKey, scoreHistory, scoreSeries, timeRatioSeries, totals } from '@/domain/analytics';
 import { accuracyOf, recommend, weeklySummary } from '@/domain/recommendations';
 import { scoreRecord } from '@/domain/session';
@@ -394,5 +394,21 @@ describe('updateProgress stores derived records', () => {
     expect(p.streak).toEqual({ current: 0, longest: 0 });
     expect(await repo.count('achievements')).toBe(0);
     expect(await repo.count('recommendations')).toBe(0);
+  });
+});
+
+describe('levels reached (S2)', () => {
+  const memAnswer = { id: 'm1', sessionId: 's', puzzleId: 'p', signature: 'g', category: 'memory', subtype: 't', level: 3, outcome: 'correct', optionsCount: 4, responseMs: 1000, timestamp: 1 } as AnswerRecord;
+  const session = (level: Level): SessionRecord => ({
+    id: `s${level}`, kind: 'practice', status: 'complete', startedAt: 1, itemIds: [], position: 0,
+    decisions: [{ category: 'memory', decision: 'up', ruleId: 'r', reason: 'x', at: level, level }],
+  });
+
+  it('keeps the highest level ever reached; categories without answers are left out', () => {
+    expect(levelsReached([memAnswer], [session(4)], { memory: 3, logical: 5 })).toEqual([{ category: 'memory', level: 4 }]);
+  });
+  it('uses the current level when no decision is recorded, and 2 when there is none', () => {
+    expect(levelsReached([memAnswer], [], { memory: 3 })).toEqual([{ category: 'memory', level: 3 }]);
+    expect(levelsReached([memAnswer], [], {})).toEqual([{ category: 'memory', level: 2 }]);
   });
 });

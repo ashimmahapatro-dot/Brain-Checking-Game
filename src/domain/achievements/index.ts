@@ -1,7 +1,7 @@
 // Achievements (PLAN.md §10). Each has one exact condition, evaluated from
 // stored data only. No timers, no loss-aversion messages, no expiring rewards.
 import { creditOf, snap } from '@/domain/scoring';
-import type { AnswerRecord, CategoryId, SessionRecord } from '@/domain/types';
+import { CATEGORY_IDS, type AnswerRecord, type CategoryId, type Level, type SessionRecord } from '@/domain/types';
 
 export interface AchievementDef {
   id: string;
@@ -70,4 +70,18 @@ export function metAchievements({ answers, sessions, currentStreak }: Achievemen
   }
   if (answers.filter((a) => a.level === 5 && a.outcome === 'correct').length >= 10) met.add('expert-challenger');
   return met;
+}
+
+/**
+ * Highest level reached per category (smart features S2): the current level or
+ * any level recorded by an adaptive decision, whichever is higher, so a later
+ * drop never lowers it. Only categories with at least one answer, in order.
+ */
+export function levelsReached(answers: AnswerRecord[], sessions: SessionRecord[], levels: Partial<Record<CategoryId, Level>>): { category: CategoryId; level: Level }[] {
+  const answered = new Set(answers.map((a) => a.category));
+  const decisions = sessions.flatMap((s) => s.decisions);
+  return CATEGORY_IDS.filter((c) => answered.has(c)).map((c) => {
+    const recorded = decisions.filter((d) => d.category === c && d.level !== undefined).map((d) => d.level!);
+    return { category: c, level: Math.max(levels[c] ?? 2, ...recorded) as Level };
+  });
 }

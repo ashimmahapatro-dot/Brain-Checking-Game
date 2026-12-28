@@ -107,3 +107,15 @@ test('weekly goal shows progress', async ({ page }) => {
   await expect(page.getByTestId('stat-current-streak')).toBeVisible();
   await expect(page.getByTestId('stat-week-goal')).toHaveCount(0);
 });
+
+// ---------- Task 5: levels reached ----------
+
+test('dashboard shows levels reached', async ({ page }) => {
+  await seed(page, 'answers', [{ ...patternAnswers(1, [1, 0])[0], category: 'memory' }]);
+  await putRecords(page, 'levels', [{ category: 'memory', level: 4, changedAt: 0, floorDownWindows: 0 }]);
+  await page.goto('/dashboard/');
+  const list = page.getByTestId('levels-reached');
+  await expect(list.locator('[data-category="memory"] .badge[data-tone="good"]')).toHaveText('Reached Advanced in Memory');
+  await expect(list.locator('li')).toHaveCount(1);
+  await expect(page.getByTestId('achievements').getByRole('heading', { level: 2 })).toHaveText('Achievements (1 of 10)');
+});

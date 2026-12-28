@@ -4,14 +4,14 @@
 // shows an explicit empty state, never placeholder numbers.
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { ACHIEVEMENTS } from '@/domain/achievements';
+import { ACHIEVEMENTS, levelsReached } from '@/domain/achievements';
 import { lastSessions, scoreHistory, totals, type Totals } from '@/domain/analytics';
 import { accuracyOf, pct } from '@/domain/recommendations';
 import { formatScore } from '@/domain/scoring';
 import { trendDetail, trends, trendTitle, trendTone, type TrendKind } from '@/domain/trends';
 import { localDate } from '@/domain/session';
 import { countedDays, daysThisWeek } from '@/domain/streaks';
-import { CATEGORY_NAMES, type SessionRecord, type WorkoutRecord } from '@/domain/types';
+import { CATEGORY_NAMES, LEVEL_NAMES, type SessionRecord, type WorkoutRecord } from '@/domain/types';
 import type { Repository } from '@/persistence/repository';
 import { timeLimitsFor } from '@/lib/bankClient';
 import { updateProgress, type Progress } from '@/lib/insights';
@@ -109,6 +109,7 @@ export function DashboardScreen() {
   }
 
   const today = progress.today;
+  const reached = levelsReached(progress.answers, progress.sessions, progress.levels);
   const weekDone = daysThisWeek(countedDays(progress.sessions), localDate(now));
   const unlocked = new Map(progress.achievements.map((a) => [a.id, a.unlockedAt]));
   const recs = progress.recommendations;
@@ -275,6 +276,16 @@ export function DashboardScreen() {
               </li>
             );
           })}
+        </ul>
+        <h3 className="font-semibold">Levels reached</h3>
+        <ul className="flex flex-wrap gap-2" data-testid="levels-reached">
+          {reached.map((r) => (
+            <li key={r.category} data-category={r.category}>
+              <span className="badge" data-tone="good">
+                Reached {LEVEL_NAMES[r.level]} in {CATEGORY_NAMES[r.category]}
+              </span>
+            </li>
+          ))}
         </ul>
       </section>
     </div>
